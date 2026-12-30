@@ -26,7 +26,7 @@ export type TranslationMode = 'th' | 'en' | 'off';
 
 export type UILocale = 'en' | 'th';
 
-export type ActiveTab = 'learn' | 'ipa' | 'practice' | 'library' | 'settings';
+export type ActiveTab = 'learn' | 'ipa' | 'tricky' | 'practice' | 'library' | 'settings';
 
 export type PhonemeCategory = 'short-vowel' | 'long-vowel' | 'diphthong' | 'consonant';
 
@@ -64,6 +64,29 @@ export interface PhonemeEntry {
   howTo: LocalizedText;
   thaiMistake: LocalizedText;
   examples: PhonemeExample[];
+}
+
+export interface MispronouncedWord {
+  id: string;
+  word: string;
+  ipa: string;
+  commonWrong: LocalizedText;
+  category: string;
+  meaning: LocalizedText;
+  tip: LocalizedText;
+  example: string;
+}
+
+export interface MisspelledWord {
+  id: string;
+  word: string;
+  ipa: string;
+  commonWrong: string[];
+  trapHighlight: string;
+  category: string;
+  meaning: LocalizedText;
+  memoryTip: LocalizedText;
+  example: string;
 }
 
 export type TTSProviderId = 'browser-native' | 'openai-tts' | 'azure-tts';

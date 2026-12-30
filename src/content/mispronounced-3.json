@@ -1,0 +1,952 @@
+[
+  {
+    "id": "mp-101",
+    "word": "thorough",
+    "ipa": "/ˈθɜːroʊ/",
+    "commonWrong": {
+      "th": "ทอ-รัฟ",
+      "en": "/ˈθɒrʌf/ (confusing -ough with rough)"
+    },
+    "category": "Tricky Endings",
+    "meaning": {
+      "th": "ละเอียดรอบคอบ ถี่ถ้วน",
+      "en": "complete with attention to every detail"
+    },
+    "tip": {
+      "th": "ในคำนี้ -ough ออกเสียงเป็น /oʊ/ (โอ) ไม่ใช่ /ʌf/",
+      "en": "Here '-ough' sounds like /oʊ/, not /ʌf/."
+    },
+    "example": "She did a thorough check before launching the app."
+  },
+  {
+    "id": "mp-102",
+    "word": "though",
+    "ipa": "/ðoʊ/",
+    "commonWrong": {
+      "th": "โด หรือ ทอฟ",
+      "en": "/doʊ/ or /θɔːf/ (dropping voiced th or misreading -ough)"
+    },
+    "category": "Tricky Endings",
+    "meaning": {
+      "th": "แม้ว่า อย่างไรก็ตาม",
+      "en": "despite the fact that; however"
+    },
+    "tip": {
+      "th": "ขึ้นต้นด้วยเสียง /ð/ (แลบลิ้นเล็กน้อยแล้วสั่นคอ) และ -ough ออกเสียง /oʊ/ (โอ)",
+      "en": "Start with voiced /ð/ (tongue lightly between teeth) and end with /oʊ/."
+    },
+    "example": "It was raining, though we still went for a walk."
+  },
+  {
+    "id": "mp-103",
+    "word": "through",
+    "ipa": "/θruː/",
+    "commonWrong": {
+      "th": "ทรูฟ หรือ โทรว์",
+      "en": "/θruːf/ or /θroʊ/ (confusing -ough with though)"
+    },
+    "category": "Tricky Endings",
+    "meaning": {
+      "th": "ผ่าน ทะลุ ตลอด",
+      "en": "moving in one side and out of the other"
+    },
+    "tip": {
+      "th": "คำนี้ -ough ออกเสียงสระยาว /uː/ (อู) เหมือนคำว่า threw เลย",
+      "en": "Here '-ough' sounds like /uː/, making it sound identical to 'threw'."
+    },
+    "example": "We walked through the park on our way home."
+  },
+  {
+    "id": "mp-104",
+    "word": "thought",
+    "ipa": "/θɔːt/",
+    "commonWrong": {
+      "th": "ทอท (ใช้ ท แทน th) หรือ เธาท์",
+      "en": "/tɔːt/ or /θaʊt/ (missing /θ/ or misreading -ough)"
+    },
+    "category": "Tricky Endings",
+    "meaning": {
+      "th": "ความคิด; คิด (อดีตกาลของ think)",
+      "en": "an idea or opinion; past tense of think"
+    },
+    "tip": {
+      "th": "เป่าลมผ่านปลายลิ้นที่แตะฟันบนเป็นเสียง /θ/ ตามด้วยสระ /ɔː/ (ออ) ไม่ออกเสียง gh",
+      "en": "Use voiceless /θ/, vowel /ɔː/, and keep 'gh' completely silent."
+    },
+    "example": "I thought the meeting started at nine."
+  },
+  {
+    "id": "mp-105",
+    "word": "cough",
+    "ipa": "/kɔːf/",
+    "commonWrong": {
+      "th": "คอ หรือ เคา",
+      "en": "/kɔː/ or /kaʊ/ (forgetting the final /f/ sound)"
+    },
+    "category": "Tricky Endings",
+    "meaning": {
+      "th": "ไอ อาการไอ",
+      "en": "to expel air from the lungs with a sudden sharp sound"
+    },
+    "tip": {
+      "th": "ในคำนี้ -ough ออกเสียง /ɔːf/ (ออฟ) มีเสียง /f/ ปิดท้ายด้วย",
+      "en": "Here '-ough' sounds like /ɔːf/—it rhymes with 'off', not 'cow'."
+    },
+    "example": "Cover your mouth when you cough."
+  },
+  {
+    "id": "mp-106",
+    "word": "dough",
+    "ipa": "/doʊ/",
+    "commonWrong": {
+      "th": "ดัฟ หรือ ดอฟ",
+      "en": "/dʌf/ or /dɔːf/ (confusing with tough or cough)"
+    },
+    "category": "Tricky Endings",
+    "meaning": {
+      "th": "แป้งโด แป้งนวดสำหรับอบ",
+      "en": "a thick mixture of flour and liquid used for baking"
+    },
+    "tip": {
+      "th": "ออกเสียงว่า /doʊ/ (โด) คล้องจองกับ go และไม่ออกเสียง gh",
+      "en": "Pronounced /doʊ/ like 'go'—the 'gh' is silent."
+    },
+    "example": "Let the bread dough rise for an hour."
+  },
+  {
+    "id": "mp-107",
+    "word": "bough",
+    "ipa": "/baʊ/",
+    "commonWrong": {
+      "th": "โบ หรือ บอฟ",
+      "en": "/boʊ/ or /bɔːf/ (confusing with dough or cough)"
+    },
+    "category": "Tricky Endings",
+    "meaning": {
+      "th": "กิ่งก้านใหญ่ของต้นไม้",
+      "en": "a main branch of a tree"
+    },
+    "tip": {
+      "th": "ในคำนี้ -ough ออกเสียง /aʊ/ (เอา) เหมือนคำว่า bow (โค้งคำนับ) หรือ cow",
+      "en": "Here '-ough' sounds like /aʊ/, rhyming with 'cow' and 'now'."
+    },
+    "example": "Snow rested heavily on the pine bough."
+  },
+  {
+    "id": "mp-108",
+    "word": "hiccup",
+    "ipa": "/ˈhɪkʌp/",
+    "commonWrong": {
+      "th": "ฮิค-คูป หรือ ฮิค-คัฟ",
+      "en": "/ˈhɪkuːp/ or /ˈhɪkʌf/ (misreading -up or old spelling hiccough)"
+    },
+    "category": "Everyday Tricky Words",
+    "meaning": {
+      "th": "สะอึก อาการสะอึก",
+      "en": "an involuntary spasm of the diaphragm producing a sharp sound"
+    },
+    "tip": {
+      "th": "ออกเสียงสั้นว่า ฮิค-คัพ (/ˈhɪkʌp/) แม้บางครั้งสะกดแบบเก่าว่า hiccough ก็ยังอ่านเหมือนเดิม",
+      "en": "Always pronounced /ˈhɪkʌp/ (like 'hic-cup'), even in the older spelling 'hiccough'."
+    },
+    "example": "Drinking water slowly helps stop a hiccup."
+  },
+  {
+    "id": "mp-109",
+    "word": "bear",
+    "ipa": "/ber/",
+    "commonWrong": {
+      "th": "เบียร์",
+      "en": "/bɪr/ (confusing the vowel with 'beer')"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "หมี; ทน แบกรับ",
+      "en": "a large mammal; to endure or carry"
+    },
+    "tip": {
+      "th": "สระ /e/ ผสม /r/ ออกเสียง แบร์ (คล้องจองกับ air, hair) ไม่ใช่ เบียร์",
+      "en": "Rhymes with 'air' and 'care' (/ber/), not with 'beer' (/bɪr/)."
+    },
+    "example": "I cannot bear this summer heat any longer."
+  },
+  {
+    "id": "mp-110",
+    "word": "beer",
+    "ipa": "/bɪr/",
+    "commonWrong": {
+      "th": "แบร์",
+      "en": "/ber/ (confusing the vowel with 'bear')"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "เบียร์",
+      "en": "an alcoholic drink made from yeast-fermented malt and hops"
+    },
+    "tip": {
+      "th": "สระ /ɪ/ ผสม /r/ ออกเสียง เบียร์ (คล้องจองกับ ear, here) ต่างจาก bear (/ber/)",
+      "en": "Uses the /ɪr/ sound like 'ear' and 'here', distinct from 'bear' (/ber/)."
+    },
+    "example": "He ordered a cold beer with his dinner."
+  },
+  {
+    "id": "mp-111",
+    "word": "sheet",
+    "ipa": "/ʃiːt/",
+    "commonWrong": {
+      "th": "ชิท (สระสั้น)",
+      "en": "/ʃɪt/ (shortening /iː/ to /ɪ/, sounding like a swear word)"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "แผ่น (กระดาษ); ผ้าปูที่นอน",
+      "en": "a rectangular piece of paper or cloth for a bed"
+    },
+    "tip": {
+      "th": "ต้องลากเสียงสระอีให้ยาวชัดเจน /iː/ อย่าย่อสั้นเป็น /ɪ/ เด็ดขาด",
+      "en": "Hold the tense, long /iː/ vowel clearly so it never sounds like /ɪ/."
+    },
+    "example": "Please pass me a clean sheet of paper."
+  },
+  {
+    "id": "mp-112",
+    "word": "beach",
+    "ipa": "/biːtʃ/",
+    "commonWrong": {
+      "th": "บิช (สระสั้น)",
+      "en": "/bɪtʃ/ (shortening /iː/ to /ɪ/, causing an embarrassing mix-up)"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "ชายหาด",
+      "en": "a pebbly or sandy shore by the ocean or a lake"
+    },
+    "tip": {
+      "th": "ยิ้มปากกว้างนิดๆ แล้วลากเสียงสระอีให้ยาว /iː/ เพื่อแยกจากคำหยาบที่สั้นกว่า",
+      "en": "Spread your lips and hold the long /iː/ vowel to keep it distinct from /ɪ/."
+    },
+    "example": "Let's go to the beach this weekend."
+  },
+  {
+    "id": "mp-113",
+    "word": "live",
+    "ipa": "/lɪv/",
+    "commonWrong": {
+      "th": "ลีฟ (สระยาว)",
+      "en": "/liːv/ (stretching /ɪ/ into /iː/, sounding like 'leave')"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "อาศัยอยู่ มีชีวิตอยู่ (กริยา)",
+      "en": "to reside or remain alive (verb)"
+    },
+    "tip": {
+      "th": "ในรูปกริยาใช้สระสั้นผ่อนคลาย /ɪ/ (ลิฟ) สั้นกว่าคำว่า leave (/liːv/)",
+      "en": "As a verb, use the short, relaxed /ɪ/ vowel—shorter and more open than 'leave'."
+    },
+    "example": "Where do your parents live now?"
+  },
+  {
+    "id": "mp-114",
+    "word": "leave",
+    "ipa": "/liːv/",
+    "commonWrong": {
+      "th": "ลิฟ (สระสั้น)",
+      "en": "/lɪv/ (using short /ɪ/, sounding like 'live')"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "ออกจาก เดินทางไป; ทิ้งไว้",
+      "en": "to go away from; to allow to remain"
+    },
+    "tip": {
+      "th": "ใช้สระยาว /iː/ (ลีฟ) ลากเสียงอีให้นานกว่าคำว่า live (/lɪv/)",
+      "en": "Use the long, tense /iː/ vowel to distinguish it clearly from 'live' (/lɪv/)."
+    },
+    "example": "Our train will leave in ten minutes."
+  },
+  {
+    "id": "mp-115",
+    "word": "three",
+    "ipa": "/θriː/",
+    "commonWrong": {
+      "th": "ทรี",
+      "en": "/triː/ (replacing /θ/ with /t/, sounding like 'tree')"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "สาม (เลข 3)",
+      "en": "the number 3"
+    },
+    "tip": {
+      "th": "วางปลายลิ้นแตะฟันบนเป่าลม /θ/ ก่อนม้วนลิ้นเข้าหา /r/ อย่าแตะเพดานปากเป็นเสียง /t/",
+      "en": "Touch tongue lightly to upper teeth for /θ/, then glide into /r/—don't make a /t/ stop."
+    },
+    "example": "I have three meetings this afternoon."
+  },
+  {
+    "id": "mp-116",
+    "word": "tree",
+    "ipa": "/triː/",
+    "commonWrong": {
+      "th": "ทรี (แบบ /θ/) หรือ ชรี",
+      "en": "/θriː/ (overcorrecting /t/ to /θ/)"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "ต้นไม้",
+      "en": "a tall woody perennial plant with a trunk and branches"
+    },
+    "tip": {
+      "th": "ขึ้นต้นด้วยเสียง /t/ ชัดเจน (ลิ้นแตะปุ่มเหงือกด้านบน) ไม่ต้องแลบลิ้นเหมือน three",
+      "en": "Start cleanly with a crisp /t/ behind your upper teeth; keep your tongue inside your mouth."
+    },
+    "example": "They planted an oak tree in the backyard."
+  },
+  {
+    "id": "mp-117",
+    "word": "think",
+    "ipa": "/θɪŋk/",
+    "commonWrong": {
+      "th": "ซิงค์ หรือ ทิงค์",
+      "en": "/sɪŋk/ or /tɪŋk/ (substituting /s/ or /t/ for /θ/)"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "คิด นึก",
+      "en": "to have a particular opinion, belief, or idea"
+    },
+    "tip": {
+      "th": "ออกเสียง /θ/ ด้วยการเป่าลมผ่านปลายลิ้นระหว่างฟัน ไม่ใช่เสียง /s/ (ซิงค์)",
+      "en": "Place your tongue tip between your teeth for /θ/ so it doesn't turn into 'sink'."
+    },
+    "example": "Let me think about your offer overnight."
+  },
+  {
+    "id": "mp-118",
+    "word": "sink",
+    "ipa": "/sɪŋk/",
+    "commonWrong": {
+      "th": "ทิงค์ หรือ ชิงค์",
+      "en": "/θɪŋk/ or /ʃɪŋk/ (mispronouncing initial /s/)"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "จม; อ่างล้างจาน/ล้างหน้า",
+      "en": "to go down below the surface; a basin with a faucet"
+    },
+    "tip": {
+      "th": "เก็บปลายลิ้นไว้หลังฟันเพื่อออกเสียง /s/ คมชัด แยกจากคำว่า think (/θɪŋk/)",
+      "en": "Keep your tongue behind your teeth for a crisp /s/, contrasting with 'think'."
+    },
+    "example": "Put the dirty dishes in the kitchen sink."
+  },
+  {
+    "id": "mp-119",
+    "word": "very",
+    "ipa": "/ˈveri/",
+    "commonWrong": {
+      "th": "เว-รี่ (ใช้ ว แหวน /w/)",
+      "en": "/ˈweri/ (substituting /w/ for /v/)"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "มาก อย่างยิ่ง",
+      "en": "to a high degree; extremely"
+    },
+    "tip": {
+      "th": "ใช้ฟันบนแตะริมฝีปากล่างเบาๆ แล้วสั่นเสียง /v/ อย่าห่อปากเป็น ว แหวน (/w/)",
+      "en": "Gently rest your top teeth on your bottom lip for /v/—do not round your lips into /w/."
+    },
+    "example": "Thank you very much for your help."
+  },
+  {
+    "id": "mp-120",
+    "word": "wary",
+    "ipa": "/ˈweri/",
+    "commonWrong": {
+      "th": "เว-รี่ (เสียง /v/) หรือ วอ-รี่",
+      "en": "/ˈveri/ or /ˈwɔːri/ (using /v/ or wrong vowel)"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "ระมัดระวังตัว ไม่ไว้ใจง่ายๆ",
+      "en": "feeling or showing caution about possible dangers"
+    },
+    "tip": {
+      "th": "ห่อปากกลมออกเสียง /w/ ตามด้วยสระ /e/ คล้องจองกับ hair + y (/ˈweri/)",
+      "en": "Round your lips for /w/ and use the /er/ vowel—it rhymes with 'hairy', not 'sorry'."
+    },
+    "example": "Be wary of emails asking for your password."
+  },
+  {
+    "id": "mp-121",
+    "word": "vine",
+    "ipa": "/vaɪn/",
+    "commonWrong": {
+      "th": "ไวน์",
+      "en": "/waɪn/ (replacing /v/ with /w/, sounding like 'wine')"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "เถาองุ่น ไม้เลื้อย",
+      "en": "a climbing or trailing woody-stemmed plant, especially a grapevine"
+    },
+    "tip": {
+      "th": "กัดริมฝีปากล่างเบาๆ เพื่อออกเสียง /v/ (ไฝน์) ให้ต่างจากคำว่า wine (/waɪn/)",
+      "en": "Use upper teeth on lower lip for /v/ so 'vine' stays distinct from 'wine'."
+    },
+    "example": "Tomatoes taste sweeter when ripened on the vine."
+  },
+  {
+    "id": "mp-122",
+    "word": "wine",
+    "ipa": "/waɪn/",
+    "commonWrong": {
+      "th": "ไฝน์ (ออกเสียง /v/)",
+      "en": "/vaɪn/ (overcorrecting /w/ to /v/)"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "ไวน์ เหล้าองุ่น",
+      "en": "an alcoholic drink made from fermented grape juice"
+    },
+    "tip": {
+      "th": "ห่อริมฝีปากกลมแล้วปล่อยเสียง /w/ (ไวน์) อย่าให้ฟันบนแตะริมฝีปากล่าง",
+      "en": "Round both lips for /w/ without letting your upper teeth touch your lower lip."
+    },
+    "example": "Would you like a glass of red wine?"
+  },
+  {
+    "id": "mp-123",
+    "word": "rice",
+    "ipa": "/raɪs/",
+    "commonWrong": {
+      "th": "ไลซ์",
+      "en": "/laɪs/ (replacing /r/ with /l/, sounding like 'lice')"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "ข้าว",
+      "en": "starchy cereal grains used as a staple food"
+    },
+    "tip": {
+      "th": "ม้วนปลายลิ้นขึ้นโดยไม่แตะเพดานปากเพื่อออกเสียง /r/ อย่าให้ลิ้นแตะหลังฟันเป็น /l/",
+      "en": "Curl your tongue back slightly without touching the roof of your mouth for /r/."
+    },
+    "example": "Steamed jasmine rice goes well with curry."
+  },
+  {
+    "id": "mp-124",
+    "word": "lice",
+    "ipa": "/laɪs/",
+    "commonWrong": {
+      "th": "ไรซ์",
+      "en": "/raɪs/ (replacing /l/ with /r/, sounding like 'rice')"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "เหา (พหูพจน์ของ louse)",
+      "en": "small parasitic insects (plural of louse)"
+    },
+    "tip": {
+      "th": "แตะปลายลิ้นที่ปุ่มเหงือกหลังฟันบนให้ชัดเป็นเสียง /l/ แยกจากคำว่า rice",
+      "en": "Press your tongue tip firmly behind your upper teeth for a clear /l/."
+    },
+    "example": "The school nurse checked the children for head lice."
+  },
+  {
+    "id": "mp-125",
+    "word": "glass",
+    "ipa": "/ɡlæs/",
+    "commonWrong": {
+      "th": "กราส (สับสน /l/ กับ /r/)",
+      "en": "/ɡræs/ (confusing the /l/ cluster with /r/)"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "แก้ว กระจก",
+      "en": "a hard transparent substance; a drinking container"
+    },
+    "tip": {
+      "th": "ออกเสียงควบกล้ำ /ɡl/ โดยให้ปลายลิ้นแตะปุ่มเหงือกหลังฟันบน ระวังอย่ากลายเป็น grass",
+      "en": "Touch your tongue tip behind your top teeth for the /l/ in /ɡl/ so it doesn't sound like 'grass'."
+    },
+    "example": "Please pour some water into a clean glass."
+  },
+  {
+    "id": "mp-126",
+    "word": "grass",
+    "ipa": "/ɡræs/",
+    "commonWrong": {
+      "th": "กลาส (สับสน /r/ กับ /l/)",
+      "en": "/ɡlæs/ (confusing the /r/ cluster with /l/)"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "หญ้า สนามหญ้า",
+      "en": "short green plants covering lawns and fields"
+    },
+    "tip": {
+      "th": "ออกเสียงควบกล้ำ /ɡr/ โดยห่อลิ้นลอยไว้ในปากไม่แตะเพดานปาก ต่างจาก glass",
+      "en": "Keep your tongue tip floating (not touching the ridge) for /r/ in /ɡr/."
+    },
+    "example": "The morning dew made the grass sparkle."
+  },
+  {
+    "id": "mp-127",
+    "word": "cloth",
+    "ipa": "/klɔːθ/",
+    "commonWrong": {
+      "th": "โคลธ (สับสนกับกริยา clothe)",
+      "en": "/kloʊð/ (confusing 'cloth' with the verb 'clothe')"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "ผ้า ผืนผ้า",
+      "en": "woven or felted fabric"
+    },
+    "tip": {
+      "th": "สระ /ɔː/ (ออ) และลงท้ายด้วย /θ/ แบบไม่สั่นคอ ไม่ใช่เสียง /oʊð/ เหมือน clothe",
+      "en": "Uses the /ɔː/ vowel and voiceless /θ/—unlike the verb 'clothe' (/kloʊð/)."
+    },
+    "example": "Wipe the table with a damp cloth."
+  },
+  {
+    "id": "mp-128",
+    "word": "close",
+    "ipa": "/kloʊz/",
+    "commonWrong": {
+      "th": "โคลส (ลงท้าย /s/ เมื่อใช้เป็นกริยา)",
+      "en": "/kloʊs/ (using voiceless /s/ for the verb 'to shut')"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "ปิด (กริยา); ใกล้ (คำคุณศัพท์อ่าน /kloʊs/)",
+      "en": "to shut (verb /kloʊz/); near (adjective /kloʊs/)"
+    },
+    "tip": {
+      "th": "ถ้าเป็นกริยา 'ปิด' ลงท้ายด้วยเสียงสั่น /z/ (โคลซ) แต่ถ้าแปลว่า 'ใกล้' ลงท้ายด้วย /s/ (โคลส)",
+      "en": "Pronounce with /z/ for the verb 'shut', and with /s/ for the adjective 'near'."
+    },
+    "example": "Please close the door behind you."
+  },
+  {
+    "id": "mp-129",
+    "word": "breath",
+    "ipa": "/breθ/",
+    "commonWrong": {
+      "th": "บรีธ (สับสนกับกริยา breathe)",
+      "en": "/briːð/ (confusing the noun 'breath' with the verb 'breathe')"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "ลมหายใจ (คำนาม)",
+      "en": "the air taken into or expelled from the lungs (noun)"
+    },
+    "tip": {
+      "th": "คำนามไม่มีตัว e ปิดท้าย ใช้สระสั้น /e/ และเสียง /θ/ ไม่สั่นคอ (เบรธ)",
+      "en": "No final 'e': short /e/ vowel and voiceless /θ/, rhyming with 'death'."
+    },
+    "example": "Take a deep breath before you begin."
+  },
+  {
+    "id": "mp-130",
+    "word": "breathe",
+    "ipa": "/briːð/",
+    "commonWrong": {
+      "th": "เบรธ (ใช้สระสั้นเหมือนคำนาม breath)",
+      "en": "/breθ/ (confusing the verb 'breathe' with the noun 'breath')"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "หายใจ (กริยา)",
+      "en": "to inhale and exhale air (verb)"
+    },
+    "tip": {
+      "th": "กริยามีตัว e ปิดท้าย ออกเสียงสระยาว /iː/ และลงท้าย /ð/ แบบสั่นคอ (บรีธ)",
+      "en": "The final 'e' makes the vowel long /iː/ and the 'th' voiced /ð/."
+    },
+    "example": "It is easier to breathe in fresh mountain air."
+  },
+  {
+    "id": "mp-131",
+    "word": "bath",
+    "ipa": "/bæθ/",
+    "commonWrong": {
+      "th": "เบธ หรือ บาท",
+      "en": "/beɪð/ or /bɑːt/ (confusing with 'bathe' or dropping /θ/)"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "การอาบน้ำ อ่างอาบน้ำ (คำนาม)",
+      "en": "an act of washing the body in a tub; a bathtub (noun)"
+    },
+    "tip": {
+      "th": "คำนามใช้สระ /æ/ (แบธ) และลงท้ายด้วย /θ/ ไม่สั่นคอ ต่างจากกริยา bathe",
+      "en": "Uses /æ/ and voiceless /θ/ in American English, distinct from the verb 'bathe'."
+    },
+    "example": "She relaxed in a warm bath after work."
+  },
+  {
+    "id": "mp-132",
+    "word": "bathe",
+    "ipa": "/beɪð/",
+    "commonWrong": {
+      "th": "แบธ (ออกเสียงเหมือนคำนาม bath)",
+      "en": "/bæθ/ (missing the long /eɪ/ and voiced /ð/)"
+    },
+    "category": "Minimal Pairs",
+    "meaning": {
+      "th": "อาบน้ำ ชำระล้าง (กริยา)",
+      "en": "to wash oneself or someone else in water (verb)"
+    },
+    "tip": {
+      "th": "ตัว e ปิดท้ายทำให้สระเปลี่ยนเป็น /eɪ/ (เบธ) และ th ออกเสียงสั่นคอ /ð/",
+      "en": "The silent 'e' shifts the vowel to /eɪ/ and voices 'th' to /ð/."
+    },
+    "example": "We need to bathe the dog after his muddy walk."
+  },
+  {
+    "id": "mp-133",
+    "word": "youth",
+    "ipa": "/juːθ/",
+    "commonWrong": {
+      "th": "ยัท หรือ ยูส",
+      "en": "/jʌθ/ or /juːs/ (wrong vowel or replacing /θ/ with /s/)"
+    },
+    "category": "Everyday Tricky Words",
+    "meaning": {
+      "th": "วัยหนุ่มสาว เยาวชน",
+      "en": "the period between childhood and adult age; young people"
+    },
+    "tip": {
+      "th": "สระ /uː/ (ยูธ) และลงท้ายด้วยลม /θ/ ไม่ใช่สระสั้น /ʌ/ หรือเสียง /s/",
+      "en": "Pronounced with long /uː/ and voiceless /θ/, rhyming with 'truth'."
+    },
+    "example": "She spent her youth traveling around Asia."
+  },
+  {
+    "id": "mp-134",
+    "word": "height",
+    "ipa": "/haɪt/",
+    "commonWrong": {
+      "th": "เฮท หรือ ไฮธ",
+      "en": "/heɪt/ or /haɪθ/ (pronouncing like 'weight' or adding /θ/)"
+    },
+    "category": "Everyday Tricky Words",
+    "meaning": {
+      "th": "ความสูง ส่วนสูง",
+      "en": "the measurement of how tall someone or something is"
+    },
+    "tip": {
+      "th": "อ่านว่า /haɪt/ (ไฮท์) คล้องจองกับ high และ kite ไม่ใช่ เฮท และไม่มีเสียง /θ/ ท้ายคำ",
+      "en": "Sounds like 'high' + 't' (/haɪt/), not /heɪt/ and never with a 'th' at the end."
+    },
+    "example": "Please write your height and weight on the form."
+  },
+  {
+    "id": "mp-135",
+    "word": "weight",
+    "ipa": "/weɪt/",
+    "commonWrong": {
+      "th": "ไวท์ หรือ เวทท์ (ออกเสียง gh)",
+      "en": "/waɪt/ (confusing ei with the /aɪ/ in 'height')"
+    },
+    "category": "Everyday Tricky Words",
+    "meaning": {
+      "th": "น้ำหนัก",
+      "en": "how heavy a person or object is"
+    },
+    "tip": {
+      "th": "ออกเสียง /weɪt/ (เวท) เหมือนคำว่า wait เป๊ะๆ แม้สะกดด้วย eigh",
+      "en": "Homophone of 'wait' (/weɪt/)—completely different vowel from 'height'."
+    },
+    "example": "Check the baggage weight before going to the airport."
+  },
+  {
+    "id": "mp-136",
+    "word": "weird",
+    "ipa": "/wɪrd/",
+    "commonWrong": {
+      "th": "แวร์ด หรือ เวย์ด",
+      "en": "/werd/ or /weɪrd/ (misreading the 'ei' spelling)"
+    },
+    "category": "Everyday Tricky Words",
+    "meaning": {
+      "th": "แปลก ประหลาด",
+      "en": "very strange or unusual"
+    },
+    "tip": {
+      "th": "อ่านว่า เวียร์ด (/wɪrd/) คล้องจองกับ beard และ feared",
+      "en": "Pronounced /wɪrd/, rhyming with 'beard' and 'feared'."
+    },
+    "example": "That movie had a really weird ending."
+  },
+  {
+    "id": "mp-137",
+    "word": "foreign",
+    "ipa": "/ˈfɔːrən/",
+    "commonWrong": {
+      "th": "ฟอ-เรน หรือ ฟอ-เรจน์",
+      "en": "/ˈfɔːreɪn/ or /ˈfɒrɪɡn/ (pronouncing silent 'g' or stressing -eign)"
+    },
+    "category": "Tricky Endings",
+    "meaning": {
+      "th": "ต่างประเทศ ต่างชาติ",
+      "en": "from or relating to another country"
+    },
+    "tip": {
+      "th": "ตัว g ไม่ออกเสียง และพยางค์หลังลดรูปเป็นเสียงสั้น /ən/ อ่านว่า ฟอ-เริน",
+      "en": "The 'g' is silent and '-eign' reduces to a quick /ən/: FOR-uhn."
+    },
+    "example": "Learning a foreign language opens new opportunities."
+  },
+  {
+    "id": "mp-138",
+    "word": "reign",
+    "ipa": "/reɪn/",
+    "commonWrong": {
+      "th": "เรกน์ หรือ รีน",
+      "en": "/reɪɡn/ or /riːn/ (pronouncing silent 'g' or wrong vowel)"
+    },
+    "category": "Tricky Endings",
+    "meaning": {
+      "th": "ครองราชย์ รัชสมัย",
+      "en": "the period during which a monarch rules; to rule"
+    },
+    "tip": {
+      "th": "ตัว g ไม่ออกเสียง ทำให้อ่านเหมือนคำว่า rain (/reɪn/) ทุกประการ",
+      "en": "Silent 'g'—it is pronounced identically to 'rain' and 'rein'."
+    },
+    "example": "Trade flourished during the queen's long reign."
+  },
+  {
+    "id": "mp-139",
+    "word": "sovereign",
+    "ipa": "/ˈsɑːvrən/",
+    "commonWrong": {
+      "th": "ซอฟ-เวอ-เรน",
+      "en": "/ˈsɒvəreɪn/ (pronouncing -eign as /eɪn/)"
+    },
+    "category": "Tricky Endings",
+    "meaning": {
+      "th": "มีอำนาจอธิปไตย กษัตริย์ ผู้ปกครอง",
+      "en": "possessing supreme power; a supreme ruler or monarch"
+    },
+    "tip": {
+      "th": "ออกเสียง 2 พยางค์หลัก ซอฟ-เริน (/ˈsɑːvrən/) ไม่ออกเสียง g และ -eign เป็นเสียงสั้น /ən/",
+      "en": "Usually 2 syllables (/ˈsɑːvrən/), with a silent 'g' and unstressed /ən/ ending."
+    },
+    "example": "Every sovereign nation has the right to make its own laws."
+  },
+  {
+    "id": "mp-140",
+    "word": "recipe",
+    "ipa": "/ˈresəpi/",
+    "commonWrong": {
+      "th": "รี-ไซพ์",
+      "en": "/rɪˈsaɪp/ (reading it as two syllables with silent final e)"
+    },
+    "category": "Everyday Tricky Words",
+    "meaning": {
+      "th": "สูตรอาหาร วิธีทำอาหาร",
+      "en": "a set of instructions for preparing a dish"
+    },
+    "tip": {
+      "th": "มี 3 พยางค์! ตัว e สุดท้ายไม่ออกเสียงเงียบ แต่ต้องอ่านว่า เร-ซะ-พี (/ˈresəpi/)",
+      "en": "Three syllables! The final 'e' is pronounced /i/: RES-uh-pee."
+    },
+    "example": "My grandmother gave me her secret soup recipe."
+  },
+  {
+    "id": "mp-141",
+    "word": "premise",
+    "ipa": "/ˈpremɪs/",
+    "commonWrong": {
+      "th": "พรี-ไมซ์",
+      "en": "/prɪˈmaɪz/ (making -ise rhyme with 'wise')"
+    },
+    "category": "Tricky Endings",
+    "meaning": {
+      "th": "ข้อตั้ง หลักฐานอ้างอิงเบื้องต้น",
+      "en": "a previous statement or proposition from which a conclusion follows"
+    },
+    "tip": {
+      "th": "เน้นพยางค์แรก พเรม-อิส (/ˈpremɪs/) ลงท้ายด้วย /ɪs/ ไม่ใช่ /aɪz/",
+      "en": "Stress the first syllable and end with /ɪs/ (like 'miss'), not /aɪz/."
+    },
+    "example": "The entire argument rests on a flawed premise."
+  },
+  {
+    "id": "mp-142",
+    "word": "promise",
+    "ipa": "/ˈprɑːmɪs/",
+    "commonWrong": {
+      "th": "พรอ-ไมซ์",
+      "en": "/ˈprɑːmaɪz/ (mispronouncing -ise as /aɪz/)"
+    },
+    "category": "Tricky Endings",
+    "meaning": {
+      "th": "สัญญา คำมั่นสัญญา",
+      "en": "a declaration that one will do or refrain from doing something"
+    },
+    "tip": {
+      "th": "พยางค์หลังไม่เน้นเสียง อ่านว่า พรม-อิส (/ˈprɑːmɪs/) ลงท้าย /ɪs/ ไม่ใช่ /aɪz/",
+      "en": "Ends with a quick, unstressed /ɪs/ (PROM-iss), never /aɪz/."
+    },
+    "example": "You should always keep a promise once you make it."
+  },
+  {
+    "id": "mp-143",
+    "word": "purchase",
+    "ipa": "/ˈpɜːrtʃəs/",
+    "commonWrong": {
+      "th": "เพอร์-เชส (เน้น/ลากเสียง chase)",
+      "en": "/ˈpɜːrtʃeɪs/ (pronouncing -chase like the word 'chase')"
+    },
+    "category": "Tricky Endings",
+    "meaning": {
+      "th": "ซื้อ การสั่งซื้อ",
+      "en": "to buy; something that has been bought"
+    },
+    "tip": {
+      "th": "พยางค์หลังลดรูปเป็นสระเออะ /əs/ อ่านว่า เพอร์-เชิส ไม่ใช่ เพอร์-เชส",
+      "en": "Unstressed second syllable reduces to /tʃəs/ (PUR-chuhs), not 'chase'."
+    },
+    "example": "Keep your receipt as proof of purchase."
+  },
+  {
+    "id": "mp-144",
+    "word": "surface",
+    "ipa": "/ˈsɜːrfəs/",
+    "commonWrong": {
+      "th": "เซอร์-เฟส (อ่านท้ายเหมือน face)",
+      "en": "/ˈsɜːrfeɪs/ (pronouncing -face like the word 'face')"
+    },
+    "category": "Tricky Endings",
+    "meaning": {
+      "th": "พื้นผิว ผิวหน้า",
+      "en": "the outside part or uppermost layer of something"
+    },
+    "tip": {
+      "th": "คำนามลงท้าย -face ที่ไม่เน้นเสียง ให้อ่านเป็น /fəs/ (เซอร์-เฟิส) ไม่ใช่ เฟส",
+      "en": "Unstressed '-face' reduces to /fəs/ (SUR-fuhs), not 'face'."
+    },
+    "example": "Bubbles rose slowly to the surface of the pond."
+  },
+  {
+    "id": "mp-145",
+    "word": "purpose",
+    "ipa": "/ˈpɜːrpəs/",
+    "commonWrong": {
+      "th": "เพอร์-โพส (อ่านท้ายเหมือน pose)",
+      "en": "/ˈpɜːrpoʊz/ (pronouncing -pose like the word 'pose')"
+    },
+    "category": "Tricky Endings",
+    "meaning": {
+      "th": "จุดประสงค์ เป้าหมาย",
+      "en": "the reason for which something is done or created"
+    },
+    "tip": {
+      "th": "พยางค์หลังลดรูปเป็น /pəs/ อ่านว่า เพอร์-เพิส ไม่ใช่ เพอร์-โพส",
+      "en": "Ends with an unstressed /pəs/ (PUR-puhs), not 'pose'."
+    },
+    "example": "What is the main purpose of this meeting?"
+  },
+  {
+    "id": "mp-146",
+    "word": "tortoise",
+    "ipa": "/ˈtɔːrtəs/",
+    "commonWrong": {
+      "th": "ทอร์-ทอยส์",
+      "en": "/ˈtɔːrtɔɪz/ (reading -oise like 'noise')"
+    },
+    "category": "Tricky Endings",
+    "meaning": {
+      "th": "เต่าบก",
+      "en": "a slow-moving land-dwelling turtle with a domed shell"
+    },
+    "tip": {
+      "th": "คำนี้ -oise ไม่ได้อ่านว่า ออยส์ แต่ลดรูปเป็น /əs/ อ่านว่า ทอร์-เทิส",
+      "en": "Unlike 'noise', '-oise' here reduces to /əs/: TOR-tuhs."
+    },
+    "example": "A giant tortoise can live for over a hundred years."
+  },
+  {
+    "id": "mp-147",
+    "word": "turquoise",
+    "ipa": "/ˈtɜːrkwɔɪz/",
+    "commonWrong": {
+      "th": "เทอร์-ควาส หรือ เทอร์-คอยส์ (ตกเสียง w)",
+      "en": "/ˈtɜːrkwɑːz/ or /ˈtɜːrkɔɪs/ (dropping /w/ or voicing)"
+    },
+    "category": "Tricky Endings",
+    "meaning": {
+      "th": "สีฟ้าอมเขียว พลอยเทอร์ควอยซ์",
+      "en": "a greenish-blue mineral or color"
+    },
+    "tip": {
+      "th": "ต่างจาก tortoise! คำนี้ออกเสียงควบ /kwɔɪz/ (เทอร์-ควอยซ) ลงท้ายเสียง /z/",
+      "en": "Unlike 'tortoise', '-oise' here sounds like /ɔɪz/ after /kw/: TUR-kwoyz."
+    },
+    "example": "The tropical bay was a stunning shade of turquoise."
+  },
+  {
+    "id": "mp-148",
+    "word": "awry",
+    "ipa": "/əˈraɪ/",
+    "commonWrong": {
+      "th": "ออ-รี่",
+      "en": "/ˈɔːri/ (stressing first syllable and missing /aɪ/)"
+    },
+    "category": "Everyday Tricky Words",
+    "meaning": {
+      "th": "ผิดพลาด ผิดแผน เบี้ยว",
+      "en": "away from the expected course; amiss or crooked"
+    },
+    "tip": {
+      "th": "ลงน้ำหนักพยางค์หลัง อะ-ไร (/əˈraɪ/) คล้องจองกับคำว่า try และ cry",
+      "en": "Stress the second syllable: uh-RYE (/əˈraɪ/), rhyming with 'try'."
+    },
+    "example": "Our vacation plans went awry when the flight was canceled."
+  },
+  {
+    "id": "mp-149",
+    "word": "albeit",
+    "ipa": "/ɔːlˈbiːɪt/",
+    "commonWrong": {
+      "th": "แอล-เบท หรือ ออล-ไบท์",
+      "en": "/ˈælbeɪt/ or /ɔːlˈbaɪt/ (combining ei into one vowel)"
+    },
+    "category": "Everyday Tricky Words",
+    "meaning": {
+      "th": "แม้ว่า ถึงแม้จะ",
+      "en": "although; even though"
+    },
+    "tip": {
+      "th": "มาจาก all + be + it จึงอ่านแยก 3 พยางค์ว่า ออล-บี-อิท (/ɔːlˈbiːɪt/)",
+      "en": "Think 'all-be-it'—three distinct syllables with stress on 'be': awl-BEE-it."
+    },
+    "example": "He accepted the job, albeit with some hesitation."
+  },
+  {
+    "id": "mp-150",
+    "word": "subtlety",
+    "ipa": "/ˈsʌtəlti/",
+    "commonWrong": {
+      "th": "ซับ-เทิล-ตี้ (ออกเสียงตัว b)",
+      "en": "/ˈsʌbtəlti/ (pronouncing the silent 'b')"
+    },
+    "category": "Everyday Tricky Words",
+    "meaning": {
+      "th": "ความละเอียดอ่อน ความแยบยล",
+      "en": "the quality of being delicate, understated, or hard to detect"
+    },
+    "tip": {
+      "th": "ตัว b ไม่ออกเสียง! อ่านว่า ซัท-เทิล-ที (/ˈsʌtəlti/) เช่นเดียวกับ subtle",
+      "en": "The 'b' is completely silent, just like in 'subtle': SUT-uhl-tee."
+    },
+    "example": "She handled the sensitive topic with great subtlety."
+  }
+]

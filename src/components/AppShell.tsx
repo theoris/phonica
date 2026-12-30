@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { BookA, BookOpen, FolderHeart, Mic, Settings } from 'lucide-react';
+import { AlertCircle, BookA, BookOpen, FolderHeart, Mic, Settings } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { useApp } from '../context/AppContext';
 import type { ActiveTab } from '../types/domain';
@@ -8,6 +8,7 @@ import { AnimeMascot } from './AnimeMascot';
 const NAV_ITEMS: Array<{ id: ActiveTab; labelKey: string; icon: typeof BookOpen }> = [
   { id: 'learn', labelKey: 'navLearn', icon: BookOpen },
   { id: 'ipa', labelKey: 'navIpa', icon: BookA },
+  { id: 'tricky', labelKey: 'navTricky', icon: AlertCircle },
   { id: 'practice', labelKey: 'navPractice', icon: Mic },
   { id: 'library', labelKey: 'navLibrary', icon: FolderHeart },
   { id: 'settings', labelKey: 'navSettings', icon: Settings }
@@ -89,7 +90,7 @@ export function AppShell({ children }: { children: ReactNode }) {
               type="button"
               aria-current={active ? 'page' : undefined}
               onClick={() => setActiveTab(id)}
-              className={`flex flex-col items-center gap-0.5 px-3 py-1 rounded-xl text-[11px] font-bold transition ${
+              className={`flex flex-col items-center gap-0.5 px-1.5 py-1 rounded-xl text-[10px] font-bold transition ${
                 active
                   ? 'bg-amber-300 text-slate-950 border-2 border-slate-900 shadow-[2px_2px_0_#0f172a]'
                   : 'text-slate-600 border-2 border-transparent'

@@ -1,0 +1,952 @@
+[
+  {
+    "id": "mp-001",
+    "word": "receipt",
+    "ipa": "/rɪˈsiːt/",
+    "commonWrong": {
+      "th": "รี-ซีปต์",
+      "en": "/rɪˈsiːpt/ (pronouncing the silent 'p')"
+    },
+    "category": "Silent Letters",
+    "meaning": {
+      "th": "ใบเสร็จรับเงิน",
+      "en": "a printed or digital proof of payment"
+    },
+    "tip": {
+      "th": "ตัว p ไม่ออกเสียง ออกเสียงว่า 'รี-ซีท'",
+      "en": "The letter 'p' is silent; stress the second syllable."
+    },
+    "example": "Please keep the receipt for your warranty."
+  },
+  {
+    "id": "mp-002",
+    "word": "debt",
+    "ipa": "/dɛt/",
+    "commonWrong": {
+      "th": "เด็บท์",
+      "en": "/dɛbt/ (pronouncing the silent 'b')"
+    },
+    "category": "Silent Letters",
+    "meaning": {
+      "th": "หนี้สิน",
+      "en": "money that is owed to someone"
+    },
+    "tip": {
+      "th": "ตัว b ไม่ออกเสียง ออกเสียงว่า 'เด็ท'",
+      "en": "Ignore the 'b' completely; it rhymes with 'bet'."
+    },
+    "example": "She worked hard to pay off her student debt."
+  },
+  {
+    "id": "mp-003",
+    "word": "subtle",
+    "ipa": "/ˈsʌtəl/",
+    "commonWrong": {
+      "th": "ซับ-เทิล",
+      "en": "/ˈsʌbtəl/ (pronouncing the silent 'b')"
+    },
+    "category": "Silent Letters",
+    "meaning": {
+      "th": "ละเอียดอ่อน, แยบยล, เล็กน้อยจนสังเกตยาก",
+      "en": "delicate, understated, or not immediately obvious"
+    },
+    "tip": {
+      "th": "ตัว b ไม่ออกเสียง ออกเสียงว่า 'ซัท-เทิล'",
+      "en": "The 'b' is silent; pronounce it like 'suttle'."
+    },
+    "example": "There is a subtle difference between the two flavors."
+  },
+  {
+    "id": "mp-004",
+    "word": "island",
+    "ipa": "/ˈaɪlənd/",
+    "commonWrong": {
+      "th": "อิส-แลนด์",
+      "en": "/ˈɪslənd/ (pronouncing the 's' and short 'i')"
+    },
+    "category": "Silent Letters",
+    "meaning": {
+      "th": "เกาะ",
+      "en": "a piece of land completely surrounded by water"
+    },
+    "tip": {
+      "th": "ตัว s ไม่ออกเสียง และ i ออกเสียง 'อาย' เป็น 'อาย-เลินด์'",
+      "en": "The 's' is silent; say 'eye-land'."
+    },
+    "example": "They spent their honeymoon on a tropical island."
+  },
+  {
+    "id": "mp-005",
+    "word": "Wednesday",
+    "ipa": "/ˈwɛnzdeɪ/",
+    "commonWrong": {
+      "th": "เว็ด-เนส-เดย์",
+      "en": "/ˈwɛdnɛsdeɪ/ (pronouncing three syllables)"
+    },
+    "category": "Silent Letters",
+    "meaning": {
+      "th": "วันพุธ",
+      "en": "the day of the week between Tuesday and Thursday"
+    },
+    "tip": {
+      "th": "ไม่ออกเสียงตัว d และ e ตัวแรก ออกเสียง 2 พยางค์ว่า 'เว็นซ-เดย์'",
+      "en": "Drop the 'd' and reduce to two syllables: 'Wenz-day'."
+    },
+    "example": "Our team meeting is scheduled for Wednesday morning."
+  },
+  {
+    "id": "mp-006",
+    "word": "salmon",
+    "ipa": "/ˈsæmən/",
+    "commonWrong": {
+      "th": "แซล-มอน",
+      "en": "/ˈsælmən/ (pronouncing the silent 'l')"
+    },
+    "category": "Silent Letters",
+    "meaning": {
+      "th": "ปลาแซลมอน",
+      "en": "a large silver-skinned fish with pink flesh"
+    },
+    "tip": {
+      "th": "ตัว l ไม่ออกเสียง ออกเสียงว่า 'แซม-เมิน'",
+      "en": "The 'l' is silent; say 'sam-uhn'."
+    },
+    "example": "Grilled salmon with lemon is my favorite dinner."
+  },
+  {
+    "id": "mp-007",
+    "word": "almond",
+    "ipa": "/ˈɑːmənd/",
+    "commonWrong": {
+      "th": "แอล-มอนด์",
+      "en": "/ˈælmənd/ (pronouncing the silent 'l')"
+    },
+    "category": "Silent Letters",
+    "meaning": {
+      "th": "อัลมอนด์",
+      "en": "an oval edible nut with a light brown shell"
+    },
+    "tip": {
+      "th": "ตัว l มักไม่ออกเสียง ออกเสียงว่า 'อา-เมินด์'",
+      "en": "In standard pronunciation, the 'l' is silent: 'ah-muhnd'."
+    },
+    "example": "I prefer almond milk in my morning coffee."
+  },
+  {
+    "id": "mp-008",
+    "word": "plumber",
+    "ipa": "/ˈplʌmər/",
+    "commonWrong": {
+      "th": "พลัม-เบอร์",
+      "en": "/ˈplʌmbər/ (pronouncing the silent 'b')"
+    },
+    "category": "Silent Letters",
+    "meaning": {
+      "th": "ช่างประปา",
+      "en": "a person who installs and repairs water pipes"
+    },
+    "tip": {
+      "th": "ตัว b ไม่ออกเสียง ออกเสียงว่า 'พลัม-เมอร์'",
+      "en": "The 'b' in '-mb-' is silent; pronounce it 'plum-er'."
+    },
+    "example": "We called a plumber to fix the leaking sink."
+  },
+  {
+    "id": "mp-009",
+    "word": "sword",
+    "ipa": "/sɔːrd/",
+    "commonWrong": {
+      "th": "สวอร์ด",
+      "en": "/swɔːrd/ (pronouncing the silent 'w')"
+    },
+    "category": "Silent Letters",
+    "meaning": {
+      "th": "ดาบ",
+      "en": "a weapon with a long metal blade and a hilt"
+    },
+    "tip": {
+      "th": "ตัว w ไม่ออกเสียง ออกเสียงว่า 'ซอร์ด'",
+      "en": "The 'w' is silent; it sounds like 'sord'."
+    },
+    "example": "The museum displays a medieval steel sword."
+  },
+  {
+    "id": "mp-010",
+    "word": "castle",
+    "ipa": "/ˈkæsəl/",
+    "commonWrong": {
+      "th": "แคส-เทิล",
+      "en": "/ˈkæstəl/ (pronouncing the silent 't')"
+    },
+    "category": "Silent Letters",
+    "meaning": {
+      "th": "ปราสาท",
+      "en": "a large fortified building from medieval times"
+    },
+    "tip": {
+      "th": "ตัว t ไม่ออกเสียง ออกเสียงว่า 'แคส-เซิล' (หรือ คาส-เซิล แบบอังกฤษ)",
+      "en": "The 't' is silent; pronounce it 'kas-uhl'."
+    },
+    "example": "The old stone castle overlooks the entire valley."
+  },
+  {
+    "id": "mp-011",
+    "word": "colonel",
+    "ipa": "/ˈkɜːrnəl/",
+    "commonWrong": {
+      "th": "โค-โล-เนล",
+      "en": "/ˈkɒlənəl/ (reading the spelling literally)"
+    },
+    "category": "Classic Traps",
+    "meaning": {
+      "th": "พันเอก (ยศทหาร)",
+      "en": "a high-ranking military officer"
+    },
+    "tip": {
+      "th": "ออกเสียงเหมือนคำว่า kernel ว่า 'เคอร์-เนิล'",
+      "en": "Pronounced identically to 'kernel' despite the spelling."
+    },
+    "example": "The colonel addressed the troops before the march."
+  },
+  {
+    "id": "mp-012",
+    "word": "choir",
+    "ipa": "/ˈkwaɪər/",
+    "commonWrong": {
+      "th": "ชอย / ชอย-เออร์",
+      "en": "/tʃɔɪər/ (pronouncing 'ch' as in 'chair')"
+    },
+    "category": "Classic Traps",
+    "meaning": {
+      "th": "คณะนักร้องประสานเสียง",
+      "en": "an organized group of singers"
+    },
+    "tip": {
+      "th": "ขึ้นต้นด้วยเสียง /kw/ ออกเสียงว่า 'ไคว-เออร์'",
+      "en": "Starts with a 'kw' sound, like 'quire'."
+    },
+    "example": "She has been singing in the church choir for years."
+  },
+  {
+    "id": "mp-013",
+    "word": "chaos",
+    "ipa": "/ˈkeɪɑːs/",
+    "commonWrong": {
+      "th": "ชา-ออส",
+      "en": "/ˈtʃeɪɒs/ (pronouncing 'ch' as in 'church')"
+    },
+    "category": "Greek/Latin Traps",
+    "meaning": {
+      "th": "ความโกลาหล, ความวุ่นวาย",
+      "en": "complete disorder and confusion"
+    },
+    "tip": {
+      "th": "ch ออกเสียง /k/ ไม่ใช่ /tʃ/ ออกเสียงว่า 'เค-ออส'",
+      "en": "The 'ch' makes a hard 'k' sound: 'kay-oss'."
+    },
+    "example": "Heavy snow caused total chaos on the highways."
+  },
+  {
+    "id": "mp-014",
+    "word": "debris",
+    "ipa": "/dəˈbriː/",
+    "commonWrong": {
+      "th": "เด-บริส",
+      "en": "/ˈdɛbrɪs/ (pronouncing the silent 's')"
+    },
+    "category": "French Loanwords",
+    "meaning": {
+      "th": "เศษซากปรักหักพัง",
+      "en": "scattered fragments or remains of something destroyed"
+    },
+    "tip": {
+      "th": "ตัว s ท้ายคำไม่ออกเสียง ออกเสียงว่า 'เดอะ-บรี'",
+      "en": "French origin: the final 's' is silent; say 'duh-bree'."
+    },
+    "example": "Workers cleared the debris after the storm passed."
+  },
+  {
+    "id": "mp-015",
+    "word": "ballet",
+    "ipa": "/bæˈleɪ/",
+    "commonWrong": {
+      "th": "บัล-เล็ต",
+      "en": "/ˈbælɪt/ (pronouncing the silent 't')"
+    },
+    "category": "French Loanwords",
+    "meaning": {
+      "th": "บัลเลต์",
+      "en": "an artistic dance form with precise movements"
+    },
+    "tip": {
+      "th": "ตัว t ท้ายคำไม่ออกเสียง ออกเสียงว่า 'แบ-เลย์'",
+      "en": "The final 't' is silent; stress the second syllable: 'ba-lay'."
+    },
+    "example": "We bought front-row tickets to see the ballet."
+  },
+  {
+    "id": "mp-016",
+    "word": "buffet",
+    "ipa": "/bəˈfeɪ/",
+    "commonWrong": {
+      "th": "บัฟ-เฟ็ต",
+      "en": "/ˈbʌfɪt/ (pronouncing the silent 't' for the meal)"
+    },
+    "category": "French Loanwords",
+    "meaning": {
+      "th": "บุฟเฟต์ (อาหารที่ตักบริการตัวเอง)",
+      "en": "a meal where guests serve themselves from various dishes"
+    },
+    "tip": {
+      "th": "ตัว t ไม่ออกเสียง ออกเสียงว่า 'บะ-เฟย์' (หรือ บุฟ-เฟย์)",
+      "en": "For the food style, the 't' is silent: 'buh-fay'."
+    },
+    "example": "The hotel offers a generous breakfast buffet."
+  },
+  {
+    "id": "mp-017",
+    "word": "gourmet",
+    "ipa": "/ɡʊrˈmeɪ/",
+    "commonWrong": {
+      "th": "กูร์-เม็ต",
+      "en": "/ˈɡʊrmɪt/ (pronouncing the silent 't')"
+    },
+    "category": "French Loanwords",
+    "meaning": {
+      "th": "อาหารชั้นเลิศ, ผู้เชี่ยวชาญด้านอาหาร",
+      "en": "relating to high-quality food and drink"
+    },
+    "tip": {
+      "th": "ตัว t ท้ายคำไม่ออกเสียง ออกเสียงว่า 'กัวร์-เมย์'",
+      "en": "Silent 't' at the end; pronounce it 'goor-may'."
+    },
+    "example": "They opened a gourmet burger shop downtown."
+  },
+  {
+    "id": "mp-018",
+    "word": "mortgage",
+    "ipa": "/ˈmɔːrɡɪdʒ/",
+    "commonWrong": {
+      "th": "มอร์ต-เกจ",
+      "en": "/ˈmɔːrtɡeɪdʒ/ (pronouncing the silent 't')"
+    },
+    "category": "Silent Letters",
+    "meaning": {
+      "th": "การจำนอง, สินเชื่อบ้าน",
+      "en": "a loan taken out to buy property or land"
+    },
+    "tip": {
+      "th": "ตัว t ไม่ออกเสียง ออกเสียงว่า 'มอร์-กิดจ์'",
+      "en": "The 't' is silent and '-age' sounds like '-idge': 'mor-gij'."
+    },
+    "example": "They finally paid off their 30-year mortgage."
+  },
+  {
+    "id": "mp-019",
+    "word": "asthma",
+    "ipa": "/ˈæzmə/",
+    "commonWrong": {
+      "th": "แอสท์-มา",
+      "en": "/ˈæsθmə/ (pronouncing 'th')"
+    },
+    "category": "Silent Letters",
+    "meaning": {
+      "th": "โรคหอบหืด",
+      "en": "a respiratory condition causing difficulty breathing"
+    },
+    "tip": {
+      "th": "ตัว th ไม่ออกเสียง ออกเสียงว่า 'แอซ-มะ'",
+      "en": "The 'th' is silent; say 'az-muh'."
+    },
+    "example": "He carries an inhaler because of his asthma."
+  },
+  {
+    "id": "mp-020",
+    "word": "cupboard",
+    "ipa": "/ˈkʌbərd/",
+    "commonWrong": {
+      "th": "คัพ-บอร์ด",
+      "en": "/ˈkʌpbɔːrd/ (pronouncing 'p' and 'oar' fully)"
+    },
+    "category": "Silent Letters",
+    "meaning": {
+      "th": "ตู้เก็บของ, ตู้กับข้าว",
+      "en": "a cabinet with shelves for storing dishes or food"
+    },
+    "tip": {
+      "th": "ตัว p ไม่ออกเสียง และพยางค์หลังลดเสียงเป็น 'คับ-เบิร์ด'",
+      "en": "The 'p' is silent and the second vowel reduces: 'kub-erd'."
+    },
+    "example": "Put the clean plates back in the kitchen cupboard."
+  },
+  {
+    "id": "mp-021",
+    "word": "raspberry",
+    "ipa": "/ˈræzbɛri/",
+    "commonWrong": {
+      "th": "ราสป์-เบอร์-รี",
+      "en": "/ˈræspbɛri/ (pronouncing the silent 'p')"
+    },
+    "category": "Silent Letters",
+    "meaning": {
+      "th": "ผลราสป์เบอร์รี",
+      "en": "a small sweet red or black berry"
+    },
+    "tip": {
+      "th": "ตัว p ไม่ออกเสียง และ s ออกเสียง /z/ เป็น 'แรซ-เบอ-รี'",
+      "en": "The 'p' is silent and the 's' sounds like 'z': 'raz-ber-ee'."
+    },
+    "example": "She topped the cheesecake with fresh raspberry jam."
+  },
+  {
+    "id": "mp-022",
+    "word": "vegetable",
+    "ipa": "/ˈvɛdʒtəbəl/",
+    "commonWrong": {
+      "th": "เว-เจ-เท-เบิล",
+      "en": "/ˈvɛdʒɪteɪbəl/ (pronouncing four syllables with 'table')"
+    },
+    "category": "Reduced Syllables",
+    "meaning": {
+      "th": "ผัก",
+      "en": "a plant or part of a plant used as food"
+    },
+    "tip": {
+      "th": "ลดเหลือ 3 พยางค์ ไม่ออกเสียง e ตัวที่สอง ออกเสียงว่า 'เว็จ-ทะ-เบิล'",
+      "en": "Say it in three syllables, not four: 'vej-tuh-buhl'."
+    },
+    "example": "Eat at least one green vegetable with every meal."
+  },
+  {
+    "id": "mp-023",
+    "word": "comfortable",
+    "ipa": "/ˈkʌmftərbəl/",
+    "commonWrong": {
+      "th": "คอม-ฟอร์-เท-เบิล",
+      "en": "/ˈkʌmfɔːrteɪbəl/ (pronouncing four full syllables)"
+    },
+    "category": "Reduced Syllables",
+    "meaning": {
+      "th": "สะดวกสบาย",
+      "en": "providing physical ease and relaxation"
+    },
+    "tip": {
+      "th": "รวบเสียงเป็น 3 พยางค์ว่า 'คัมฟ์-เทอะ-เบิล'",
+      "en": "Commonly compressed into three syllables: 'kumf-ter-buhl'."
+    },
+    "example": "These walking shoes are remarkably comfortable."
+  },
+  {
+    "id": "mp-024",
+    "word": "chocolate",
+    "ipa": "/ˈtʃɑːklət/",
+    "commonWrong": {
+      "th": "ช็อก-โก-เลต",
+      "en": "/ˈtʃɒkəleɪt/ (pronouncing three syllables with 'late')"
+    },
+    "category": "Reduced Syllables",
+    "meaning": {
+      "th": "ช็อกโกแลต",
+      "en": "a sweet food made from roasted cacao seeds"
+    },
+    "tip": {
+      "th": "ลดเหลือ 2 พยางค์ ไม่ใช่ 'เลต' ออกเสียงว่า 'ช็อก-เลิท'",
+      "en": "Use two syllables, not three: 'chok-luht'."
+    },
+    "example": "Would you like a cup of hot chocolate?"
+  },
+  {
+    "id": "mp-025",
+    "word": "clothes",
+    "ipa": "/kloʊðz/",
+    "commonWrong": {
+      "th": "โคลธ-เธส",
+      "en": "/ˈkloʊðɪz/ (adding an extra syllable)"
+    },
+    "category": "Silent Letters",
+    "meaning": {
+      "th": "เสื้อผ้า",
+      "en": "items worn to cover the body"
+    },
+    "tip": {
+      "th": "มีแค่พยางค์เดียว มักออกเสียงคล้าย 'โคลซ'",
+      "en": "Always one syllable; in fast speech it sounds like 'kloze'."
+    },
+    "example": "Pack warm clothes for your trip to the mountains."
+  },
+  {
+    "id": "mp-026",
+    "word": "jewelry",
+    "ipa": "/ˈdʒuːəlri/",
+    "commonWrong": {
+      "th": "จิว-เวล-รี",
+      "en": "/ˈdʒuːwɛlri/ (over-stressing the middle syllable)"
+    },
+    "category": "Reduced Syllables",
+    "meaning": {
+      "th": "เครื่องประดับ",
+      "en": "decorative ornaments such as rings and necklaces"
+    },
+    "tip": {
+      "th": "ออกเสียงว่า 'จู-เอิล-รี' หรือรวบเป็น 'จูล-รี'",
+      "en": "Often flows smoothly as 'jool-ree' or 'joo-uhl-ree'."
+    },
+    "example": "She keeps her gold jewelry in a locked box."
+  },
+  {
+    "id": "mp-027",
+    "word": "iron",
+    "ipa": "/ˈaɪərn/",
+    "commonWrong": {
+      "th": "ไอ-รอน",
+      "en": "/ˈaɪrən/ (pronouncing 'r' before 'o')"
+    },
+    "category": "Classic Traps",
+    "meaning": {
+      "th": "เหล็ก, เตารีด",
+      "en": "a strong metal or an appliance for pressing clothes"
+    },
+    "tip": {
+      "th": "ออกเสียงเหมือนมี 'เอิร์น' ตามหลัง 'อาย' เป็น 'อาย-เอิร์น' (ไม่ใช่ อาย-รอน)",
+      "en": "Pronounced 'eye-urn', swapping the 'r' and 'o' sounds."
+    },
+    "example": "Spinach is naturally rich in dietary iron."
+  },
+  {
+    "id": "mp-028",
+    "word": "queue",
+    "ipa": "/kjuː/",
+    "commonWrong": {
+      "th": "เคว-เคว / คิว-อู",
+      "en": "/ˈkjuːjuː/ (trying to pronounce the trailing vowels)"
+    },
+    "category": "Silent Letters",
+    "meaning": {
+      "th": "แถว, คิว",
+      "en": "a line of people or items waiting for a turn"
+    },
+    "tip": {
+      "th": "ตัว ueue ท้ายคำไม่ออกเสียง ออกเสียงเหมือนตัวอักษร Q ว่า 'คิว'",
+      "en": "All four vowels after 'q' are silent; it sounds just like the letter 'Q'."
+    },
+    "example": "There was a long queue outside the ticket office."
+  },
+  {
+    "id": "mp-029",
+    "word": "suite",
+    "ipa": "/swiːt/",
+    "commonWrong": {
+      "th": "ซูท",
+      "en": "/suːt/ (confusing it with 'suit')"
+    },
+    "category": "French Loanwords",
+    "meaning": {
+      "th": "ห้องชุด (โรงแรม), ชุดโปรแกรม",
+      "en": "a set of connected rooms or related software tools"
+    },
+    "tip": {
+      "th": "ออกเสียงเหมือนคำว่า sweet ว่า 'สวีท' ไม่ใช่ 'ซูท'",
+      "en": "Pronounced identically to 'sweet', not 'suit'."
+    },
+    "example": "They upgraded our booking to a luxury suite."
+  },
+  {
+    "id": "mp-030",
+    "word": "cache",
+    "ipa": "/kæʃ/",
+    "commonWrong": {
+      "th": "แค-เช่ / แคช-เช่",
+      "en": "/ˈkæʃeɪ/ (pronouncing a final '-ay' sound)"
+    },
+    "category": "French Loanwords",
+    "meaning": {
+      "th": "หน่วยความจำแคช, ที่ซ่อนของ",
+      "en": "a hidden store or fast temporary computer memory"
+    },
+    "tip": {
+      "th": "ออกเสียงเหมือนคำว่า cash ว่า 'แคช' พยางค์เดียว",
+      "en": "Sounds exactly like 'cash'—one syllable, no '-ay' at the end."
+    },
+    "example": "Clear your browser cache if the page looks broken."
+  },
+  {
+    "id": "mp-031",
+    "word": "archive",
+    "ipa": "/ˈɑːrkaɪv/",
+    "commonWrong": {
+      "th": "อาร์-ชีฟ",
+      "en": "/ˈɑːrtʃaɪv/ (pronouncing 'ch' as in 'cheese')"
+    },
+    "category": "Greek/Latin Traps",
+    "meaning": {
+      "th": "คลังเอกสาร, หอจดหมายเหตุ, เก็บถาวร",
+      "en": "a collection of historical records or stored files"
+    },
+    "tip": {
+      "th": "ch ออกเสียง /k/ และ i ออกเสียง 'อาย' เป็น 'อาร์-ไคฟ์'",
+      "en": "The 'ch' is a hard 'k' and 'ive' rhymes with 'five': 'ar-kive'."
+    },
+    "example": "Older project files are moved to the digital archive."
+  },
+  {
+    "id": "mp-032",
+    "word": "gauge",
+    "ipa": "/ɡeɪdʒ/",
+    "commonWrong": {
+      "th": "กอจ / กาว-จ์",
+      "en": "/ɡɔːdʒ/ (pronouncing 'au' as 'aw')"
+    },
+    "category": "Classic Traps",
+    "meaning": {
+      "th": "มาตรวัด, ประเมิน",
+      "en": "an instrument for measuring, or to estimate"
+    },
+    "tip": {
+      "th": "สระ au ออกเสียง 'เอย์' เหมือนคำว่า age ออกเสียงว่า 'เกจ'",
+      "en": "Ignore the 'u'; it rhymes with 'page' and 'cage': 'gayj'."
+    },
+    "example": "Check the fuel gauge before starting the long drive."
+  },
+  {
+    "id": "mp-033",
+    "word": "genre",
+    "ipa": "/ˈʒɑːnrə/",
+    "commonWrong": {
+      "th": "เจน-เรอ",
+      "en": "/ˈdʒɛnrə/ (using a hard 'j' sound)"
+    },
+    "category": "French Loanwords",
+    "meaning": {
+      "th": "ประเภท, แนว (หนัง เพลง หนังสือ)",
+      "en": "a category of artistic composition, such as music or film"
+    },
+    "tip": {
+      "th": "ขึ้นต้นด้วยเสียง /ʒ/ (คล้าย 'ช' แบบสั่นเสียง) ออกเสียงว่า 'ฌอน-ระ'",
+      "en": "Starts with a soft 'zh' sound (as in 'measure'): 'zhon-ruh'."
+    },
+    "example": "Science fiction is my favorite literary genre."
+  },
+  {
+    "id": "mp-034",
+    "word": "niche",
+    "ipa": "/niːʃ/",
+    "commonWrong": {
+      "th": "นิช-เช่",
+      "en": "/ˈniːʃeɪ/ (adding an extra syllable at the end)"
+    },
+    "category": "French Loanwords",
+    "meaning": {
+      "th": "ตลาดเฉพาะกลุ่ม, ช่องทางเฉพาะ",
+      "en": "a specialized segment of a market or a suitable role"
+    },
+    "tip": {
+      "th": "ออกเสียงพยางค์เดียวว่า 'นีช' (หรือ นิทช์ แบบอเมริกันบางส่วน)",
+      "en": "One syllable only: 'neesh' (or 'nich' in US English), never 'nee-shay'."
+    },
+    "example": "The bakery found a profitable niche selling gluten-free bread."
+  },
+  {
+    "id": "mp-035",
+    "word": "epitome",
+    "ipa": "/ɪˈpɪtəmi/",
+    "commonWrong": {
+      "th": "เอ-พิ-โทม",
+      "en": "/ˈɛpɪtoʊm/ (treating the final 'e' as silent)"
+    },
+    "category": "Greek/Latin Traps",
+    "meaning": {
+      "th": "ตัวอย่างที่สมบูรณ์แบบ, สุดยอดของ...",
+      "en": "a person or thing that is a perfect example of a quality"
+    },
+    "tip": {
+      "th": "ตัว e ท้ายคำต้องออกเสียงด้วย (4 พยางค์) ว่า 'อิ-พิท-ทะ-มี'",
+      "en": "Four syllables—the final 'e' is pronounced: 'ih-pit-uh-mee'."
+    },
+    "example": "Her calm response was the epitome of professionalism."
+  },
+  {
+    "id": "mp-036",
+    "word": "hyperbole",
+    "ipa": "/haɪˈpɜːrbəli/",
+    "commonWrong": {
+      "th": "ไฮ-เปอร์-โบล",
+      "en": "/ˈhaɪpərboʊl/ (treating the final 'e' as silent)"
+    },
+    "category": "Greek/Latin Traps",
+    "meaning": {
+      "th": "การกล่าวเกินจริง (อติพจน์)",
+      "en": "exaggerated statements not meant to be taken literally"
+    },
+    "tip": {
+      "th": "ตัว e ท้ายคำต้องออกเสียง (4 พยางค์) ว่า 'ไฮ-เพอร์-บะ-ลี'",
+      "en": "Pronounce the final 'e' across four syllables: 'hy-per-buh-lee'."
+    },
+    "example": "Saying the bag weighed a ton was pure hyperbole."
+  },
+  {
+    "id": "mp-037",
+    "word": "facade",
+    "ipa": "/fəˈsɑːd/",
+    "commonWrong": {
+      "th": "ฟา-เคด",
+      "en": "/fəˈkeɪd/ (using a hard 'k' sound for 'c')"
+    },
+    "category": "French Loanwords",
+    "meaning": {
+      "th": "ด้านหน้าอาคาร, เปลือกนอก",
+      "en": "the front of a building, or a deceptive outward appearance"
+    },
+    "tip": {
+      "th": "ตัว c ออกเสียง /s/ (มาจาก ç ในภาษาฝรั่งเศส) ออกเสียงว่า 'ฟะ-ซาด'",
+      "en": "The 'c' is soft like 's' (originally ç): 'fuh-sahd'."
+    },
+    "example": "The historic theater has a beautifully restored facade."
+  },
+  {
+    "id": "mp-038",
+    "word": "paradigm",
+    "ipa": "/ˈpærədaɪm/",
+    "commonWrong": {
+      "th": "พา-รา-ดิกม์",
+      "en": "/ˈpærədɪɡəm/ (pronouncing the silent 'g')"
+    },
+    "category": "Silent Letters",
+    "meaning": {
+      "th": "กระบวนทัศน์, แบบอย่าง, กรอบความคิด",
+      "en": "a typical pattern, model, or framework of thinking"
+    },
+    "tip": {
+      "th": "ตัว g ไม่ออกเสียง และ i ออกเสียง 'อาย' เป็น 'แพ-ระ-ไดม์'",
+      "en": "The 'g' is silent and the 'i' is long: 'pair-uh-dime'."
+    },
+    "example": "Remote work created a new paradigm in office culture."
+  },
+  {
+    "id": "mp-039",
+    "word": "pneumonia",
+    "ipa": "/nuːˈmoʊnjə/",
+    "commonWrong": {
+      "th": "พนิว-โม-เนีย",
+      "en": "/pnuːˈmoʊniə/ (pronouncing the silent 'p')"
+    },
+    "category": "Silent Letters",
+    "meaning": {
+      "th": "โรคปอดบวม",
+      "en": "an infection that inflames the air sacs in the lungs"
+    },
+    "tip": {
+      "th": "ตัว p หน้า n ไม่ออกเสียง ออกเสียงว่า 'นู-โม-เนีย'",
+      "en": "Silent initial 'p' before 'n': start directly with 'n', 'noo-mohn-yuh'."
+    },
+    "example": "He was hospitalized for a week to recover from pneumonia."
+  },
+  {
+    "id": "mp-040",
+    "word": "psychology",
+    "ipa": "/saɪˈkɑːlədʒi/",
+    "commonWrong": {
+      "th": "พไซ-โค-โล-จี",
+      "en": "/psaɪˈkɒlədʒi/ (pronouncing the silent 'p')"
+    },
+    "category": "Silent Letters",
+    "meaning": {
+      "th": "จิตวิทยา",
+      "en": "the scientific study of the human mind and behavior"
+    },
+    "tip": {
+      "th": "ตัว p หน้า s ไม่ออกเสียง ออกเสียงว่า 'ไซ-คอล-ละ-จี'",
+      "en": "Silent initial 'p' before 's': pronounce it 'sy-kol-uh-jee'."
+    },
+    "example": "She is majoring in clinical psychology at university."
+  },
+  {
+    "id": "mp-041",
+    "word": "rendezvous",
+    "ipa": "/ˈrɑːndɪvuː/",
+    "commonWrong": {
+      "th": "เร็น-เดซ-วูส",
+      "en": "/ˈrɛndɛzvuːs/ (pronouncing 'z' and final 's')"
+    },
+    "category": "French Loanwords",
+    "meaning": {
+      "th": "การนัดพบ, จุดนัดพบ",
+      "en": "a meeting at an agreed time and place"
+    },
+    "tip": {
+      "th": "ไม่ออกเสียง z และ s ท้ายคำ ออกเสียงว่า 'รอน-เด-วู'",
+      "en": "Both 'z' and the final 's' are silent: 'ron-day-voo'."
+    },
+    "example": "The café near the station was our usual rendezvous point."
+  },
+  {
+    "id": "mp-042",
+    "word": "entrepreneur",
+    "ipa": "/ˌɑːntrəprəˈnɜːr/",
+    "commonWrong": {
+      "th": "เอ็น-เทรอะ-พรี-เนอร์",
+      "en": "/ˌɛntrəprɪˈnjʊər/ (misreading 'en-' and '-neur')"
+    },
+    "category": "French Loanwords",
+    "meaning": {
+      "th": "ผู้ประกอบการ",
+      "en": "a person who starts and runs a business taking financial risks"
+    },
+    "tip": {
+      "th": "พยางค์แรกออกเสียง 'ออน' และเน้นท้ายคำว่า 'ออน-เทรอะ-พระ-เนอร์'",
+      "en": "Start with 'on-' and stress the last syllable: 'on-truh-pruh-nur'."
+    },
+    "example": "The young entrepreneur launched three startups before turning thirty."
+  },
+  {
+    "id": "mp-043",
+    "word": "bourgeois",
+    "ipa": "/ˈbʊərʒwɑː/",
+    "commonWrong": {
+      "th": "เบอร์-จอยส์",
+      "en": "/ˈbɜːrdʒɔɪs/ (reading English phonics literally)"
+    },
+    "category": "French Loanwords",
+    "meaning": {
+      "th": "ชนชั้นกลาง, ชนชั้นนายทุน",
+      "en": "characteristic of the middle class or materialistic values"
+    },
+    "tip": {
+      "th": "g ออกเสียง 'ฌ' และ -ois ออกเสียง 'วา' (s ไม่ออกเสียง) เป็น 'บูร์-ฌวา'",
+      "en": "Silent final 's'; '-geois' becomes 'zhwah': 'boor-zhwah'."
+    },
+    "example": "The novel satirizes the bourgeois lifestyle of the 19th century."
+  },
+  {
+    "id": "mp-044",
+    "word": "croissant",
+    "ipa": "/krwɑːˈsɑːnt/",
+    "commonWrong": {
+      "th": "ครอย-แซนท์",
+      "en": "/ˈkrɔɪsənt/ (pronouncing 'oi' as in 'coin')"
+    },
+    "category": "French Loanwords",
+    "meaning": {
+      "th": "ครัวซองต์",
+      "en": "a crescent-shaped flaky French pastry"
+    },
+    "tip": {
+      "th": "สระ oi ออกเสียง 'วา' คล้ายภาษาฝรั่งเศสว่า 'ครวา-ซอง'",
+      "en": "Pronounced 'krwah-sahn' (or 'kruh-sahnt'), not 'kroy-sant'."
+    },
+    "example": "I ordered a warm butter croissant with my espresso."
+  },
+  {
+    "id": "mp-045",
+    "word": "quinoa",
+    "ipa": "/ˈkiːnwɑː/",
+    "commonWrong": {
+      "th": "ควิ-โน-อา",
+      "en": "/kwɪˈnoʊə/ (pronouncing 'qu' as /kw/ and three syllables)"
+    },
+    "category": "Classic Traps",
+    "meaning": {
+      "th": "คีนัว (ธัญพืช)",
+      "en": "a nutritious grain-like seed originally from the Andes"
+    },
+    "tip": {
+      "th": "qu ออกเสียง /k/ ไม่ใช่ /kw/ ออกเสียง 2 พยางค์ว่า 'คีน-วา'",
+      "en": "Two syllables starting with 'k': 'keen-wah'."
+    },
+    "example": "This salad combines roasted vegetables with cooked quinoa."
+  },
+  {
+    "id": "mp-046",
+    "word": "meringue",
+    "ipa": "/məˈræŋ/",
+    "commonWrong": {
+      "th": "เมอ-แรง-กิว",
+      "en": "/məˈrɛŋɡjuː/ (pronouncing '-gue')"
+    },
+    "category": "French Loanwords",
+    "meaning": {
+      "th": "เมอแรงก์ (ขนมไข่ขาวตีกับน้ำตาล)",
+      "en": "a sweet mixture of beaten egg whites and sugar"
+    },
+    "tip": {
+      "th": "ตัว ue ท้ายคำไม่ออกเสียง ออกเสียงว่า 'เมอ-แรง'",
+      "en": "Silent '-ue' at the end; say 'muh-rang'."
+    },
+    "example": "The lemon pie was crowned with lightly toasted meringue."
+  },
+  {
+    "id": "mp-047",
+    "word": "lingerie",
+    "ipa": "/ˌlɑːnʒəˈreɪ/",
+    "commonWrong": {
+      "th": "ลิง-เกอ-รี",
+      "en": "/ˈlɪŋɡəri/ (using a hard 'g' sound)"
+    },
+    "category": "French Loanwords",
+    "meaning": {
+      "th": "ชุดชั้นในสตรี",
+      "en": "women's undergarments and sleepwear"
+    },
+    "tip": {
+      "th": "ตัว g ออกเสียง 'ฌ' และ -ie ท้ายคำมักออกเสียง 'เรย์' เป็น 'ลอน-เฌอ-เรย์'",
+      "en": "Soft 'zh' sound and French ending: 'lon-zhuh-ray'."
+    },
+    "example": "The boutique specializes in silk lingerie and loungewear."
+  },
+  {
+    "id": "mp-048",
+    "word": "corps",
+    "ipa": "/kɔːr/",
+    "commonWrong": {
+      "th": "คอร์ปส์",
+      "en": "/kɔːrps/ (confusing it with 'corpse')"
+    },
+    "category": "Silent Letters",
+    "meaning": {
+      "th": "กองทัพ, คณะ, กลุ่มบุคคลในสายงานเดียวกัน",
+      "en": "a main military unit or an organized group of people"
+    },
+    "tip": {
+      "th": "ทั้ง p และ s ไม่ออกเสียง ออกเสียงเหมือน core ว่า 'คอร์'",
+      "en": "Both 'p' and 's' are silent; it sounds just like 'core'."
+    },
+    "example": "She volunteered for the Peace Corps after graduation."
+  },
+  {
+    "id": "mp-049",
+    "word": "indict",
+    "ipa": "/ɪnˈdaɪt/",
+    "commonWrong": {
+      "th": "อิน-ดิกต์",
+      "en": "/ɪnˈdɪkt/ (pronouncing the silent 'c')"
+    },
+    "category": "Silent Letters",
+    "meaning": {
+      "th": "ฟ้องร้องอย่างเป็นทางการ",
+      "en": "to formally accuse someone of a serious crime"
+    },
+    "tip": {
+      "th": "ตัว c ไม่ออกเสียง และ i ออกเสียง 'อาย' เป็น 'อิน-ไดท์'",
+      "en": "The 'c' is silent and 'i' is long: 'in-dite'."
+    },
+    "example": "The grand jury voted to indict the former executive."
+  },
+  {
+    "id": "mp-050",
+    "word": "draught",
+    "ipa": "/dræft/",
+    "commonWrong": {
+      "th": "ดรอท",
+      "en": "/drɔːt/ (confusing '-aught' with 'caught')"
+    },
+    "category": "Classic Traps",
+    "meaning": {
+      "th": "กระแสลมโกรก, เบียร์สด (แบบอังกฤษ)",
+      "en": "a current of cool air, or beer served from a keg (UK spelling)"
+    },
+    "tip": {
+      "th": "ออกเสียงเหมือนคำว่า draft ว่า 'ดราฟท์' (แบบอเมริกัน) หรือ 'ดราฟท์/ดราฟต์'",
+      "en": "Spelled with '-aught' in British English, but pronounced exactly like 'draft'."
+    },
+    "example": "Close the window to stop the cold draught from coming in."
+  }
+]

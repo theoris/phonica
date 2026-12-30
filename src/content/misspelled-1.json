@@ -1,0 +1,852 @@
+[
+  {
+    "id": "ms-001",
+    "word": "accommodate",
+    "ipa": "/əˈkɒmədeɪt/",
+    "commonWrong": ["accomodate", "acommodate"],
+    "trapHighlight": "cc / mm",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "รองรับ จัดที่พักให้",
+      "en": "to provide space or adapt to someone's needs"
+    },
+    "memoryTip": {
+      "th": "จำว่ามี c สองตัว และ m สองตัว เหมือนมี 2 ห้องคู่",
+      "en": "Double c and double m — room enough for two pairs."
+    },
+    "example": "This room can accommodate twenty guests comfortably."
+  },
+  {
+    "id": "ms-002",
+    "word": "recommend",
+    "ipa": "/ˌrekəˈmend/",
+    "commonWrong": ["reccomend", "recomend"],
+    "trapHighlight": "c / mm",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "แนะนำ เสนอแนะ",
+      "en": "to suggest something as good or suitable"
+    },
+    "memoryTip": {
+      "th": "re + commend: มี c ตัวเดียว แต่ m สองตัว",
+      "en": "Think re + commend: one c, double m."
+    },
+    "example": "Can you recommend a good restaurant near the station?"
+  },
+  {
+    "id": "ms-003",
+    "word": "embarrass",
+    "ipa": "/ɪmˈbærəs/",
+    "commonWrong": ["embarass", "embarras"],
+    "trapHighlight": "rr / ss",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "ทำให้อับอาย ทำให้ขายหน้า",
+      "en": "to make someone feel awkward, shy, or ashamed"
+    },
+    "memoryTip": {
+      "th": "จำว่าทั้ง r และ s ต้องมาเป็นคู่ (Really Red, Super Shy)",
+      "en": "Double r and double s — Really Red and Super Shy."
+    },
+    "example": "Please don't embarrass me in front of the new clients."
+  },
+  {
+    "id": "ms-004",
+    "word": "occurrence",
+    "ipa": "/əˈkʌrəns/",
+    "commonWrong": ["occurence", "ocurrence"],
+    "trapHighlight": "cc / rr",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "เหตุการณ์ การเกิดขึ้น",
+      "en": "an event or incident that takes place"
+    },
+    "memoryTip": {
+      "th": "เติม -ence แล้ว r ต้องเบิ้ลด้วย จึงมีทั้ง cc และ rr",
+      "en": "Two c's and two r's — occur doubles the r before -ence."
+    },
+    "example": "Power outages have become a rare occurrence in this neighborhood."
+  },
+  {
+    "id": "ms-005",
+    "word": "necessary",
+    "ipa": "/ˈnesəsəri/",
+    "commonWrong": ["neccessary", "necesary"],
+    "trapHighlight": "c / ss",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "จำเป็น สำคัญ",
+      "en": "needed in order to achieve a particular result"
+    },
+    "memoryTip": {
+      "th": "เสื้อเชิ้ต 1 ตัวมี 1 Collar (c) และ 2 Sleeves (ss)",
+      "en": "A shirt has one Collar (c) and two Sleeves (ss)."
+    },
+    "example": "Bring all the necessary documents to the interview."
+  },
+  {
+    "id": "ms-006",
+    "word": "millennium",
+    "ipa": "/mɪˈleniəm/",
+    "commonWrong": ["millenium", "milennium"],
+    "trapHighlight": "ll / nn",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "สหัสวรรษ ช่วงเวลา 1,000 ปี",
+      "en": "a period of one thousand years"
+    },
+    "memoryTip": {
+      "th": "mille (พัน) + annum (ปี) รวมกันจึงมี ll และ nn",
+      "en": "From mille (thousand) + annum (year): keep both ll and nn."
+    },
+    "example": "The city celebrated the new millennium with fireworks."
+  },
+  {
+    "id": "ms-007",
+    "word": "committee",
+    "ipa": "/kəˈmɪti/",
+    "commonWrong": ["commitee", "comittee"],
+    "trapHighlight": "mm / tt / ee",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "คณะกรรมการ",
+      "en": "a group of people chosen to make decisions or manage something"
+    },
+    "memoryTip": {
+      "th": "คำนี้มีตัวอักษรซ้ำถึง 3 คู่ติดกัน: mm, tt, ee",
+      "en": "Three pairs in one word: double m, double t, double e."
+    },
+    "example": "The committee will announce its final decision tomorrow."
+  },
+  {
+    "id": "ms-008",
+    "word": "questionnaire",
+    "ipa": "/ˌkwestʃəˈneə(r)/",
+    "commonWrong": ["questionaire", "questionnair"],
+    "trapHighlight": "nn",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "แบบสอบถาม",
+      "en": "a written set of questions used to gather information"
+    },
+    "memoryTip": {
+      "th": "มาจาก question แล้วเบิ้ล n เป็น -nnaire (จำแบบฝรั่งเศส)",
+      "en": "Start with question, then double the n before -aire."
+    },
+    "example": "Participants completed a short questionnaire after the workshop."
+  },
+  {
+    "id": "ms-009",
+    "word": "possession",
+    "ipa": "/pəˈzeʃn/",
+    "commonWrong": ["posession", "possesion"],
+    "trapHighlight": "ss / ss",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "การครอบครอง ทรัพย์สิน",
+      "en": "the state of owning something, or an item owned"
+    },
+    "memoryTip": {
+      "th": "มี s เป็นคู่ถึงสองจุด (pos-sess-ion) ไม่มี s เดี่ยว",
+      "en": "Two pairs of double s — never just a single s."
+    },
+    "example": "Her grandmother's ring is her most treasured possession."
+  },
+  {
+    "id": "ms-010",
+    "word": "broccoli",
+    "ipa": "/ˈbrɒkəli/",
+    "commonWrong": ["brocolli", "brocoli"],
+    "trapHighlight": "cc / l",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "บรอกโคลี",
+      "en": "a green vegetable with a thick stem and branching flower heads"
+    },
+    "memoryTip": {
+      "th": "จำว่ามี c สองตัว แต่ l มีตัวเดียวเท่านั้น",
+      "en": "Double c, single l — two florets of c on one stalk of l."
+    },
+    "example": "She steamed some broccoli to serve alongside the salmon."
+  },
+  {
+    "id": "ms-011",
+    "word": "cappuccino",
+    "ipa": "/ˌkæpuˈtʃiːnəʊ/",
+    "commonWrong": ["capuccino", "cappucino"],
+    "trapHighlight": "pp / cc",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "กาแฟคาปูชิโน",
+      "en": "an Italian coffee drink made with espresso and steamed milk foam"
+    },
+    "memoryTip": {
+      "th": "คำอิตาลีแท้มีทั้ง pp และ cc แต่ n มีตัวเดียว",
+      "en": "Italian double-double: double p and double c, single n."
+    },
+    "example": "He ordered a hot cappuccino and a croissant for breakfast."
+  },
+  {
+    "id": "ms-012",
+    "word": "vacuum",
+    "ipa": "/ˈvækjuːm/",
+    "commonWrong": ["vaccuum", "vacum"],
+    "trapHighlight": "c / uu",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "สุญญากาศ เครื่องดูดฝุ่น",
+      "en": "a space completely empty of matter, or a vacuum cleaner"
+    },
+    "memoryTip": {
+      "th": "หนึ่งในคำหายากที่มี uu ติดกัน ส่วน c มีตัวเดียว",
+      "en": "One c, double u — the unusual double u makes the gap."
+    },
+    "example": "Please vacuum the living room rug before the guests arrive."
+  },
+  {
+    "id": "ms-013",
+    "word": "harass",
+    "ipa": "/ˈhærəs/",
+    "commonWrong": ["harrass", "haras"],
+    "trapHighlight": "r / ss",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "คุกคาม รบกวนซ้ำๆ",
+      "en": "to aggressively pressure, bother, or intimidate someone repeatedly"
+    },
+    "memoryTip": {
+      "th": "r ตัวเดียว แต่ s สองตัว (ต่างจาก embarrass ที่มี rr)",
+      "en": "Single r, double s — unlike embarrass, it only doubles the s."
+    },
+    "example": "Company policy strictly forbids anyone to harass coworkers."
+  },
+  {
+    "id": "ms-014",
+    "word": "tattoo",
+    "ipa": "/təˈtuː/",
+    "commonWrong": ["tatoo", "tatto"],
+    "trapHighlight": "tt / oo",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "รอยสัก สักลาย",
+      "en": "a permanent design or mark made on the skin with ink"
+    },
+    "memoryTip": {
+      "th": "จำว่า 'tat' แล้วต่อด้วย 'too' จึงมี tt และ oo",
+      "en": "Tat + too = tattoo: double t in the middle and double o at the end."
+    },
+    "example": "She got a small compass tattoo on her wrist."
+  },
+  {
+    "id": "ms-015",
+    "word": "balloon",
+    "ipa": "/bəˈluːn/",
+    "commonWrong": ["baloon", "ballon"],
+    "trapHighlight": "ll / oo",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "ลูกโป่ง บอลลูน",
+      "en": "a flexible bag filled with air or gas that floats or decorates"
+    },
+    "memoryTip": {
+      "th": "จำคำว่า ball + oon จะได้ไม่ลืมทั้ง ll และ oo",
+      "en": "Think ball + oon: both ll and oo inflate the word."
+    },
+    "example": "A bright red balloon floated up toward the ceiling."
+  },
+  {
+    "id": "ms-016",
+    "word": "address",
+    "ipa": "/əˈdres/",
+    "commonWrong": ["adress", "addres"],
+    "trapHighlight": "dd / ss",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "ที่อยู่ กล่าวปราศรัย จัดการปัญหา",
+      "en": "the details of where someone lives, or to speak to or deal with"
+    },
+    "memoryTip": {
+      "th": "add + dress (ตัด d ซ้ำออก): มี dd ข้างหน้า และ ss ข้างหลัง",
+      "en": "Double d at the start, double s at the end."
+    },
+    "example": "Please write your email address clearly on the form."
+  },
+  {
+    "id": "ms-017",
+    "word": "successful",
+    "ipa": "/səkˈsesfl/",
+    "commonWrong": ["sucessful", "successfull"],
+    "trapHighlight": "cc / ss / l",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "ที่ประสบความสำเร็จ",
+      "en": "achieving a desired aim or result"
+    },
+    "memoryTip": {
+      "th": "success (cc, ss) + ful (l ตัวเดียวเท่านั้น)",
+      "en": "Keep cc and ss in success, but drop the second l in -ful."
+    },
+    "example": "The team launched a successful campaign ahead of schedule."
+  },
+  {
+    "id": "ms-018",
+    "word": "tomorrow",
+    "ipa": "/təˈmɒrəʊ/",
+    "commonWrong": ["tommorrow", "tomorow"],
+    "trapHighlight": "m / rr",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "วันพรุ่งนี้",
+      "en": "on the day after today"
+    },
+    "memoryTip": {
+      "th": "มีแค่ m ตัวเดียว แต่ r สองตัว (to + morrow)",
+      "en": "Single m, double r — break it into to + morrow."
+    },
+    "example": "We are leaving for Chiang Mai early tomorrow morning."
+  },
+  {
+    "id": "ms-019",
+    "word": "parallel",
+    "ipa": "/ˈpærəlel/",
+    "commonWrong": ["paralel", "parrallel"],
+    "trapHighlight": "ll / l",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "ขนานกัน คู่ขนาน",
+      "en": "side by side and having the same distance continuously between them"
+    },
+    "memoryTip": {
+      "th": "คู่ตัว l สองขีดตรงกลาง (ll) เหมือนเส้นขนาน ส่วนท้ายมี l เดียว",
+      "en": "The middle ll looks like two parallel lines; the end has one l."
+    },
+    "example": "The bike path runs parallel to the river for five miles."
+  },
+  {
+    "id": "ms-020",
+    "word": "exaggerate",
+    "ipa": "/ɪɡˈzædʒəreɪt/",
+    "commonWrong": ["exagerate", "exagerrate"],
+    "trapHighlight": "gg",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "พูดเกินจริง ทำให้ดูใหญ่โตเกินจริง",
+      "en": "to represent something as larger, better, or worse than it really is"
+    },
+    "memoryTip": {
+      "th": "คำว่า 'พูดเกินจริง' ต้องขยาย g เป็นสองตัว (gg) ส่วน r มีตัวเดียว",
+      "en": "Double the g to make it bigger, keep only one r."
+    },
+    "example": "He tends to exaggerate how long the hike actually took."
+  },
+  {
+    "id": "ms-021",
+    "word": "aggressive",
+    "ipa": "/əˈɡresɪv/",
+    "commonWrong": ["agressive", "aggresive"],
+    "trapHighlight": "gg / ss",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "ก้าวร้าว ดุดัน รุกหนัก",
+      "en": "ready or likely to attack or confront; forcefully determined"
+    },
+    "memoryTip": {
+      "th": "ทั้ง g และ s ต้องเบิ้ลเป็นคู่ (gg และ ss) เหมือนพลังโจมตีสองเท่า",
+      "en": "Double g and double s — doubly forceful."
+    },
+    "example": "The startup adopted an aggressive pricing strategy to win market share."
+  },
+  {
+    "id": "ms-022",
+    "word": "disappoint",
+    "ipa": "/ˌdɪsəˈpɔɪnt/",
+    "commonWrong": ["dissapoint", "disapoint"],
+    "trapHighlight": "s / pp",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "ทำให้ผิดหวัง",
+      "en": "to fail to fulfill the hopes or expectations of someone"
+    },
+    "memoryTip": {
+      "th": "dis + appoint: s มีตัวเดียว แต่ p มีสองตัว",
+      "en": "dis + appoint = one s, double p."
+    },
+    "example": "I hate to disappoint you, but the concert was postponed."
+  },
+  {
+    "id": "ms-023",
+    "word": "disappear",
+    "ipa": "/ˌdɪsəˈpɪə(r)/",
+    "commonWrong": ["dissapear", "disapear"],
+    "trapHighlight": "s / pp",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "หายไป อันตรธาน",
+      "en": "to cease to be visible or to exist"
+    },
+    "memoryTip": {
+      "th": "dis + appear: เหมือน disappoint คือ s เดียวและ pp คู่",
+      "en": "dis + appear = one s, double p."
+    },
+    "example": "The morning fog began to disappear as the sun rose."
+  },
+  {
+    "id": "ms-024",
+    "word": "misspell",
+    "ipa": "/ˌmɪsˈspel/",
+    "commonWrong": ["mispell", "mispel"],
+    "trapHighlight": "ss / ll",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "สะกดคำผิด",
+      "en": "to spell a word wrongly"
+    },
+    "memoryTip": {
+      "th": "mis + spell: อย่าตัด s ทิ้ง จึงต้องมี ss ตรงกลางและ ll ข้างท้าย",
+      "en": "Keep both words intact: mis + spell gives ss and ll."
+    },
+    "example": "People frequently misspell words that contain silent letters."
+  },
+  {
+    "id": "ms-025",
+    "word": "unnecessary",
+    "ipa": "/ʌnˈnesəsəri/",
+    "commonWrong": ["unecessary", "unneccessary"],
+    "trapHighlight": "nn / c / ss",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "ไม่จำเป็น เกินความจำเป็น",
+      "en": "not needed or more than is needed"
+    },
+    "memoryTip": {
+      "th": "un + necessary: ได้ nn ตรงรอยต่อ ส่วน c เดียว ss คู่เหมือนเดิม",
+      "en": "un + necessary: double n at the join, then one c and double s."
+    },
+    "example": "Removing unnecessary steps made the checkout process much faster."
+  },
+  {
+    "id": "ms-026",
+    "word": "occasionally",
+    "ipa": "/əˈkeɪʒnəli/",
+    "commonWrong": ["ocassionally", "occasionaly"],
+    "trapHighlight": "cc / s / ll",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "เป็นครั้งคราว บางโอกาส",
+      "en": "at infrequent or irregular intervals; now and then"
+    },
+    "memoryTip": {
+      "th": "occasion (cc, s เดียว) + ally (ll): เบิ้ล c และ l แต่ s มีตัวเดียว",
+      "en": "Double c, single s, and double l from -ally."
+    },
+    "example": "We still meet occasionally for coffee after work."
+  },
+  {
+    "id": "ms-027",
+    "word": "professional",
+    "ipa": "/prəˈfeʃənl/",
+    "commonWrong": ["proffessional", "profesional"],
+    "trapHighlight": "f / ss",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "มืออาชีพ เกี่ยวกับวิชาชีพ",
+      "en": "relating to a job that needs special training, or showing high skill"
+    },
+    "memoryTip": {
+      "th": "pro + fess + ional: มี f แค่ตัวเดียว แต่ s สองตัว",
+      "en": "One f, double s — think of a professor who professes."
+    },
+    "example": "She always maintains a calm and professional attitude."
+  },
+  {
+    "id": "ms-028",
+    "word": "professor",
+    "ipa": "/prəˈfesə(r)/",
+    "commonWrong": ["proffessor", "profesor"],
+    "trapHighlight": "f / ss",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "ศาสตราจารย์ อาจารย์มหาวิทยาลัย",
+      "en": "a university teacher of the highest rank"
+    },
+    "memoryTip": {
+      "th": "จำเหมือน professional: f ตัวเดียว แต่ s สองตัว (pro + fess + or)",
+      "en": "Just like professional: one f and double s."
+    },
+    "example": "Our biology professor explained the experiment step by step."
+  },
+  {
+    "id": "ms-029",
+    "word": "chameleon",
+    "ipa": "/kəˈmiːliən/",
+    "commonWrong": ["chamelion", "cameleon"],
+    "trapHighlight": "ch / m / l",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "กิ้งก่าเปลี่ยนสี คนที่ปรับตัวเก่ง",
+      "en": "a lizard that can change skin color, or an adaptable person"
+    },
+    "memoryTip": {
+      "th": "กับดักไม่มีตัวซ้ำ: ขึ้นต้นด้วย ch และไม่มี mm หรือ ll ข้างใน",
+      "en": "A zero-double trap: starts with ch, then single m and single l."
+    },
+    "example": "The chameleon shifted from bright green to bark brown in seconds."
+  },
+  {
+    "id": "ms-030",
+    "word": "dilemma",
+    "ipa": "/daɪˈlemə/",
+    "commonWrong": ["dilema", "dillemma"],
+    "trapHighlight": "l / mm",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "ภาวะกลืนไม่เข้าคายไม่ออก ทางสองแพร่งที่เลือกยาก",
+      "en": "a situation in which a difficult choice must be made between two options"
+    },
+    "memoryTip": {
+      "th": "di + lemma: l มีตัวเดียว แต่ m สองตัว (อย่าจำสลับเป็น ll)",
+      "en": "Single l, double m — Emma is stuck in a dilemma."
+    },
+    "example": "Accepting the job abroad created a tough dilemma for his family."
+  },
+  {
+    "id": "ms-031",
+    "word": "assassin",
+    "ipa": "/əˈsæsɪn/",
+    "commonWrong": ["assasin", "asassin"],
+    "trapHighlight": "ss / ss",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "มือสังหาร นักฆ่า",
+      "en": "a person who murders an important person for political or paid reasons"
+    },
+    "memoryTip": {
+      "th": "จำแบบกวนๆ ว่า ass + ass + in มีคู่ ss ถึงสองชุด",
+      "en": "Two pairs of ss — ass + ass + in."
+    },
+    "example": "In the novel, a skilled assassin tracks the target across Europe."
+  },
+  {
+    "id": "ms-032",
+    "word": "appendicitis",
+    "ipa": "/əˌpendəˈsaɪtɪs/",
+    "commonWrong": ["apendicitis", "appendicites"],
+    "trapHighlight": "pp",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "โรคไส้ติ่งอักเสบ",
+      "en": "a painful medical condition caused by inflammation of the appendix"
+    },
+    "memoryTip": {
+      "th": "มาจาก appendix ซึ่งขึ้นต้นด้วย app (p สองตัว)",
+      "en": "Starts with app- just like appendix: double p."
+    },
+    "example": "He was rushed to the hospital with acute appendicitis."
+  },
+  {
+    "id": "ms-033",
+    "word": "appreciate",
+    "ipa": "/əˈpriːʃieɪt/",
+    "commonWrong": ["apreciate", "appretiate"],
+    "trapHighlight": "pp",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "ซาบซึ้ง เห็นคุณค่า เข้าใจอย่างถ่องแท้",
+      "en": "to recognize the full worth of something or be grateful for it"
+    },
+    "memoryTip": {
+      "th": "ขึ้นต้นด้วย app- (p สองตัว) และลงท้ายด้วย -ciate ไม่ใช่ -tiate",
+      "en": "Double p after a, and end with -ciate."
+    },
+    "example": "We truly appreciate your help with organizing the event."
+  },
+  {
+    "id": "ms-034",
+    "word": "cinnamon",
+    "ipa": "/ˈsɪnəmən/",
+    "commonWrong": ["cinamon", "cinnammon"],
+    "trapHighlight": "nn / m",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "อบเชย",
+      "en": "a sweet, warm spice made from the inner bark of certain trees"
+    },
+    "memoryTip": {
+      "th": "เบิ้ล n ตรงกลาง (nn) แต่ m มีตัวเดียวเท่านั้น",
+      "en": "Double n, single m — don't double the m at the end."
+    },
+    "example": "She sprinkled a pinch of cinnamon over her warm oatmeal."
+  },
+  {
+    "id": "ms-035",
+    "word": "collar",
+    "ipa": "/ˈkɒlə(r)/",
+    "commonWrong": ["colar", "coller"],
+    "trapHighlight": "ll",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "ปกเสื้อ ปลอกคอ",
+      "en": "the part around the neck of a shirt, or a band worn around an animal's neck"
+    },
+    "memoryTip": {
+      "th": "มี ll ตรงกลาง และลงท้ายด้วย -ar (ไม่ใช้ -er)",
+      "en": "Double l in the middle and -ar at the end, unlike color."
+    },
+    "example": "He turned up his coat collar against the chilly wind."
+  },
+  {
+    "id": "ms-036",
+    "word": "colleague",
+    "ipa": "/ˈkɒliːɡ/",
+    "commonWrong": ["coleague", "colleage"],
+    "trapHighlight": "ll",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "เพื่อนร่วมงาน",
+      "en": "a person with whom one works in a profession or business"
+    },
+    "memoryTip": {
+      "th": "col + league: เบิ้ล l ตรงรอยต่อ แล้วตามด้วยคำว่า league",
+      "en": "col + league: double l at the start, then league."
+    },
+    "example": "My colleague shared her notes from the morning briefing."
+  },
+  {
+    "id": "ms-037",
+    "word": "commercial",
+    "ipa": "/kəˈmɜːʃl/",
+    "commonWrong": ["comercial", "commerical"],
+    "trapHighlight": "mm",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "เกี่ยวกับการค้า โฆษณาทางทีวีหรือวิทยุ",
+      "en": "related to buying and selling, or an advertisement on TV or radio"
+    },
+    "memoryTip": {
+      "th": "com + merce -> commercial: มี m สองตัวและ r ตัวเดียว",
+      "en": "Double m from com + merce, ending in -cial."
+    },
+    "example": "The company aired a funny commercial during the final match."
+  },
+  {
+    "id": "ms-038",
+    "word": "commission",
+    "ipa": "/kəˈmɪʃn/",
+    "commonWrong": ["comission", "commision"],
+    "trapHighlight": "mm / ss",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "ค่านายหน้า คณะกรรมาธิการ ว่าจ้างผลิตผลงาน",
+      "en": "a fee paid for a sale, a formal group, or an order to create work"
+    },
+    "memoryTip": {
+      "th": "com + mission: ต้องเก็บทั้ง mm และ ss ไว้ครบคู่",
+      "en": "com + mission = double m and double s."
+    },
+    "example": "Sales agents earn a five percent commission on every deal."
+  },
+  {
+    "id": "ms-039",
+    "word": "commitment",
+    "ipa": "/kəˈmɪtmənt/",
+    "commonWrong": ["committment", "comitment"],
+    "trapHighlight": "mm / t",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "ความมุ่งมั่น พันธสัญญา ข้อผูกมัด",
+      "en": "a promise or strong dedication to do something"
+    },
+    "memoryTip": {
+      "th": "เบิ้ลแค่ m (mm) แต่หน้า -ment อย่าเบิ้ล t (ใช้ t ตัวเดียว)",
+      "en": "Double m, single t — commit only doubles its t before vowels like -ed."
+    },
+    "example": "Learning a language takes time and steady commitment."
+  },
+  {
+    "id": "ms-040",
+    "word": "compatible",
+    "ipa": "/kəmˈpætəbl/",
+    "commonWrong": ["compatable", "compattible"],
+    "trapHighlight": "p / t",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "เข้ากันได้ ใช้งานร่วมกันได้",
+      "en": "able to exist, work, or be used together without problems"
+    },
+    "memoryTip": {
+      "th": "คำนี้ไม่มีตัวอักษรซ้ำเลย: p เดียว t เดียว และลงท้ายด้วย -ible",
+      "en": "No double letters at all: single p, single t, and -ible."
+    },
+    "example": "Make sure the new charger is compatible with your laptop."
+  },
+  {
+    "id": "ms-041",
+    "word": "dissipate",
+    "ipa": "/ˈdɪsɪpeɪt/",
+    "commonWrong": ["disipate", "dissapate"],
+    "trapHighlight": "ss / p",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "สลายตัว จางหายไป ใช้จ่ายอย่างสุรุ่ยสุร่าย",
+      "en": "to gradually disappear, scatter, or waste away"
+    },
+    "memoryTip": {
+      "th": "ss คู่ตรงกลาง ตามด้วย i และ p ตัวเดียว (dis-si-pate)",
+      "en": "Double s followed by i, and just one p."
+    },
+    "example": "The tension in the room began to dissipate after his joke."
+  },
+  {
+    "id": "ms-042",
+    "word": "grammar",
+    "ipa": "/ˈɡræmə(r)/",
+    "commonWrong": ["grammer", "gramar"],
+    "trapHighlight": "mm",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "ไวยากรณ์ หลักภาษา",
+      "en": "the system and rules of how words form sentences in a language"
+    },
+    "memoryTip": {
+      "th": "เบิ้ล m ตรงกลาง (mm) และลงท้ายด้วย -ar ไม่ใช่ -er",
+      "en": "Double m in the middle and -ar at the end, mirroring the start."
+    },
+    "example": "Reading widely helps you pick up natural English grammar."
+  },
+  {
+    "id": "ms-043",
+    "word": "guarantee",
+    "ipa": "/ˌɡærənˈtiː/",
+    "commonWrong": ["garantee", "guarentee"],
+    "trapHighlight": "ee",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "รับประกัน คำรับรอง",
+      "en": "a formal promise that something will happen or be repaired if faulty"
+    },
+    "memoryTip": {
+      "th": "ขึ้นต้นด้วย gua- แล้วมี r ตัวเดียว ปิดท้ายด้วย ee คู่",
+      "en": "Starts with gua-, single r, and ends with double e."
+    },
+    "example": "The watch comes with a two-year guarantee against defects."
+  },
+  {
+    "id": "ms-044",
+    "word": "hurricane",
+    "ipa": "/ˈhʌrɪkən/",
+    "commonWrong": ["huricane", "hurrican"],
+    "trapHighlight": "rr",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "พายุเฮอริเคน",
+      "en": "a very powerful tropical storm with violent winds"
+    },
+    "memoryTip": {
+      "th": "จำคำว่า hurry (rr) แล้วต่อด้วย cane",
+      "en": "Think hurry + cane: double r in the middle."
+    },
+    "example": "Residents boarded up their windows before the hurricane hit the coast."
+  },
+  {
+    "id": "ms-045",
+    "word": "immediately",
+    "ipa": "/ɪˈmiːdiətli/",
+    "commonWrong": ["imediately", "immediatly"],
+    "trapHighlight": "mm",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "ทันทีทันใด โดยด่วน",
+      "en": "right away, without any delay"
+    },
+    "memoryTip": {
+      "th": "im + mediate + ly: มี mm แต่ตัว d มีตัวเดียวและอย่าลืม e ก่อน -ly",
+      "en": "im + mediate + ly: double m, single d, keep the e before -ly."
+    },
+    "example": "Please call customer support immediately if you notice a leak."
+  },
+  {
+    "id": "ms-046",
+    "word": "innocent",
+    "ipa": "/ˈɪnəsnt/",
+    "commonWrong": ["inocent", "innoscent"],
+    "trapHighlight": "nn",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "บริสุทธิ์ ไร้เดียงสา ไม่มีความผิด",
+      "en": "not guilty of a crime or wrongdoing; pure and naive"
+    },
+    "memoryTip": {
+      "th": "มี nn ติดกันข้างหน้า แต่หลัง o ใช้แค่ c ตัวเดียว (ไม่มี sc)",
+      "en": "Double n at the start, then just one c (no sc)."
+    },
+    "example": "The court found that the accused man was completely innocent."
+  },
+  {
+    "id": "ms-047",
+    "word": "interrupt",
+    "ipa": "/ˌɪntəˈrʌpt/",
+    "commonWrong": ["interupt", "interuppt"],
+    "trapHighlight": "rr",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "ขัดจังหวะ แทรกแซง",
+      "en": "to stop the continuous progress of an activity or speech"
+    },
+    "memoryTip": {
+      "th": "inter + rupt (แตกหัก): ตรงกลางจึงมี rr สองตัว ส่วน t และ p มีอย่างละตัว",
+      "en": "inter + rupt: double r at the join, single p."
+    },
+    "example": "Sorry to interrupt, but you have an urgent phone call."
+  },
+  {
+    "id": "ms-048",
+    "word": "luggage",
+    "ipa": "/ˈlʌɡɪdʒ/",
+    "commonWrong": ["lugage", "lugagge"],
+    "trapHighlight": "gg",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "สัมภาระ กระเป๋าเดินทาง",
+      "en": "suitcases and bags packed for a trip"
+    },
+    "memoryTip": {
+      "th": "lug (ลาก) + gage -> เบิ้ล g ตรงกลาง (gg) ส่วนท้ายมี g เดียว",
+      "en": "Double g in the middle, single g before the final e."
+    },
+    "example": "Check your luggage tags before leaving the baggage claim area."
+  },
+  {
+    "id": "ms-049",
+    "word": "mattress",
+    "ipa": "/ˈmætrəs/",
+    "commonWrong": ["matress", "mattres"],
+    "trapHighlight": "tt / ss",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "ที่นอน ฟูก",
+      "en": "a large thick pad filled with foam or springs used on a bed"
+    },
+    "memoryTip": {
+      "th": "จำว่ามี tt ตรงกลาง และ ss ท้ายคำ เหมือนฟูกหนา 2 ชั้น",
+      "en": "Double t in the middle and double s at the end."
+    },
+    "example": "A firm mattress can make a big difference to your sleep quality."
+  },
+  {
+    "id": "ms-050",
+    "word": "Mediterranean",
+    "ipa": "/ˌmedɪtəˈreɪniən/",
+    "commonWrong": ["Mediteranean", "Mediterranian"],
+    "trapHighlight": "t / rr",
+    "category": "Double Letters",
+    "meaning": {
+      "th": "เกี่ยวกับทะเลเมดิเตอร์เรเนียน",
+      "en": "relating to the Mediterranean Sea or the countries around it"
+    },
+    "memoryTip": {
+      "th": "medi (กลาง) + terra (โลก) + nean: มี t เดียว แต่ r สองตัว (rr)",
+      "en": "One t in medi-, double r from terra (land), and -ean at the end."
+    },
+    "example": "Olive oil and fresh herbs are staples of Mediterranean cooking."
+  }
+]

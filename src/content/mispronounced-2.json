@@ -1,0 +1,502 @@
+[
+  {
+    "id": "mp-051",
+    "word": "hotel",
+    "ipa": "/hoʊˈtɛl/",
+    "commonWrong": { "th": "โฮ-เทล (เน้นพยางค์แรก)", "en": "/ˈhoʊtɛl/ (wrong stress on first syllable)" },
+    "category": "Word Stress",
+    "meaning": { "th": "โรงแรม", "en": "a place providing rooms for travelers" },
+    "tip": { "th": "เน้นพยางค์ที่สองเสมอ: โฮ-เท็ล", "en": "Always stress the second syllable: ho-TEL." },
+    "example": "We booked a quiet hotel near the river."
+  },
+  {
+    "id": "mp-052",
+    "word": "police",
+    "ipa": "/pəˈliːs/",
+    "commonWrong": { "th": "โพลิศ (เน้นพยางค์แรก)", "en": "/ˈpoʊlɪs/ (wrong stress and vowel on first syllable)" },
+    "category": "Word Stress",
+    "meaning": { "th": "ตำรวจ", "en": "the civil force responsible for maintaining public order" },
+    "tip": { "th": "พยางค์แรกออกเสียงเบา 'เพอะ' แล้วเน้นพยางค์สอง 'ลีส'", "en": "Reduce the first syllable to 'puh' and stress the second: puh-LEES." },
+    "example": "The police arrived within five minutes."
+  },
+  {
+    "id": "mp-053",
+    "word": "career",
+    "ipa": "/kəˈrɪr/",
+    "commonWrong": { "th": "แคร์-เรีย / เคอ-เรีย (เน้นพยางค์แรก)", "en": "/ˈkæriər/ (confused with carrier, wrong stress)" },
+    "category": "Word Stress",
+    "meaning": { "th": "อาชีพการงาน", "en": "an occupation pursued for a significant period of life" },
+    "tip": { "th": "เน้นพยางค์ที่สอง 'เคอะ-เรียร์' ไม่ใช่ 'แคร์-เรีย' (carrier)", "en": "Stress the second syllable: kuh-REER, unlike CAR-ri-er." },
+    "example": "She built a successful career in nursing."
+  },
+  {
+    "id": "mp-054",
+    "word": "event",
+    "ipa": "/ɪˈvɛnt/",
+    "commonWrong": { "th": "อี-เว้นท์ (เน้นพยางค์แรก)", "en": "/ˈiːvɛnt/ (wrong stress on first syllable)" },
+    "category": "Word Stress",
+    "meaning": { "th": "งาน, เหตุการณ์", "en": "a planned public or social occasion, or something that happens" },
+    "tip": { "th": "พยางค์แรกสั้น 'อิ' แล้วเน้นพยางค์ที่สอง: อิ-เว้นท์", "en": "Keep the first syllable short and stress the second: ih-VENT." },
+    "example": "The charity event raised money for local schools."
+  },
+  {
+    "id": "mp-055",
+    "word": "develop",
+    "ipa": "/dɪˈvɛləp/",
+    "commonWrong": { "th": "ดี-เว-ลอป (เน้นพยางค์แรกหรือท้าย)", "en": "/ˈdɛvəlɑːp/ (wrong stress on first or last syllable)" },
+    "category": "Word Stress",
+    "meaning": { "th": "พัฒนา", "en": "to grow, create, or improve over time" },
+    "tip": { "th": "เน้นพยางค์กลาง: ดิ-เวล-เลิพ", "en": "Stress the middle syllable: dih-VEL-uhp." },
+    "example": "They want to develop a faster mobile app."
+  },
+  {
+    "id": "mp-056",
+    "word": "determine",
+    "ipa": "/dɪˈtɜːrmɪn/",
+    "commonWrong": { "th": "ดี-เทอร์-ไมน์ (อ่านท้ายเป็น -ไมน์)", "en": "/dɪˈtɜːrmaɪn/ (mispronouncing -mine with a long /aɪ/)" },
+    "category": "Word Stress",
+    "meaning": { "th": "กำหนด, ตัดสินใจ, หาข้อสรุป", "en": "to decide or establish something exactly" },
+    "tip": { "th": "เน้นพยางค์กลางและลงท้ายสั้นว่า '-มิน' ไม่ใช่ '-ไมน์'", "en": "Stress the second syllable and end with a short '-min', not '-mine'." },
+    "example": "Test results will determine the best treatment."
+  },
+  {
+    "id": "mp-057",
+    "word": "certificate",
+    "ipa": "/sərˈtɪfɪkət/",
+    "commonWrong": { "th": "เซอร์-ติ-ฟิ-เคท (เน้นท้ายและออกเสียง -เคท)", "en": "/ˌsɜːrtɪfɪˈkeɪt/ (pronouncing noun ending as /keɪt/)" },
+    "category": "Word Stress",
+    "meaning": { "th": "ใบรับรอง, ประกาศนียบัตร", "en": "an official document proving completion or qualification" },
+    "tip": { "th": "คำนามเน้นพยางค์ที่สอง 'เซอ-ทิฟ-ฟิ-เคิท' ลงท้ายเสียงเบา", "en": "As a noun, stress 'TIF' and reduce the ending to '-kuht'." },
+    "example": "You will receive a completion certificate after the course."
+  },
+  {
+    "id": "mp-058",
+    "word": "photographer",
+    "ipa": "/fəˈtɑːɡrəfər/",
+    "commonWrong": { "th": "โฟ-โต-กราฟ-เฟอร์ (ยืมการเน้นเสียงจาก photograph)", "en": "/ˈfoʊtəɡræfər/ (transferring stress from photograph)" },
+    "category": "Word Stress",
+    "meaning": { "th": "ช่างภาพ", "en": "a person who takes photographs as a job or hobby" },
+    "tip": { "th": "คำลงท้าย -er/-y เลื่อนเสียงเน้นไปพยางค์ที่สอง: เฟอะ-ทอก-เกรอะ-เฟอร์", "en": "Stress shifts to the second syllable: fuh-TOG-ruh-fer." },
+    "example": "The wedding photographer captured every candid moment."
+  },
+  {
+    "id": "mp-059",
+    "word": "technology",
+    "ipa": "/tɛkˈnɑːlədʒi/",
+    "commonWrong": { "th": "เทค-โน-โล-จี (เน้นพยางค์แรกแบบทับศัพท์)", "en": "/ˈtɛknoʊloʊdʒi/ (flat stress or stressing first syllable)" },
+    "category": "Word Stress",
+    "meaning": { "th": "เทคโนโลยี", "en": "the application of scientific knowledge for practical purposes" },
+    "tip": { "th": "เน้นพยางค์ที่สอง 'นอล' ชัดๆ: เทค-นอล-เลอะ-จี", "en": "Stress the second syllable before '-logy': tek-NOL-uh-jee." },
+    "example": "Modern technology has changed how people work remotely."
+  },
+  {
+    "id": "mp-060",
+    "word": "economy",
+    "ipa": "/ɪˈkɑːnəmi/",
+    "commonWrong": { "th": "อี-โค-โน-มี (อ่านพยางค์สองเป็น โค)", "en": "/ˈiːkənoʊmi/ (transferring stress from economic)" },
+    "category": "Word Stress",
+    "meaning": { "th": "เศรษฐกิจ", "en": "the system of production, trade, and money in a region" },
+    "tip": { "th": "เน้นพยางค์ที่สอง 'คอน': อิ-คอน-เนอะ-มี", "en": "Stress the second syllable: ih-KON-uh-mee." },
+    "example": "Tourism plays a major role in the local economy."
+  },
+  {
+    "id": "mp-061",
+    "word": "category",
+    "ipa": "/ˈkætəɡɔːri/",
+    "commonWrong": { "th": "แค-เท-กอ-รี่ (เน้นพยางค์ที่สาม)", "en": "/kəˈtɛɡəri/ (wrongly stressing the second syllable)" },
+    "category": "Word Stress",
+    "meaning": { "th": "หมวดหมู่, ประเภท", "en": "a class or division of things with shared features" },
+    "tip": { "th": "เน้นพยางค์แรก 'แคท': แคท-เทอะ-กอ-รี", "en": "Stress the very first syllable: KAT-uh-gor-ee." },
+    "example": "Please select the right category before uploading your file."
+  },
+  {
+    "id": "mp-062",
+    "word": "calendar",
+    "ipa": "/ˈkælɪndər/",
+    "commonWrong": { "th": "คา-เลน-ดาร์ (เน้นพยางค์กลางและออกเสียง ดาร์)", "en": "/kəˈlɛndɑːr/ (stressing the second syllable)" },
+    "category": "Word Stress",
+    "meaning": { "th": "ปฏิทิน", "en": "a chart or system showing days, weeks, and months" },
+    "tip": { "th": "เน้นพยางค์แรก 'แคล' แล้วพยางค์หลังเบา: แคล-ลิน-เดอร์", "en": "Stress the first syllable and keep the ending light: KAL-uhn-der." },
+    "example": "I marked the dentist appointment on my calendar."
+  },
+  {
+    "id": "mp-063",
+    "word": "schedule",
+    "ipa": "/ˈskɛdʒuːl/",
+    "commonWrong": { "th": "เชด-ดูล / สะ-เค-ดุล (ออกเสียงพยัญชนะต้นและ d ผิด)", "en": "/ˈskɛduːl/ (missing the /dʒ/ sound or mixing /sk/ and /ʃ/)" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "ตารางเวลา, กำหนดการ", "en": "a plan for carrying out a process or list of timed events" },
+    "tip": { "th": "แบบอเมริกันขึ้นต้น 'สเกจ-' แบบอังกฤษ 'เชจ-' กลางคำมีเสียง /dʒ/", "en": "US uses SKED-jool (UK uses SHED-yool); both use a 'j' sound in the middle." },
+    "example": "Our train arrived right on schedule."
+  },
+  {
+    "id": "mp-064",
+    "word": "coupon",
+    "ipa": "/ˈkuːpɑːn/",
+    "commonWrong": { "th": "คูปอง (ออกเสียงลงท้ายแบบฝรั่งเศส -ปอง)", "en": "/ˈkjuːpɒŋ/ (using nasalized /ŋ/ at the end)" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "คูปอง, บัตรส่วนลด", "en": "a voucher entitling the holder to a discount" },
+    "tip": { "th": "ภาษาอังกฤษลงท้ายเสียงตัว n ชัดเจน: คู-พอน (ไม่ใช่งอ)", "en": "Pronounce the final /n/ clearly: KOO-pon, not '-pong'." },
+    "example": "Use this coupon at checkout for twenty percent off."
+  },
+  {
+    "id": "mp-065",
+    "word": "espresso",
+    "ipa": "/ɛˈsprɛsoʊ/",
+    "commonWrong": { "th": "เอ็กซ์-เพรส-โซ (เติมเสียง ก/ค เข้าไปเหมือน express)", "en": "/ɛkˈsprɛsoʊ/ (adding a /k/ sound like express)" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "กาแฟเอสเพรสโซ", "en": "strong black coffee brewed by forcing hot water through fine grounds" },
+    "tip": { "th": "ไม่มีตัว x! อ่านตรงๆ ว่า เอส-เพรส-โซ", "en": "There is no 'x' in espresso—say es-PRES-oh, not 'ek-spress-oh'." },
+    "example": "He ordered a double espresso after lunch."
+  },
+  {
+    "id": "mp-066",
+    "word": "mischievous",
+    "ipa": "/ˈmɪstʃɪvəs/",
+    "commonWrong": { "th": "มิส-ชี-เวียส (เติมพยางค์เป็น 4 พยางค์)", "en": "/mɪsˈtʃiːviəs/ (adding an extra syllable '-ee-uhs')" },
+    "category": "Word Stress",
+    "meaning": { "th": "ซุกซน, ขี้แกล้ง", "en": "playfully causing trouble or teasing" },
+    "tip": { "th": "มีแค่ 3 พยางค์ และเน้นพยางค์แรก: มิส-เชอะ-เวิส", "en": "Only three syllables, stressed at the start: MIS-chuh-vuhs." },
+    "example": "The mischievous puppy hid my left shoe."
+  },
+  {
+    "id": "mp-067",
+    "word": "nuclear",
+    "ipa": "/ˈnuːkliər/",
+    "commonWrong": { "th": "นิว-เคีย-ลาร์ (สลับเสียง l กับ c)", "en": "/ˈnuːkjələr/ (metathesis: saying 'nucular')" },
+    "category": "Word Stress",
+    "meaning": { "th": "นิวเคลียร์", "en": "relating to the nucleus of an atom or atomic energy" },
+    "tip": { "th": "อ่านตามตัวสะกดเป็น 3 พยางค์: นิว-คลี-เออร์ (ไม่ใช่ นิว-คิว-ลาร์)", "en": "Keep 'cle' before 'ar': NOO-klee-er, not 'noo-kyuh-ler'." },
+    "example": "Engineers inspected the nuclear power plant."
+  },
+  {
+    "id": "mp-068",
+    "word": "library",
+    "ipa": "/ˈlaɪbrɛri/",
+    "commonWrong": { "th": "ไล-เบอ-รี่ (ตัดเสียง r ตัวแรกทิ้ง)", "en": "/ˈlaɪbɛri/ (dropping the first /r/ sound)" },
+    "category": "Word Stress",
+    "meaning": { "th": "ห้องสมุด", "en": "a building or room containing books and media for use" },
+    "tip": { "th": "อย่าลืมเสียง r ตัวแรกหลัง b: ไล-เบร-รี่", "en": "Pronounce both 'r' sounds: LIE-brer-ee, not 'lie-ber-ee'." },
+    "example": "I study at the public library on Saturdays."
+  },
+  {
+    "id": "mp-069",
+    "word": "February",
+    "ipa": "/ˈfɛbruˌɛri/",
+    "commonWrong": { "th": "เฟ็บ-บิว-อารี่ (ออกเสียงเร็วโดยข้าม r และเน้นท้าย)", "en": "/ˈfɛbjuːɛri/ (dropping first /r/ or stressing '-ary')" },
+    "category": "Word Stress",
+    "meaning": { "th": "เดือนกุมภาพันธ์", "en": "the second month of the year" },
+    "tip": { "th": "เน้นพยางค์แรก 'เฟ็บ' และออกเสียง 'บรู-แอ-รี' ให้ครบ", "en": "Stress the first syllable: FEB-roo-er-ee." },
+    "example": "February only has twenty-nine days in a leap year."
+  },
+  {
+    "id": "mp-070",
+    "word": "arctic",
+    "ipa": "/ˈɑːrktɪk/",
+    "commonWrong": { "th": "อาร์-ติก (ลืมเสียง /k/ ตัวแรก)", "en": "/ˈɑːrtɪk/ (dropping the first /k/ sound)" },
+    "category": "Word Stress",
+    "meaning": { "th": "แถบขั้วโลกเหนือ, หนาวจัด", "en": "relating to the regions around the North Pole" },
+    "tip": { "th": "มีเสียง /k/ กลางคำ: อาร์ก-ติก ไม่ใช่ อาร์-ติก", "en": "Include the first 'c' sound: ARK-tik, not 'AR-tik'." },
+    "example": "Polar bears live across the arctic sea ice."
+  },
+  {
+    "id": "mp-071",
+    "word": "antarctic",
+    "ipa": "/æntˈɑːrktɪk/",
+    "commonWrong": { "th": "แอน-ตาร์-ติก (ลืมเสียง /k/ กลางคำและเน้นผิดจุด)", "en": "/æntˈɑːrtɪk/ (omitting the first /k/ sound)" },
+    "category": "Word Stress",
+    "meaning": { "th": "แถบขั้วโลกใต้", "en": "relating to the South Pole and surrounding region" },
+    "tip": { "th": "เน้นพยางค์สอง 'ทาร์ก' และออกเสียง /k/ ก่อน 'ติก': แอน-ทาร์ก-ติก", "en": "Stress the second syllable and keep the 'k': ant-ARK-tik." },
+    "example": "Researchers spent six months at an antarctic station."
+  },
+  {
+    "id": "mp-072",
+    "word": "rural",
+    "ipa": "/ˈrʊrəl/",
+    "commonWrong": { "th": "ลู-รัล (ออกเสียง r เป็น l หรือกลืนเสียงเป็นคำเดียว)", "en": "/ˈlʊrəl/ (mixing /r/ and /l/ sounds)" },
+    "category": "Word Stress",
+    "meaning": { "th": "ในชนบท", "en": "relating to the countryside rather than the town" },
+    "tip": { "th": "ม้วนลิ้นที่ r ทั้งสองตัว แล้วค่อยแตะเพดานที่ l ตอนท้าย: รัว-เริล", "en": "Pronounce both 'r' sounds cleanly before the final 'l': ROOR-uhl." },
+    "example": "Internet access is improving in rural communities."
+  },
+  {
+    "id": "mp-073",
+    "word": "squirrel",
+    "ipa": "/ˈskwɜːrəl/",
+    "commonWrong": { "th": "สะ-ควิ-เรล (แยกเป็นหลายพยางค์และลงท้าย -เรล)", "en": "/skwɪˈrɛl/ (stressing the second syllable as '-rel')" },
+    "category": "Word Stress",
+    "meaning": { "th": "กระรอก", "en": "a small tree-dwelling rodent with a bushy tail" },
+    "tip": { "th": "เริ่มด้วยควบกล้ำ skw- เสียง 'สเควอร์' แล้วต่อท้ายสั้นๆ 'เอิล'", "en": "Say it smoothly as SKWUR-uhl, with stress on the first syllable." },
+    "example": "A squirrel ran up the oak tree with an acorn."
+  },
+  {
+    "id": "mp-074",
+    "word": "stomach",
+    "ipa": "/ˈstʌmək/",
+    "commonWrong": { "th": "สะ-โต-มัช (ออกเสียง ch เป็น ช และลงท้ายยาว)", "en": "/ˈstɒmætʃ/ (pronouncing 'ch' as /tʃ/)" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "กระเพาะอาหาร, ท้อง", "en": "the internal organ where food is digested, or the belly" },
+    "tip": { "th": "คำนี้ ch ออกเสียงเป็น /k/! อ่านว่า สตัม-เมิค", "en": "The ending 'ch' is pronounced /k/, not /tʃ/: STUM-uhk." },
+    "example": "Drinking warm ginger tea settled my stomach."
+  },
+  {
+    "id": "mp-075",
+    "word": "character",
+    "ipa": "/ˈkærəktər/",
+    "commonWrong": { "th": "ชา-แรค-เตอร์ (ออกเสียง ch เป็น ช และเน้นพยางค์สอง)", "en": "/tʃəˈræktər/ (saying /tʃ/ instead of /k/ and wrong stress)" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "ตัวละคร, อุปนิสัย, ตัวอักษร", "en": "the qualities of a person, or a person in a story" },
+    "tip": { "th": "ch ออกเสียง /k/ และเน้นพยางค์แรก: แคร์-เริค-เทอร์", "en": "Start with a hard /k/ and stress the first syllable: KAR-uhk-ter." },
+    "example": "Her favorite character in the novel is the detective."
+  },
+  {
+    "id": "mp-076",
+    "word": "hierarchy",
+    "ipa": "/ˈhaɪərɑːrki/",
+    "commonWrong": { "th": "ฮิ-รา-ชี่ / ไฮ-อา-ชี่ (อ่าน ch เป็น ช และข้ามพยางค์)", "en": "/ˈhaɪrɑːrtʃi/ (pronouncing 'ch' as /tʃ/ and dropping /ə/)" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "ลำดับชั้น", "en": "a system in which people or things are ranked by status" },
+    "tip": { "th": "ch เป็นเสียง /k/ เสมอ และเน้นพยางค์แรก: ไฮ-เออะ-ราร์-คี", "en": "Pronounce 'ch' as /k/ and stress the first part: HI-er-ar-kee." },
+    "example": "Startups often have a flatter hierarchy than large banks."
+  },
+  {
+    "id": "mp-077",
+    "word": "colleague",
+    "ipa": "/ˈkɑːliːɡ/",
+    "commonWrong": { "th": "คอล-เลจ (สับสนกับ college)", "en": "/ˈkɑːlɪdʒ/ (confusing colleague with college)" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "เพื่อนร่วมงาน", "en": "a person with whom one works in a profession or business" },
+    "tip": { "th": "ลงท้ายเสียง 'ลีก' (/liːɡ/) ยาวและเป็นเสียง ก สะกด ไม่ใช่ 'ลิจ'", "en": "End with a long '-leeg' (/liːɡ/), not '-lij'." },
+    "example": "I asked a colleague to review my presentation slides."
+  },
+  {
+    "id": "mp-078",
+    "word": "college",
+    "ipa": "/ˈkɑːlɪdʒ/",
+    "commonWrong": { "th": "คอล-เลก / คอล-ลีก (สับสนกับ colleague หรืออ่าน -lege ตามตัว)", "en": "/ˈkɑːliːɡ/ (confusing college with colleague)" },
+    "category": "Word Stress",
+    "meaning": { "th": "วิทยาลัย, มหาวิทยาลัย", "en": "an educational institution for higher learning" },
+    "tip": { "th": "เน้นพยางค์แรกแล้วลงท้ายสั้นว่า '-ลิจ': คอล-ลิจ", "en": "Stress the first syllable and end with short '-lij': KOL-ij." },
+    "example": "My younger brother starts college in September."
+  },
+  {
+    "id": "mp-079",
+    "word": "dessert",
+    "ipa": "/dɪˈzɜːrt/",
+    "commonWrong": { "th": "เดส-เสิร์ท (เน้นพยางค์แรกเหมือน desert)", "en": "/ˈdɛzərt/ (confusing dessert with desert)" },
+    "category": "Word Stress",
+    "meaning": { "th": "ของหวาน", "en": "a sweet course eaten at the end of a meal" },
+    "tip": { "th": "มี s สองตัว เน้นพยางค์หลัง: ดิ-เสิร์ท (z-ert)", "en": "Double 's' means sweet—stress the second syllable: dih-ZURT." },
+    "example": "We shared chocolate cake for dessert."
+  },
+  {
+    "id": "mp-080",
+    "word": "desert",
+    "ipa": "/ˈdɛzərt/",
+    "commonWrong": { "th": "ดิ-เสิร์ท (เน้นพยางค์หลังเหมือน dessert)", "en": "/dɪˈzɜːrt/ (stressing the second syllable for the noun)" },
+    "category": "Word Stress",
+    "meaning": { "th": "ทะเลทราย", "en": "a dry, barren area of land with little rainfall" },
+    "tip": { "th": "คำนาม 'ทะเลทราย' เน้นพยางค์แรก: เดซ-เซิร์ท", "en": "For the dry place (noun), stress the first syllable: DEZ-ert." },
+    "example": "Camels can travel across the desert for days."
+  },
+  {
+    "id": "mp-081",
+    "word": "women",
+    "ipa": "/ˈwɪmɪn/",
+    "commonWrong": { "th": "วู-เมน (อ่านพยางค์แรกเหมือน woman)", "en": "/ˈwʊmən/ (using /ʊ/ in the first syllable)" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "ผู้หญิงหลายคน (พหูพจน์)", "en": "plural of woman; adult female human beings" },
+    "tip": { "th": "รูปพหูพจน์เปลี่ยนเสียงสระตัวแรกเป็น 'อิ'! อ่านว่า วิม-มิน", "en": "The plural changes the first vowel to /ɪ/: WIM-in." },
+    "example": "Two women led the panel discussion on climate policy."
+  },
+  {
+    "id": "mp-082",
+    "word": "woman",
+    "ipa": "/ˈwʊmən/",
+    "commonWrong": { "th": "วู-แมน (เน้นพยางค์หลังและออกเสียง -แมน)", "en": "/ˈwuːmæn/ (pronouncing -man with a full /æ/)" },
+    "category": "Word Stress",
+    "meaning": { "th": "ผู้หญิงคนเดียว (เอกพจน์)", "en": "an adult female human being" },
+    "tip": { "th": "เอกพจน์ขึ้นต้น 'วู' สั้น แล้วพยางค์หลังเบา: วุ-เมิน", "en": "Singular starts with /wʊ/ and ends softly: WUU-muhn." },
+    "example": "The woman at the front desk gave us our keys."
+  },
+  {
+    "id": "mp-083",
+    "word": "says",
+    "ipa": "/sɛz/",
+    "commonWrong": { "th": "เซส์ (อ่านสระเอียาวเหมือน say)", "en": "/seɪz/ (keeping the /eɪ/ vowel from say)" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "พูด, กล่าว (รูปเอกพจน์บุรุษที่ 3)", "en": "third-person singular present tense of say" },
+    "tip": { "th": "ไม่เหมือน say! อ่านสั้นว่า 'เซซ' คล้องจองกับ 'เบซ'", "en": "Unlike 'say', it has a short /ɛ/ vowel: rhymes with 'Pez'." },
+    "example": "The weather forecast says it will rain tonight."
+  },
+  {
+    "id": "mp-084",
+    "word": "said",
+    "ipa": "/sɛd/",
+    "commonWrong": { "th": "เซด (อ่านยาวเป็น เซย์ด)", "en": "/seɪd/ (using long /eɪ/ because of the 'ai' spelling)" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "พูดแล้ว, กล่าวแล้ว (อดีตกาล)", "en": "past tense and past participle of say" },
+    "tip": { "th": "สะกดด้วย ai แต่ไม่อ่านยาว! อ่านสั้นว่า 'เซ็ด' เหมือนคำว่า red", "en": "Spelled 'ai' but pronounced with short /ɛ/, rhyming with 'red'." },
+    "example": "She said the meeting would start at nine."
+  },
+  {
+    "id": "mp-085",
+    "word": "heart",
+    "ipa": "/hɑːrt/",
+    "commonWrong": { "th": "เฮิร์ท (อ่านสับสนกับ hurt)", "en": "/hɜːrt/ (confusing heart with hurt)" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "หัวใจ", "en": "the organ that pumps blood through the body" },
+    "tip": { "th": "อ่านเสียงอ้าปากกว้าง 'ฮาร์ท' คล้องจองกับ part และ start", "en": "Pronounce it with an open /ɑː/: rhymes with 'part' and 'start'." },
+    "example": "Regular walking keeps your heart healthy."
+  },
+  {
+    "id": "mp-086",
+    "word": "hurt",
+    "ipa": "/hɜːrt/",
+    "commonWrong": { "th": "ฮาร์ท (สลับสระกับ heart)", "en": "/hɑːrt/ (confusing hurt with heart)" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "เจ็บ, ทำร้าย", "en": "to cause physical pain or emotional distress" },
+    "tip": { "th": "สระเออห่อปากเล็กน้อย 'เฮิร์ท' คล้องจองกับ shirt", "en": "Uses the /ɜːr/ vowel: rhymes with 'shirt', not 'heart'." },
+    "example": "My knees hurt after climbing those steep stairs."
+  },
+  {
+    "id": "mp-087",
+    "word": "world",
+    "ipa": "/wɜːrld/",
+    "commonWrong": { "th": "วอลด์ / เวิด (ลืมเสียง r หรือ l)", "en": "/wɔːld/ (omitting /r/ or /l/, sounding like walled)" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "โลก", "en": "the earth together with all of its countries and peoples" },
+    "tip": { "th": "เริ่ม 'เวอ-' ม้วนลิ้น r แล้วแตะลิ้นที่ l ก่อนจบเสียง d: เวิร์ลด์", "en": "Move smoothly from /wɜːr/ to /l/ to /d/: WURLD." },
+    "example": "People from all around the world watch the Olympics."
+  },
+  {
+    "id": "mp-088",
+    "word": "word",
+    "ipa": "/wɜːrd/",
+    "commonWrong": { "th": "วอร์ด (ออกเสียงสระออเหมือน ward)", "en": "/wɔːrd/ (pronouncing 'or' as /ɔːr/)" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "คำ", "en": "a single distinct meaningful element of speech or writing" },
+    "tip": { "th": "w ตามด้วย or ออกเสียงเป็น /ɜːr/: 'เวิร์ด' คล้องจองกับ bird", "en": "After 'w', 'or' sounds like /ɜːr/: rhymes with 'bird'." },
+    "example": "Can you explain the meaning of this word?"
+  },
+  {
+    "id": "mp-089",
+    "word": "work",
+    "ipa": "/wɜːrk/",
+    "commonWrong": { "th": "วอร์ค (ออกเสียงเหมือน walk)", "en": "/wɔːrk/ (pronouncing work like walk with /ɔː/)" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "ทำงาน, งาน", "en": "activity involving mental or physical effort to achieve a result" },
+    "tip": { "th": "สระเออ 'เวิร์ค' มีเสียง r ชัด ต่างจาก walk ที่เป็นเสียง 'วอล์ค'", "en": "Uses /ɜːr/ (WURK) and rhymes with 'clerk', not 'walk'." },
+    "example": "I usually finish work before six o'clock."
+  },
+  {
+    "id": "mp-090",
+    "word": "walk",
+    "ipa": "/wɔːk/",
+    "commonWrong": { "th": "วอล์ค (ออกเสียงตัว l ชัดเกินไป)", "en": "/wɔːlk/ (pronouncing the silent 'l')" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "เดิน", "en": "to move along by putting one foot in front of the other" },
+    "tip": { "th": "ตัว l ไม่ออกเสียง! อ่านว่า 'วอก' เหมือน talk และ chalk", "en": "The 'l' is silent—just say /wɔːk/, rhyming with 'talk'." },
+    "example": "Let's walk to the coffee shop instead of driving."
+  },
+  {
+    "id": "mp-091",
+    "word": "focus",
+    "ipa": "/ˈfoʊkəs/",
+    "commonWrong": { "th": "โฟ-คัส (เน้นพยางค์ท้ายเท่ากันและอ่าน -คัส ชัดเกิน)", "en": "/foʊˈkʌs/ (stressing the second syllable)" },
+    "category": "Word Stress",
+    "meaning": { "th": "จุดสนใจ, มุ่งเน้น", "en": "the center of interest or activity; to pay close attention" },
+    "tip": { "th": "เน้นพยางค์แรก 'โฟ' แล้วปล่อยพยางค์หลังเบา: โฟ-เคิส", "en": "Stress the first syllable and relax the second: FOH-kuhs." },
+    "example": "Try to focus on one task at a time."
+  },
+  {
+    "id": "mp-092",
+    "word": "status",
+    "ipa": "/ˈsteɪtəs/",
+    "commonWrong": { "th": "สะ-เต-ตัส (แยกพยางค์ต้นและเน้นท้าย)", "en": "/stəˈtʌs/ (splitting /st/ or stressing the second syllable)" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "สถานะ, สถานภาพ", "en": "the current situation, rank, or condition of someone or something" },
+    "tip": { "th": "เน้นพยางค์แรก: 'สเต-เทิส' (แบบอเมริกัน) หรือ 'สแตท-เทิส' (แบบอังกฤษ)", "en": "Stress the first syllable: STAY-tuhs (US) or STAT-uhs (UK)." },
+    "example": "You can check your delivery status online."
+  },
+  {
+    "id": "mp-093",
+    "word": "data",
+    "ipa": "/ˈdeɪtə/",
+    "commonWrong": { "th": "ดา-ต้า (เน้นพยางค์หลังแบบทับศัพท์ไทย)", "en": "/dəˈtɑː/ (stressing the second syllable)" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "ข้อมูล", "en": "facts and statistics collected for reference or analysis" },
+    "tip": { "th": "เน้นพยางค์แรกเสมอ: 'เด-เทอะ' (US) หรือ 'ดา-เทอะ' อย่าเน้นพยางค์สอง", "en": "Always stress the first syllable: DAY-tuh (never 'duh-TA')." },
+    "example": "The team analyzed customer data to improve the service."
+  },
+  {
+    "id": "mp-094",
+    "word": "menu",
+    "ipa": "/ˈmɛnjuː/",
+    "commonWrong": { "th": "เม-นู (เน้นพยางค์หลังและขาดเสียง /j/)", "en": "/meɪˈnuː/ (stressing second syllable and omitting /j/)" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "รายการอาหาร, เมนู", "en": "a list of dishes available in a restaurant or options on a screen" },
+    "tip": { "th": "เน้นพยางค์แรก 'เม็น' แล้วตามด้วย 'นยู': เม็น-นยู", "en": "Stress the first syllable and keep the 'y' glide: MEN-yoo." },
+    "example": "The waiter handed us the lunch menu."
+  },
+  {
+    "id": "mp-095",
+    "word": "virus",
+    "ipa": "/ˈvaɪrəs/",
+    "commonWrong": { "th": "ไว-รัส (เน้นพยางค์หลังเท่ากันและอ่าน -รัส หนัก)", "en": "/waɪˈrʌs/ (substituting /w/ for /v/ and stressing second syllable)" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "ไวรัส", "en": "an infective agent or harmful computer program" },
+    "tip": { "th": "ขึ้นต้นเสียง /v/ กัดริมฝีปากเบาๆ และเน้นพยางค์แรก: ไว-เริส", "en": "Use a crisp /v/ and stress the first syllable: VY-ruhs." },
+    "example": "Update your antivirus software to block the new virus."
+  },
+  {
+    "id": "mp-096",
+    "word": "bonus",
+    "ipa": "/ˈboʊnəs/",
+    "commonWrong": { "th": "โบ-นัส (เน้นพยางค์ท้ายเท่าพยางค์แรก)", "en": "/boʊˈnʌs/ (even stress or stressing '-nus')" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "เงินโบนัส, สิ่งพิเศษที่ได้เพิ่ม", "en": "an extra sum of money or unexpected benefit" },
+    "tip": { "th": "เน้นพยางค์แรก 'โบ' ชัด พยางค์สองเบาเป็น 'เนิส': โบ-เนิส", "en": "Stress the first syllable strongly and soften the second: BOH-nuhs." },
+    "example": "Employees received an annual bonus in December."
+  },
+  {
+    "id": "mp-097",
+    "word": "garage",
+    "ipa": "/ɡəˈrɑːʒ/",
+    "commonWrong": { "th": "กา-ราจ (เน้นพยางค์แรกและลงท้ายเสียง ช/ด)", "en": "/ˈɡærɪdʒ/ (first-syllable stress without /ʒ/ in US English)" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "โรงจอดรถ, อู่ซ่อมรถ", "en": "a building for housing a motor vehicle or repairing cars" },
+    "tip": { "th": "คำยืมฝรั่งเศส แบบอเมริกันเน้นพยางค์สองและจบด้วยเสียงสั่น /ʒ/: เกอะ-ราฌ", "en": "In US English, stress the second syllable with a soft /ʒ/: guh-RAZH." },
+    "example": "She parked her bicycle inside the garage."
+  },
+  {
+    "id": "mp-098",
+    "word": "massage",
+    "ipa": "/məˈsɑːʒ/",
+    "commonWrong": { "th": "มาส-ซาจ (เน้นพยางค์แรกเหมือน message)", "en": "/ˈmæsɪdʒ/ (stressing first syllable like message)" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "การนวด", "en": "the rubbing and kneading of muscles to relieve tension" },
+    "tip": { "th": "คำยืมฝรั่งเศส เน้นพยางค์หลังและลงท้ายเสียงสั่น /ʒ/: เมอะ-ซาฌ", "en": "Stress the second syllable and end with /ʒ/: muh-SAZH." },
+    "example": "He booked a shoulder massage after the marathon."
+  },
+  {
+    "id": "mp-099",
+    "word": "message",
+    "ipa": "/ˈmɛsɪdʒ/",
+    "commonWrong": { "th": "เมส-เสจ (เน้นพยางค์หลังและออกเสียงยาว)", "en": "/məˈsɑːʒ/ (confusing message with massage)" },
+    "category": "Word Stress",
+    "meaning": { "th": "ข้อความ, สาร", "en": "a written, spoken, or electronic communication sent to someone" },
+    "tip": { "th": "เน้นพยางค์แรกแล้วลงท้ายสั้นว่า '-ซิจ': เมส-ซิจ (ต่างจาก massage)", "en": "Stress the first syllable with a short ending: MES-ij (unlike massage)." },
+    "example": "Send me a text message when you reach the airport."
+  },
+  {
+    "id": "mp-100",
+    "word": "voucher",
+    "ipa": "/ˈvaʊtʃər/",
+    "commonWrong": { "th": "เวา-เชอร์ (ออกเสียง v เป็น ว และ ch เป็น ช)", "en": "/ˈwaʊʃər/ (substituting /w/ for /v/ and /ʃ/ for /tʃ/)" },
+    "category": "Loanword Trap",
+    "meaning": { "th": "บัตรกำนัล, ใบสำคัญแทนเงิน", "en": "a small printed piece of paper that entitles the holder to a discount or goods" },
+    "tip": { "th": "กัดริมฝีปากล่างทำเสียง /v/ และออกเสียง ch เป็น /tʃ/: เฟา-เชอร์", "en": "Start with a voiced /v/ and use a crisp /tʃ/: VOW-cher." },
+    "example": "The airline gave passengers a meal voucher during the delay."
+  }
+]
