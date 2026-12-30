@@ -35,6 +35,12 @@ describe('PracticeRoom', () => {
       </AppProvider>
     );
 
+    // ControlBar starts collapsed; open it first
+    const drawerBtn = screen.getByRole('button', { name: /ตั้งค่าการแสดงผล|Display & Audio/i });
+    expect(drawerBtn).toHaveAttribute('aria-expanded', 'false');
+    fireEvent.click(drawerBtn);
+    expect(drawerBtn).toHaveAttribute('aria-expanded', 'true');
+
     // Text toggle
     expect(screen.getByText('Good morning, how are you?')).toBeInTheDocument();
     const textBtn = screen.getByRole('button', { name: /ข้อความ|Text/i });
@@ -163,5 +169,29 @@ describe('PracticeRoom', () => {
     unmount();
     expect(stopSpy).toHaveBeenCalledTimes(1);
     expect(cancelSpy).toHaveBeenCalledTimes(1);
+  });
+
+  it('supports horizontal touch swipe navigation between pages', () => {
+    render(
+      <AppProvider>
+        <PracticeRoom />
+      </AppProvider>
+    );
+
+    const card = screen.getByText('Good morning, how are you?');
+    expect(screen.getByText('1 / 4')).toBeInTheDocument();
+
+    // Swipe left -> next page
+    fireEvent.touchStart(card, { touches: [{ clientX: 250, clientY: 120 }] });
+    fireEvent.touchEnd(card, { changedTouches: [{ clientX: 120, clientY: 125 }] });
+    expect(screen.getByText('Think about this tree.')).toBeInTheDocument();
+    expect(screen.getByText('2 / 4')).toBeInTheDocument();
+
+    // Swipe right -> previous page
+    const card2 = screen.getByText('Think about this tree.');
+    fireEvent.touchStart(card2, { touches: [{ clientX: 100, clientY: 120 }] });
+    fireEvent.touchEnd(card2, { changedTouches: [{ clientX: 220, clientY: 122 }] });
+    expect(screen.getByText('Good morning, how are you?')).toBeInTheDocument();
+    expect(screen.getByText('1 / 4')).toBeInTheDocument();
   });
 });

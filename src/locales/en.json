@@ -102,5 +102,11 @@
   "providerAzureAssessment": "Azure Pronunciation Assessment (BYOK)",
   "providerOpenaiWhisper": "OpenAI Whisper (BYOK)",
   "providerGeminiAudio": "Gemini Audio Coaching (BYOK)",
-  "keyboardHints": "Shortcuts: Space = Play, R = Record, P = My Voice, H = Hint, ←/→ = Navigate"
+  "keyboardHints": "Shortcuts: Space = Play, R = Record, P = My Voice, H = Hint, ←/→ = Navigate",
+  "customizeControls": "Display & Audio",
+  "browseLessons": "Browse lessons",
+  "hideLessons": "Hide lessons",
+  "lessonsCount": "lessons",
+  "noLessonsMatch": "No lessons match these filters.",
+  "swipeHint": "Swipe left/right to switch pages"
 }

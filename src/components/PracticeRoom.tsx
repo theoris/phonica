@@ -67,6 +67,7 @@ export function PracticeRoom() {
   const recordingItemRef = useRef<LessonItem | null>(null);
   const isRecordingRef = useRef(false);
   const stopRequestedRef = useRef(false);
+  const touchStartRef = useRef<{ x: number; y: number } | null>(null);
 
   const ttsProvider = useMemo(
     () => createTTSProvider(settings.ttsProvider, keys),
@@ -411,78 +412,107 @@ export function PracticeRoom() {
 
   const translationText = resolveLocalizedText(current.translations, settings.scaffolds.translationMode);
   const tipText = resolveLocalizedText(current.tips, settings.uiLocale);
+  const progressPct = Math.round(((sessionIndex + 1) / Math.max(1, items.length)) * 100);
+  const showWaveforms = mode !== 'listening' && (pronSubMode === 'shadowing' || userPeaks.length > 0);
+
+  const handleTouchStart = (e: React.TouchEvent<HTMLDivElement>) => {
+    const touch = e.touches[0];
+    if (!touch) return;
+    touchStartRef.current = { x: touch.clientX, y: touch.clientY };
+  };
+
+  const handleTouchEnd = (e: React.TouchEvent<HTMLDivElement>) => {
+    const start = touchStartRef.current;
+    touchStartRef.current = null;
+    const touch = e.changedTouches[0];
+    if (!start || !touch) return;
+    const dx = touch.clientX - start.x;
+    const dy = touch.clientY - start.y;
+    if (Math.abs(dx) >= 50 && Math.abs(dx) > Math.abs(dy)) {
+      if (dx < 0) {
+        setSessionIndex(Math.min(items.length - 1, sessionIndex + 1));
+      } else {
+        setSessionIndex(Math.max(0, sessionIndex - 1));
+      }
+    }
+  };
 
   return (
-    <div className="space-y-4">
-      <ControlBar mode={mode} onModeChange={setMode} />
-
-      {(useSelfAssessment || sttRuntimeFallback) && mode !== 'listening' && (
-        <div className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-xs text-amber-900 flex flex-wrap items-center justify-between gap-2">
-          <div className="flex gap-2">
-            <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" />
-            <span>{t('selfAssessmentBanner')}</span>
+    <div className="min-h-[calc(100dvh-8.5rem)] md:min-h-[calc(100dvh-4rem)] flex flex-col justify-between gap-3">
+      <div className="space-y-2.5">
+        <div className="space-y-1.5">
+          <div className="flex items-center justify-between text-xs text-slate-500 px-0.5">
+            <span className="font-semibold text-sky-700">
+              {current.level} · {current.category}
+            </span>
+            <span className="font-medium tabular-nums">
+              {sessionIndex + 1} / {items.length}
+            </span>
           </div>
-          <button
-            type="button"
-            onClick={() => setActiveTab('settings')}
-            className="px-3 py-1 rounded-lg bg-white border border-amber-300 font-semibold hover:bg-amber-100 shrink-0"
-          >
-            {t('navSettings')}
-          </button>
+          <div className="h-1.5 bg-slate-200 rounded-full overflow-hidden">
+            <div
+              className="h-full bg-sky-500 transition-all duration-300"
+              style={{ width: `${progressPct}%` }}
+            />
+          </div>
         </div>
-      )}
 
-      {micError && (
-        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs text-rose-900">
-          {t('micDeniedBanner')}
-        </div>
-      )}
+        <ControlBar mode={mode} onModeChange={setMode} />
 
-      {errorBanner && (
-        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs text-rose-900 flex flex-wrap items-center justify-between gap-2">
-          <span>{errorBanner.message}</span>
-          {errorBanner.isByok && (
+        {(useSelfAssessment || sttRuntimeFallback) && mode !== 'listening' && (
+          <div className="rounded-xl border border-amber-200 bg-amber-50 px-3.5 py-2.5 text-xs text-amber-900 flex flex-wrap items-center justify-between gap-2">
+            <div className="flex gap-2">
+              <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" />
+              <span>{t('selfAssessmentBanner')}</span>
+            </div>
             <button
               type="button"
-              onClick={() => {
-                updateSettings({ ttsProvider: 'browser-native', sttProvider: 'browser-native' });
-                setErrorBanner(null);
-              }}
-              className="px-3 py-1 rounded-lg bg-white border border-rose-300 font-semibold hover:bg-rose-100"
+              onClick={() => setActiveTab('settings')}
+              className="px-2.5 py-1 rounded-lg bg-white border border-amber-300 font-semibold hover:bg-amber-100 shrink-0"
             >
-              {t('switchToNative')}
+              {t('navSettings')}
             </button>
-          )}
-        </div>
-      )}
-
-      <div className="bg-white rounded-2xl border border-slate-200 p-5 md:p-7 space-y-5 shadow-sm">
-        <div className="flex items-center justify-between text-xs text-slate-500">
-          <span className="font-semibold text-sky-700">
-            {current.level} · {current.category}
-          </span>
-          <span>
-            {sessionIndex + 1} / {items.length}
-          </span>
-        </div>
-
-        {mode === 'combined' && (
-          <div className="flex flex-wrap gap-2 text-[11px] font-medium text-slate-500">
-            <span className="px-2 py-0.5 rounded-full bg-slate-100">{t('stepListen')}</span>
-            <span className="px-2 py-0.5 rounded-full bg-slate-100">{t('stepNotice')}</span>
-            <span className="px-2 py-0.5 rounded-full bg-slate-100">{t('stepSpeak')}</span>
-            <span className="px-2 py-0.5 rounded-full bg-slate-100">{t('stepReview')}</span>
           </div>
         )}
 
+        {micError && (
+          <div className="rounded-xl border border-rose-200 bg-rose-50 px-3.5 py-2.5 text-xs text-rose-900">
+            {t('micDeniedBanner')}
+          </div>
+        )}
+
+        {errorBanner && (
+          <div className="rounded-xl border border-rose-200 bg-rose-50 px-3.5 py-2.5 text-xs text-rose-900 flex flex-wrap items-center justify-between gap-2">
+            <span>{errorBanner.message}</span>
+            {errorBanner.isByok && (
+              <button
+                type="button"
+                onClick={() => {
+                  updateSettings({ ttsProvider: 'browser-native', sttProvider: 'browser-native' });
+                  setErrorBanner(null);
+                }}
+                className="px-3 py-1 rounded-lg bg-white border border-rose-300 font-semibold hover:bg-rose-100"
+              >
+                {t('switchToNative')}
+              </button>
+            )}
+          </div>
+        )}
+      </div>
+
+      <div
+        onTouchStart={handleTouchStart}
+        onTouchEnd={handleTouchEnd}
+        className="flex-1 flex flex-col justify-center bg-white rounded-3xl border border-slate-200 px-5 py-7 md:p-10 space-y-5 shadow-sm"
+      >
         {mode === 'pronunciation' && (
-          <div className="flex gap-1.5">
+          <div className="flex justify-center gap-1.5">
             {(['drill', 'shadowing'] as PronunciationSubMode[]).map((sm) => (
               <button
                 key={sm}
                 type="button"
                 onClick={() => setPronSubMode(sm)}
-                className={`px-3 py-1 rounded-lg text-xs font-medium ${
+                className={`px-3 py-1 rounded-full text-xs font-medium ${
                   pronSubMode === sm ? 'bg-sky-600 text-white' : 'bg-slate-100 text-slate-600'
                 }`}
               >
@@ -492,35 +522,35 @@ export function PracticeRoom() {
           </div>
         )}
 
-        <div className="text-center space-y-2 py-2">
+        <div className="text-center space-y-3 py-2">
           {settings.scaffolds.showText ? (
-            <h2 className="text-xl md:text-2xl font-bold text-slate-900 leading-snug">
+            <h2 className="text-2xl md:text-3xl font-bold text-slate-900 leading-snug tracking-tight">
               {current.text}
             </h2>
           ) : (
-            <div className="text-xl tracking-widest text-slate-300 font-semibold py-2">
+            <div className="text-2xl tracking-[0.3em] text-slate-300 font-semibold py-3">
               • • • • •
             </div>
           )}
 
           {settings.scaffolds.showIpa && (
             <div className="space-y-1">
-              <p className="font-mono text-sm text-sky-700">{current.ipa}</p>
+              <p className="font-mono text-sm md:text-base text-sky-700">{current.ipa}</p>
               {current.linkedText && (
-                <p className="text-xs text-slate-500 italic">{current.linkedText}</p>
+                <p className="text-xs md:text-sm text-slate-500 italic">{current.linkedText}</p>
               )}
             </div>
           )}
 
           {translationText && (
-            <p className="text-sm text-emerald-800 bg-emerald-50 inline-block px-3 py-1.5 rounded-xl mt-1">
+            <p className="text-sm text-emerald-800 bg-emerald-50 inline-block px-3.5 py-1.5 rounded-xl mt-1">
               {translationText}
             </p>
           )}
         </div>
 
         {settings.scaffolds.showTips && tipText && (
-          <div className="rounded-xl bg-amber-50 border border-amber-200 px-4 py-3 text-sm text-amber-900">
+          <div className="rounded-xl bg-amber-50/80 border border-amber-200 px-4 py-3 text-sm text-amber-900">
             {tipText}
           </div>
         )}
@@ -559,12 +589,12 @@ export function PracticeRoom() {
 
         {mode !== 'listening' && (
           <div className="space-y-4">
-            <div className={`grid gap-3 ${pronSubMode === 'shadowing' || userPeaks.length > 0 ? 'sm:grid-cols-2' : ''}`}>
-              <WaveformCanvas peaks={refPeaks} label={t('originalWaveform')} tone="sky" />
-              {(pronSubMode === 'shadowing' || userPeaks.length > 0) && (
+            {showWaveforms && (
+              <div className="grid gap-3 sm:grid-cols-2">
+                <WaveformCanvas peaks={refPeaks} label={t('originalWaveform')} tone="sky" />
                 <WaveformCanvas peaks={userPeaks} label={t('userWaveform')} tone="emerald" />
-              )}
-            </div>
+              </div>
+            )}
 
             <PronunciationFeedback
               result={assessment}
@@ -575,65 +605,68 @@ export function PracticeRoom() {
         )}
       </div>
 
-      <div className="bg-white rounded-2xl border border-slate-200 p-3 flex items-center justify-between gap-2">
-        <button
-          type="button"
-          onClick={() => setSessionIndex(Math.max(0, sessionIndex - 1))}
-          disabled={sessionIndex === 0}
-          className="p-2.5 rounded-xl border border-slate-200 text-slate-600 disabled:opacity-40"
-          aria-label={t('prevItem')}
-        >
-          <ChevronLeft className="w-5 h-5" />
-        </button>
-
-        <div className="flex items-center gap-2 sm:gap-3">
+      <div className="space-y-1.5 sticky bottom-16 md:bottom-4 z-10">
+        <div className="bg-white/95 backdrop-blur rounded-2xl border border-slate-200 p-2.5 shadow-sm flex items-center justify-between gap-2">
           <button
             type="button"
-            onClick={handleTogglePlay}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-sky-100 text-sky-800 text-sm font-semibold hover:bg-sky-200"
+            onClick={() => setSessionIndex(Math.max(0, sessionIndex - 1))}
+            disabled={sessionIndex === 0}
+            className="p-2.5 rounded-xl border border-slate-200 text-slate-600 disabled:opacity-35"
+            aria-label={t('prevItem')}
           >
-            {isPlaying ? <Square className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
-            <span className="hidden sm:inline">{isPlaying ? t('stopAudio') : t('playOriginal')}</span>
+            <ChevronLeft className="w-5 h-5" />
           </button>
 
-          {mode !== 'listening' && (
+          <div className="flex items-center gap-2 sm:gap-3">
             <button
               type="button"
-              onClick={() => void handleToggleRecord()}
-              aria-label={isRecording ? t('stopRecord') : t('record')}
-              className={`w-14 h-14 rounded-full flex items-center justify-center text-white shadow-md transition ${
-                isRecording ? 'bg-rose-600 animate-pulse' : 'bg-slate-900 hover:bg-slate-800'
-              }`}
+              onClick={handleTogglePlay}
+              className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-sky-100 text-sky-800 text-sm font-semibold hover:bg-sky-200"
             >
-              {isRecording ? <Square className="w-5 h-5" /> : <Mic className="w-6 h-6" />}
+              {isPlaying ? <Square className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
+              <span className="hidden sm:inline">{isPlaying ? t('stopAudio') : t('playOriginal')}</span>
             </button>
-          )}
 
-          {mode !== 'listening' && (
-            <button
-              type="button"
-              onClick={handlePlayMyVoice}
-              disabled={!userAudioUrl}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-emerald-100 text-emerald-800 text-sm font-semibold disabled:opacity-40"
-            >
-              <Play className="w-4 h-4" />
-              <span className="hidden sm:inline">{t('playMyVoice')}</span>
-            </button>
-          )}
+            {mode !== 'listening' && (
+              <button
+                type="button"
+                onClick={() => void handleToggleRecord()}
+                aria-label={isRecording ? t('stopRecord') : t('record')}
+                className={`w-14 h-14 rounded-full flex items-center justify-center text-white shadow-md transition ${
+                  isRecording ? 'bg-rose-600 animate-pulse' : 'bg-slate-900 hover:bg-slate-800'
+                }`}
+              >
+                {isRecording ? <Square className="w-5 h-5" /> : <Mic className="w-6 h-6" />}
+              </button>
+            )}
+
+            {mode !== 'listening' && (
+              <button
+                type="button"
+                onClick={handlePlayMyVoice}
+                disabled={!userAudioUrl}
+                className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-emerald-100 text-emerald-800 text-sm font-semibold disabled:opacity-35"
+              >
+                <Play className="w-4 h-4" />
+                <span className="hidden sm:inline">{t('playMyVoice')}</span>
+              </button>
+            )}
+          </div>
+
+          <button
+            type="button"
+            onClick={() => setSessionIndex(Math.min(items.length - 1, sessionIndex + 1))}
+            disabled={sessionIndex >= items.length - 1}
+            className="p-2.5 rounded-xl border border-slate-200 text-slate-600 disabled:opacity-35"
+            aria-label={t('nextItem')}
+          >
+            <ChevronRight className="w-5 h-5" />
+          </button>
         </div>
 
-        <button
-          type="button"
-          onClick={() => setSessionIndex(Math.min(items.length - 1, sessionIndex + 1))}
-          disabled={sessionIndex >= items.length - 1}
-          className="p-2.5 rounded-xl border border-slate-200 text-slate-600 disabled:opacity-40"
-          aria-label={t('nextItem')}
-        >
-          <ChevronRight className="w-5 h-5" />
-        </button>
+        <p className="md:hidden text-center text-[11px] text-slate-400">{t('swipeHint')}</p>
+        <p className="hidden md:block text-center text-xs text-slate-400">{t('keyboardHints')}</p>
       </div>
-
-      <p className="hidden md:block text-center text-xs text-slate-400">{t('keyboardHints')}</p>
     </div>
   );
 }

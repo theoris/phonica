@@ -102,5 +102,11 @@
   "providerAzureAssessment": "Azure Pronunciation Assessment (BYOK)",
   "providerOpenaiWhisper": "OpenAI Whisper (BYOK)",
   "providerGeminiAudio": "Gemini Audio Coaching (BYOK)",
-  "keyboardHints": "คีย์ลัด: Space = ฟัง, R = อัดเสียง, P = เสียงตัวเอง, H = คำใบ้, ←/→ = เลื่อนข้อ"
+  "keyboardHints": "คีย์ลัด: Space = ฟัง, R = อัดเสียง, P = เสียงตัวเอง, H = คำใบ้, ←/→ = เลื่อนข้อ",
+  "customizeControls": "ตั้งค่าการแสดงผล & เสียง",
+  "browseLessons": "ดูรายการประโยคทั้งหมด",
+  "hideLessons": "ซ่อนรายการประโยค",
+  "lessonsCount": "ข้อ",
+  "noLessonsMatch": "ไม่พบบทเรียนที่ตรงกับตัวกรอง",
+  "swipeHint": "ปัดซ้าย/ขวาเพื่อเปลี่ยนหน้า"
 }
