@@ -55,6 +55,7 @@ export function computeWordDiff(
 
   raw.reverse();
   const correctCount = raw.filter((item) => item.status === 'correct').length;
-  const score = Math.round((correctCount / m) * 100);
+  const insertedCount = raw.filter((item) => item.status === 'inserted').length;
+  const score = Math.round((correctCount / (m + insertedCount)) * 100);
   return { wordStatuses: raw, score };
 }

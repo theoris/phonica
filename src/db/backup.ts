@@ -1,6 +1,6 @@
 import JSZip from 'jszip';
 import { db } from './database';
-import { loadSettings, saveSettings } from './settingsStore';
+import { DEFAULT_SETTINGS, loadSettings, saveSettings } from './settingsStore';
 import type {
   CustomDeck,
   LessonItem,
@@ -45,6 +45,59 @@ export async function exportJsonBackup(): Promise<string> {
   return JSON.stringify(envelope, null, 2);
 }
 
+function validateBackupEnvelope(data: unknown): BackupEnvelope {
+  if (!data || typeof data !== 'object' || (data as { version?: unknown }).version !== 1) {
+    throw new Error('Unsupported backup format version');
+  }
+  return data as BackupEnvelope;
+}
+
+function mergeImportedSettings(incoming: Partial<UserSettings>): UserSettings {
+  const currentSessionOnly = loadSettings().sessionOnlyKeys;
+  const incomingScaffolds =
+    incoming.scaffolds && typeof incoming.scaffolds === 'object' ? incoming.scaffolds : {};
+  return {
+    ...DEFAULT_SETTINGS,
+    ...incoming,
+    scaffolds: {
+      ...DEFAULT_SETTINGS.scaffolds,
+      ...incomingScaffolds
+    },
+    sessionOnlyKeys: currentSessionOnly
+  };
+}
+
+async function commitBackupData(
+  data: BackupEnvelope,
+  assets: MediaAsset[]
+): Promise<{ decks: number; lessons: number; attempts: number }> {
+  await db.transaction(
+    'rw',
+    db.decks,
+    db.lessons,
+    db.attempts,
+    db.weakItems,
+    db.mediaAssets,
+    async () => {
+      if (data.decks?.length) await db.decks.bulkPut(data.decks);
+      if (data.lessons?.length) await db.lessons.bulkPut(data.lessons);
+      if (data.attempts?.length) await db.attempts.bulkPut(data.attempts);
+      if (data.weakItems?.length) await db.weakItems.bulkPut(data.weakItems);
+      if (assets.length > 0) await db.mediaAssets.bulkPut(assets);
+    }
+  );
+
+  if (data.settings && typeof data.settings === 'object') {
+    saveSettings(mergeImportedSettings(data.settings));
+  }
+
+  return {
+    decks: data.decks?.length ?? 0,
+    lessons: data.lessons?.length ?? 0,
+    attempts: data.attempts?.length ?? 0
+  };
+}
+
 export async function exportZipBackup(includeAudio: boolean): Promise<Blob> {
   const zip = new JSZip();
   const envelope = await buildEnvelope();
@@ -52,11 +105,15 @@ export async function exportZipBackup(includeAudio: boolean): Promise<Blob> {
   if (includeAudio) {
     const assets = await db.mediaAssets.toArray();
     const folder = zip.folder('media');
-    envelope.mediaMeta = assets.map((asset) => {
+    const mediaMeta: Array<Omit<MediaAsset, 'blob'> & { fileName: string }> = [];
+    for (let idx = 0; idx < assets.length; idx += 1) {
+      const asset = assets[idx];
       const ext = asset.mimeType.includes('mpeg') ? 'mp3' : asset.mimeType.includes('wav') ? 'wav' : 'webm';
-      const fileName = `${asset.id}.${ext}`;
-      folder?.file(fileName, asset.blob);
-      return {
+      const safeBase = asset.id.replace(/[^a-zA-Z0-9_-]/g, '_').slice(0, 64);
+      const fileName = `${safeBase}-${idx}.${ext}`;
+      const bytes = await asset.blob.arrayBuffer();
+      folder?.file(fileName, bytes);
+      mediaMeta.push({
         id: asset.id,
         kind: asset.kind,
         mimeType: asset.mimeType,
@@ -64,8 +121,9 @@ export async function exportZipBackup(includeAudio: boolean): Promise<Blob> {
         relatedItemId: asset.relatedItemId,
         createdAt: asset.createdAt,
         fileName
-      };
-    });
+      });
+    }
+    envelope.mediaMeta = mediaMeta;
   }
 
   zip.file('backup.json', JSON.stringify(envelope, null, 2));
@@ -75,48 +133,29 @@ export async function exportZipBackup(includeAudio: boolean): Promise<Blob> {
 export async function importJsonBackup(
   rawJson: string
 ): Promise<{ decks: number; lessons: number; attempts: number }> {
-  const data = JSON.parse(rawJson) as BackupEnvelope;
-  if (data.version !== 1) {
-    throw new Error('Unsupported backup format version');
-  }
-
-  if (data.settings) {
-    saveSettings(data.settings);
-  }
-
-  await db.transaction('rw', db.decks, db.lessons, db.attempts, db.weakItems, async () => {
-    if (data.decks?.length) await db.decks.bulkPut(data.decks);
-    if (data.lessons?.length) await db.lessons.bulkPut(data.lessons);
-    if (data.attempts?.length) await db.attempts.bulkPut(data.attempts);
-    if (data.weakItems?.length) await db.weakItems.bulkPut(data.weakItems);
-  });
-
-  return {
-    decks: data.decks?.length ?? 0,
-    lessons: data.lessons?.length ?? 0,
-    attempts: data.attempts?.length ?? 0
-  };
+  const data = validateBackupEnvelope(JSON.parse(rawJson));
+  return commitBackupData(data, []);
 }
 
 export async function importBackupPayload(
   file: File
 ): Promise<{ decks: number; lessons: number; attempts: number }> {
   if (file.name.toLowerCase().endsWith('.zip')) {
-    const zip = await JSZip.loadAsync(file);
+    const zip = await JSZip.loadAsync(await file.arrayBuffer());
     const jsonFile = zip.file('backup.json');
     if (!jsonFile) {
       throw new Error('Invalid ZIP backup: missing backup.json');
     }
     const rawJson = await jsonFile.async('string');
-    const data = JSON.parse(rawJson) as BackupEnvelope;
-    const result = await importJsonBackup(rawJson);
+    const data = validateBackupEnvelope(JSON.parse(rawJson));
 
+    const assets: MediaAsset[] = [];
     if (data.mediaMeta?.length) {
-      const assets: MediaAsset[] = [];
       for (const meta of data.mediaMeta) {
         const entry = zip.file(`media/${meta.fileName}`);
         if (!entry) continue;
-        const blob = await entry.async('blob');
+        const bytes = await entry.async('uint8array');
+        const blob = new Blob([bytes.slice()], { type: meta.mimeType });
         assets.push({
           id: meta.id,
           kind: meta.kind,
@@ -124,12 +163,12 @@ export async function importBackupPayload(
           byteSize: blob.size,
           relatedItemId: meta.relatedItemId,
           createdAt: meta.createdAt,
-          blob: new Blob([blob], { type: meta.mimeType })
+          blob
         });
       }
-      if (assets.length > 0) await db.mediaAssets.bulkPut(assets);
     }
-    return result;
+
+    return commitBackupData(data, assets);
   }
 
   const rawText = await file.text();

@@ -10,7 +10,7 @@ import {
   GeminiAudioProvider,
   OpenAIWhisperProvider
 } from './byokStt';
-import { AzureTTSProvider } from './byokTts';
+import { AzureTTSProvider, OpenAITTSProvider } from './byokTts';
 
 function stubAudioEnvironment() {
   const createObjectURL = vi.fn(() => 'blob:mock-audio');
@@ -226,5 +226,67 @@ describe('speech providers and registry', () => {
         'en'
       )
     ).rejects.toBeInstanceOf(ProviderError);
+  });
+
+  it('throws ProviderError(config) from testConnection() when BYOK providers are unconfigured', async () => {
+    const fetchSpy = vi.spyOn(globalThis, 'fetch');
+    await expect(new OpenAITTSProvider('').testConnection()).rejects.toMatchObject({
+      name: 'ProviderError',
+      code: 'config'
+    });
+    await expect(new AzureTTSProvider('', '').testConnection()).rejects.toMatchObject({
+      name: 'ProviderError',
+      code: 'config'
+    });
+    await expect(new OpenAIWhisperProvider('').testConnection()).rejects.toMatchObject({
+      name: 'ProviderError',
+      code: 'config'
+    });
+    await expect(new AzureAssessmentProvider('', '').testConnection()).rejects.toMatchObject({
+      name: 'ProviderError',
+      code: 'config'
+    });
+    await expect(new GeminiAudioProvider('').testConnection()).rejects.toMatchObject({
+      name: 'ProviderError',
+      code: 'config'
+    });
+    expect(fetchSpy).not.toHaveBeenCalled();
+  });
+
+  it('sorts Azure pronunciation phonemes lowest-accuracy first before slicing', async () => {
+    vi.spyOn(globalThis, 'fetch').mockResolvedValueOnce(
+      new Response(
+        JSON.stringify({
+          DisplayText: 'think',
+          NBest: [
+            {
+              Display: 'think',
+              PronScore: 70,
+              Words: [
+                {
+                  Word: 'think',
+                  Phonemes: [
+                    { Phoneme: 'ih', AccuracyScore: 95 },
+                    { Phoneme: 'th', AccuracyScore: 32 },
+                    { Phoneme: 'k', AccuracyScore: 68 }
+                  ]
+                }
+              ]
+            }
+          ]
+        }),
+        { status: 200, headers: { 'Content-Type': 'application/json' } }
+      )
+    );
+
+    const provider = new AzureAssessmentProvider('az-key', 'eastus');
+    const result = await provider.assess({
+      targetText: 'think',
+      accent: 'en-US',
+      locale: 'en',
+      audioBlob: new Blob(['audio'], { type: 'audio/wav' })
+    });
+
+    expect(result.phonemes?.map((p) => p.accuracy)).toEqual([32, 68, 95]);
   });
 });

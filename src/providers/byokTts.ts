@@ -21,6 +21,25 @@ function escapeXml(text: string): string {
   return text.replace(/[&<>"']/g, (ch) => XML_ESCAPES[ch]);
 }
 
+function hashString(input: string): string {
+  let h1 = 0xdeadbeef ^ input.length;
+  let h2 = 0x41c6ce57 ^ input.length;
+  for (let i = 0; i < input.length; i += 1) {
+    const ch = input.charCodeAt(i);
+    h1 = Math.imul(h1 ^ ch, 2654435761);
+    h2 = Math.imul(h2 ^ ch, 1597334677);
+  }
+  h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+  h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+  return (h2 >>> 0).toString(16).padStart(8, '0') + (h1 >>> 0).toString(16).padStart(8, '0');
+}
+
+export function makeOpenAITtsCacheId(accent: Accent, text: string): string {
+  const normalized = text.toLowerCase().trim();
+  const slug = normalized.replace(/[^a-z0-9_-]/g, '_').slice(0, 32);
+  return `tts-openai-${accent}-${slug}-${hashString(`${accent}:${normalized}`)}`;
+}
+
 export class OpenAITTSProvider implements TTSProvider {
   readonly id = 'openai-tts' as const;
   private activeStop: (() => void) | null = null;
@@ -46,7 +65,7 @@ export class OpenAITTSProvider implements TTSProvider {
       throw new ProviderError('OpenAI TTS', 'config', 'OpenAI API key is missing.');
     }
 
-    const cacheId = `tts-openai-${req.accent}-${req.text.toLowerCase().trim()}`;
+    const cacheId = makeOpenAITtsCacheId(req.accent, req.text);
     let blob = (await db.mediaAssets.get(cacheId))?.blob;
 
     if (!blob) {
@@ -61,14 +80,18 @@ export class OpenAITTSProvider implements TTSProvider {
       });
       if (!res.ok) throw mapHttpError('OpenAI TTS', res.status);
       blob = await res.blob();
-      await db.mediaAssets.put({
-        id: cacheId,
-        kind: 'tts-cache',
-        mimeType: blob.type || 'audio/mpeg',
-        blob,
-        byteSize: blob.size,
-        createdAt: Date.now()
-      });
+      try {
+        await db.mediaAssets.put({
+          id: cacheId,
+          kind: 'tts-cache',
+          mimeType: blob.type || 'audio/mpeg',
+          blob,
+          byteSize: blob.size,
+          createdAt: Date.now()
+        });
+      } catch {
+        // Ignore storage quota/write errors so fetched audio can still play.
+      }
     }
 
     const player = playAudioBlobSegment(blob, req.speed);
@@ -77,6 +100,9 @@ export class OpenAITTSProvider implements TTSProvider {
   }
 
   async testConnection(): Promise<void> {
+    if (!this.isAvailable()) {
+      throw new ProviderError('OpenAI TTS', 'config', 'OpenAI API key is missing.');
+    }
     const res = await fetch('https://api.openai.com/v1/models', {
       headers: { Authorization: `Bearer ${this.apiKey}` }
     });
@@ -137,6 +163,9 @@ export class AzureTTSProvider implements TTSProvider {
   }
 
   async testConnection(): Promise<void> {
+    if (!this.isAvailable()) {
+      throw new ProviderError('Azure TTS', 'config', 'Azure Speech key or region is missing.');
+    }
     const res = await fetch(
       `https://${this.region}.api.cognitive.microsoft.com/sts/v1.0/issueToken`,
       {

@@ -7,7 +7,7 @@ import { parseSrt } from '../engine/srtParser';
 import { enrichTextWithBYOK } from '../providers/byokStt';
 import { ALL_LEVELS } from '../content/levels';
 import { useApp } from '../context/AppContext';
-import type { CEFRLevel, LessonItem } from '../types/domain';
+import type { CEFRLevel, LessonItem, MediaAsset } from '../types/domain';
 
 export function CustomDeckModal({
   onClose,
@@ -42,17 +42,18 @@ export function CustomDeckModal({
     try {
       const deckId = `deck-${Date.now()}`;
       let mediaAssetId: string | undefined;
+      let pendingMediaAsset: MediaAsset | undefined;
 
       if (sourceType === 'audio' && audioFile) {
         mediaAssetId = `audio-${Date.now()}`;
-        await db.mediaAssets.add({
+        pendingMediaAsset = {
           id: mediaAssetId,
           kind: 'uploaded-audio',
           mimeType: audioFile.type || 'audio/mpeg',
           blob: audioFile,
           byteSize: audioFile.size,
           createdAt: Date.now()
-        });
+        };
       }
 
       const lessons: LessonItem[] = [];
@@ -78,7 +79,7 @@ export function CustomDeckModal({
       }
 
       if (lessons.length === 0) {
-        const sentences = splitSentences(sourceType === 'audio' ? srtText || rawText : rawText);
+        const sentences = splitSentences(sourceType === 'audio' ? srtText : rawText);
         if (sentences.length === 0) {
           setError('Please provide at least one sentence or valid SRT block.');
           setSaving(false);
@@ -118,7 +119,10 @@ export function CustomDeckModal({
         }
       }
 
-      await db.transaction('rw', db.decks, db.lessons, async () => {
+      await db.transaction('rw', db.decks, db.lessons, db.mediaAssets, async () => {
+        if (pendingMediaAsset) {
+          await db.mediaAssets.add(pendingMediaAsset);
+        }
         await db.decks.add({
           id: deckId,
           title: trimmedTitle,

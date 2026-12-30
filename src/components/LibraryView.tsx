@@ -26,12 +26,12 @@ function downloadBlob(blob: Blob, filename: string) {
   a.href = url;
   a.download = filename;
   a.click();
-  URL.revokeObjectURL(url);
+  window.setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
 export function LibraryView() {
   const { t } = useTranslation();
-  const { startSession, dbRevision, bumpDbRevision } = useApp();
+  const { startSession, dbRevision, bumpDbRevision, refreshSettings } = useApp();
   const [decks, setDecks] = useState<CustomDeck[]>([]);
   const [weakItems, setWeakItems] = useState<WeakItem[]>([]);
   const [storage, setStorage] = useState({
@@ -74,21 +74,30 @@ export function LibraryView() {
   };
 
   const handleExportJson = async () => {
-    const json = await exportJsonBackup();
-    downloadBlob(new Blob([json], { type: 'application/json' }), 'phonica-backup.json');
-    setNotice('Exported JSON backup (API keys excluded).');
+    try {
+      const json = await exportJsonBackup();
+      downloadBlob(new Blob([json], { type: 'application/json' }), 'phonica-backup.json');
+      setNotice('Exported JSON backup (API keys excluded).');
+    } catch (err) {
+      setNotice(err instanceof Error ? err.message : 'Failed to export JSON backup.');
+    }
   };
 
   const handleExportZip = async () => {
-    const blob = await exportZipBackup(true);
-    downloadBlob(blob, 'phonica-backup.zip');
-    setNotice('Exported ZIP backup with local audio (API keys excluded).');
+    try {
+      const blob = await exportZipBackup(true);
+      downloadBlob(blob, 'phonica-backup.zip');
+      setNotice('Exported ZIP backup with local audio (API keys excluded).');
+    } catch (err) {
+      setNotice(err instanceof Error ? err.message : 'Failed to export ZIP backup.');
+    }
   };
 
   const handleImport = async (file: File | undefined) => {
     if (!file) return;
     try {
       const res = await importBackupPayload(file);
+      refreshSettings();
       bumpDbRevision();
       await reload();
       setNotice(`Imported ${res.decks} decks, ${res.lessons} lessons, ${res.attempts} attempts.`);
@@ -148,9 +157,13 @@ export function LibraryView() {
                   <button
                     type="button"
                     onClick={async () => {
-                      await deleteDeckCascade(deck.id);
-                      bumpDbRevision();
-                      await reload();
+                      try {
+                        await deleteDeckCascade(deck.id);
+                        bumpDbRevision();
+                        await reload();
+                      } catch (err) {
+                        setNotice(err instanceof Error ? err.message : 'Failed to delete deck.');
+                      }
                     }}
                     className="p-2 rounded-xl border border-slate-200 text-rose-600 hover:bg-rose-50"
                     aria-label={t('deckDelete')}
@@ -216,9 +229,13 @@ export function LibraryView() {
           <button
             type="button"
             onClick={async () => {
-              const count = await cleanupOldMedia('user-recording', 30 * 24 * 60 * 60 * 1000);
-              await reload();
-              setNotice(`Deleted ${count} old recordings.`);
+              try {
+                const count = await cleanupOldMedia('user-recording', 30 * 24 * 60 * 60 * 1000);
+                await reload();
+                setNotice(`Deleted ${count} old recordings.`);
+              } catch (err) {
+                setNotice(err instanceof Error ? err.message : 'Failed to clean up recordings.');
+              }
             }}
             className="px-3 py-2 rounded-xl border border-slate-200 text-xs font-medium hover:bg-slate-50"
           >
@@ -227,9 +244,13 @@ export function LibraryView() {
           <button
             type="button"
             onClick={async () => {
-              const count = await cleanupOldMedia('tts-cache', 0);
-              await reload();
-              setNotice(`Cleared ${count} cached TTS clips.`);
+              try {
+                const count = await cleanupOldMedia('tts-cache', 0);
+                await reload();
+                setNotice(`Cleared ${count} cached TTS clips.`);
+              } catch (err) {
+                setNotice(err instanceof Error ? err.message : 'Failed to clear TTS cache.');
+              }
             }}
             className="px-3 py-2 rounded-xl border border-slate-200 text-xs font-medium hover:bg-slate-50"
           >
@@ -262,7 +283,11 @@ export function LibraryView() {
                 type="file"
                 accept=".json,.zip"
                 className="hidden"
-                onChange={(e) => void handleImport(e.target.files?.[0])}
+                onChange={(e) => {
+                  const file = e.target.files?.[0];
+                  e.target.value = '';
+                  void handleImport(file);
+                }}
               />
             </label>
           </div>
@@ -275,7 +300,6 @@ export function LibraryView() {
           onClose={() => setShowModal(false)}
           onSaved={() => {
             bumpDbRevision();
-            void reload();
           }}
         />
       )}

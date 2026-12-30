@@ -18,6 +18,7 @@ import { createSTTProvider, createTTSProvider } from '../providers/registry';
 import { ProviderError } from '../providers/errors';
 import type {
   AssessmentResult,
+  LessonItem,
   ListeningSubMode,
   PracticeMode,
   PronunciationSubMode
@@ -30,6 +31,7 @@ import { WaveformCanvas } from './WaveformCanvas';
 export function PracticeRoom() {
   const { t } = useTranslation();
   const {
+    setActiveTab,
     settings,
     updateSettings,
     updateScaffolds,
@@ -62,6 +64,8 @@ export function PracticeRoom() {
   const userAudioUrlRef = useRef<string | null>(null);
   const activeItemIdRef = useRef<string | undefined>(current?.id);
   activeItemIdRef.current = current?.id;
+  const recordingItemRef = useRef<LessonItem | null>(null);
+  const isRecordingRef = useRef(false);
   const stopRequestedRef = useRef(false);
 
   const ttsProvider = useMemo(
@@ -74,6 +78,8 @@ export function PracticeRoom() {
     () => createSTTProvider(settings.sttProvider, keys),
     [settings.sttProvider, keys]
   );
+  const sttProviderRef = useRef(sttProvider);
+  sttProviderRef.current = sttProvider;
 
   const browserSttMissing =
     settings.sttProvider === 'browser-native' && !isSpeechRecognitionSupported();
@@ -99,6 +105,13 @@ export function PracticeRoom() {
   }, [sessionMode]);
 
   useEffect(() => {
+    if (isRecordingRef.current) {
+      recorderRef.current.cancel();
+      sttProviderRef.current.stop();
+      isRecordingRef.current = false;
+      recordingItemRef.current = null;
+      setIsRecording(false);
+    }
     setAssessment(null);
     setUserPeaks([]);
     setSttRuntimeFallback(false);
@@ -115,6 +128,7 @@ export function PracticeRoom() {
     const recorder = recorderRef.current;
     return () => {
       ttsProviderRef.current.stop();
+      sttProviderRef.current.stop();
       recorder.cancel();
       if (loopTimerRef.current !== null) {
         window.clearTimeout(loopTimerRef.current);
@@ -127,8 +141,8 @@ export function PracticeRoom() {
     };
   }, []);
 
-  const handlePlayOriginal = useCallback(async () => {
-    if (!current) return;
+  const handlePlayOriginal = useCallback(async (): Promise<boolean> => {
+    if (!current) return false;
     stopRequestedRef.current = false;
     setErrorBanner(null);
     setIsPlaying(true);
@@ -142,6 +156,7 @@ export function PracticeRoom() {
         startTimeSec: current.startTimeSec,
         endTimeSec: current.endTimeSec
       });
+      return !stopRequestedRef.current;
     } catch (err) {
       if (!stopRequestedRef.current) {
         const isByok = settings.ttsProvider !== 'browser-native';
@@ -150,6 +165,7 @@ export function PracticeRoom() {
           isByok
         });
       }
+      return false;
     } finally {
       setIsPlaying(false);
     }
@@ -172,8 +188,13 @@ export function PracticeRoom() {
     }
     let cancelled = false;
     const run = async () => {
-      await handlePlayOriginal();
-      if (!cancelled && items.length > 0) {
+      const ok = await handlePlayOriginal();
+      if (cancelled) return;
+      if (!ok || stopRequestedRef.current) {
+        setIsLooping(false);
+        return;
+      }
+      if (items.length > 0) {
         loopTimerRef.current = window.setTimeout(() => {
           setSessionIndex((sessionIndex + 1) % items.length);
         }, 900);
@@ -192,7 +213,13 @@ export function PracticeRoom() {
     setMicError(false);
 
     if (isRecording) {
+      const targetItem = recordingItemRef.current ?? current;
+      recordingItemRef.current = null;
+      isRecordingRef.current = false;
       setIsRecording(false);
+      if (settings.sttProvider === 'browser-native') {
+        sttProviderRef.current.stop();
+      }
       try {
         const rec = await recorderRef.current.stop();
         replaceUserAudioUrl(URL.createObjectURL(rec.blob));
@@ -205,7 +232,7 @@ export function PracticeRoom() {
             mimeType: rec.blob.type || 'audio/webm',
             blob: rec.blob,
             byteSize: rec.blob.size,
-            relatedItemId: current.id,
+            relatedItemId: targetItem.id,
             createdAt: Date.now()
           });
         } catch (dbErr) {
@@ -216,26 +243,33 @@ export function PracticeRoom() {
         }
 
         if (!useSelfAssessment && settings.sttProvider !== 'browser-native') {
-          const itemId = current.id;
+          const itemId = targetItem.id;
           const result = await sttProvider.assess({
-            targetText: current.text,
+            targetText: targetItem.text,
             accent: settings.scaffolds.accent,
             locale: settings.uiLocale,
             audioBlob: rec.blob
           });
           if (activeItemIdRef.current !== itemId) return;
           setAssessment(result);
-          await recordAttempt({
-            itemId: current.id,
-            deckId: current.deckId,
-            level: current.level,
-            mode,
-            providerId: result.providerId,
-            score: result.overallScore,
-            wordStatuses: result.wordStatuses,
-            timestamp: Date.now()
-          });
-          bumpDbRevision();
+          try {
+            await recordAttempt({
+              itemId: targetItem.id,
+              deckId: targetItem.deckId,
+              level: targetItem.level,
+              mode,
+              providerId: result.providerId,
+              score: result.overallScore,
+              wordStatuses: result.wordStatuses,
+              timestamp: Date.now()
+            });
+            bumpDbRevision();
+          } catch (dbErr) {
+            setErrorBanner({
+              message: dbErr instanceof Error ? dbErr.message : 'Could not save attempt locally',
+              isByok: false
+            });
+          }
         }
       } catch (err) {
         const isByok = settings.sttProvider !== 'browser-native';
@@ -249,29 +283,39 @@ export function PracticeRoom() {
 
     try {
       await recorderRef.current.start();
+      recordingItemRef.current = current;
+      isRecordingRef.current = true;
       setIsRecording(true);
       if (settings.sttProvider === 'browser-native' && isSpeechRecognitionSupported()) {
-        const itemId = current.id;
+        const targetItem = current;
+        const itemId = targetItem.id;
         void sttProvider
           .assess({
-            targetText: current.text,
+            targetText: targetItem.text,
             accent: settings.scaffolds.accent,
             locale: settings.uiLocale
           })
           .then(async (result) => {
             if (activeItemIdRef.current !== itemId) return;
             setAssessment(result);
-            await recordAttempt({
-              itemId: current.id,
-              deckId: current.deckId,
-              level: current.level,
-              mode,
-              providerId: result.providerId,
-              score: result.overallScore,
-              wordStatuses: result.wordStatuses,
-              timestamp: Date.now()
-            });
-            bumpDbRevision();
+            try {
+              await recordAttempt({
+                itemId: targetItem.id,
+                deckId: targetItem.deckId,
+                level: targetItem.level,
+                mode,
+                providerId: result.providerId,
+                score: result.overallScore,
+                wordStatuses: result.wordStatuses,
+                timestamp: Date.now()
+              });
+              bumpDbRevision();
+            } catch (dbErr) {
+              setErrorBanner({
+                message: dbErr instanceof Error ? dbErr.message : 'Could not save attempt locally',
+                isByok: false
+              });
+            }
           })
           .catch(() => {
             if (activeItemIdRef.current === itemId) {
@@ -305,17 +349,24 @@ export function PracticeRoom() {
 
   const handleSelfAssess = async (score: number) => {
     if (!current) return;
-    await recordAttempt({
-      itemId: current.id,
-      deckId: current.deckId,
-      level: current.level,
-      mode,
-      providerId: 'self-assessment',
-      score,
-      timestamp: Date.now()
-    });
-    bumpDbRevision();
-    if (sessionIndex < items.length - 1) setSessionIndex(sessionIndex + 1);
+    try {
+      await recordAttempt({
+        itemId: current.id,
+        deckId: current.deckId,
+        level: current.level,
+        mode,
+        providerId: 'self-assessment',
+        score,
+        timestamp: Date.now()
+      });
+      bumpDbRevision();
+      if (sessionIndex < items.length - 1) setSessionIndex(sessionIndex + 1);
+    } catch (dbErr) {
+      setErrorBanner({
+        message: dbErr instanceof Error ? dbErr.message : 'Could not save attempt locally',
+        isByok: false
+      });
+    }
   };
 
   useEffect(() => {
@@ -365,10 +416,19 @@ export function PracticeRoom() {
     <div className="space-y-4">
       <ControlBar mode={mode} onModeChange={setMode} />
 
-      {browserSttMissing && mode !== 'listening' && (
-        <div className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-xs text-amber-900 flex gap-2">
-          <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" />
-          <span>{t('selfAssessmentBanner')}</span>
+      {(useSelfAssessment || sttRuntimeFallback) && mode !== 'listening' && (
+        <div className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-xs text-amber-900 flex flex-wrap items-center justify-between gap-2">
+          <div className="flex gap-2">
+            <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" />
+            <span>{t('selfAssessmentBanner')}</span>
+          </div>
+          <button
+            type="button"
+            onClick={() => setActiveTab('settings')}
+            className="px-3 py-1 rounded-lg bg-white border border-amber-300 font-semibold hover:bg-amber-100 shrink-0"
+          >
+            {t('navSettings')}
+          </button>
         </div>
       )}
 
@@ -474,18 +534,25 @@ export function PracticeRoom() {
             isLooping={isLooping}
             onToggleLoop={() => setIsLooping((prev) => !prev)}
             onChecked={async (accuracy, wordStatuses) => {
-              await recordAttempt({
-                itemId: current.id,
-                deckId: current.deckId,
-                level: current.level,
-                mode: 'listening',
-                providerId: 'listening',
-                score: accuracy,
-                dictationAccuracy: accuracy,
-                wordStatuses,
-                timestamp: Date.now()
-              });
-              bumpDbRevision();
+              try {
+                await recordAttempt({
+                  itemId: current.id,
+                  deckId: current.deckId,
+                  level: current.level,
+                  mode: 'listening',
+                  providerId: 'listening',
+                  score: accuracy,
+                  dictationAccuracy: accuracy,
+                  wordStatuses,
+                  timestamp: Date.now()
+                });
+                bumpDbRevision();
+              } catch (dbErr) {
+                setErrorBanner({
+                  message: dbErr instanceof Error ? dbErr.message : 'Could not save attempt locally',
+                  isByok: false
+                });
+              }
             }}
           />
         )}

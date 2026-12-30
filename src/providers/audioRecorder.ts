@@ -57,13 +57,24 @@ export class AudioRecorderService {
       throw new ProviderError('Microphone', 'config', 'Recorder is not active.');
     }
     const durationMs = Math.max(0, Date.now() - this.startedAt);
-    const blob = await new Promise<Blob>((resolve) => {
-      recorder.onstop = () => {
-        resolve(new Blob(this.chunks, { type: recorder.mimeType || 'audio/webm' }));
-      };
-      recorder.stop();
-    });
-    this.cleanupStream();
+    let blob: Blob;
+    try {
+      blob = await new Promise<Blob>((resolve, reject) => {
+        recorder.onstop = () => {
+          resolve(new Blob(this.chunks, { type: recorder.mimeType || 'audio/webm' }));
+        };
+        recorder.onerror = () => {
+          reject(new ProviderError('Microphone', 'network', 'Recording failed.'));
+        };
+        try {
+          recorder.stop();
+        } catch (err) {
+          reject(err);
+        }
+      });
+    } finally {
+      this.cleanupStream();
+    }
     const peaks = await this.decodePeaks(blob);
     return { blob, peaks, durationMs };
   }
@@ -82,16 +93,23 @@ export class AudioRecorderService {
   }
 
   private async decodePeaks(blob: Blob): Promise<number[]> {
+    let ctx: AudioContext | null = null;
     try {
       const AudioCtx = window.AudioContext || (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext;
       if (!AudioCtx) return extractPeaksFromSamples(new Float32Array(0));
-      const ctx = new AudioCtx();
+      ctx = new AudioCtx();
       const buffer = await ctx.decodeAudioData(await blob.arrayBuffer());
-      const peaks = extractPeaksFromSamples(buffer.getChannelData(0));
-      await ctx.close();
-      return peaks;
+      return extractPeaksFromSamples(buffer.getChannelData(0));
     } catch {
       return Array.from({ length: 48 }, (_, i) => 0.15 + Math.abs(Math.sin(i * 0.45)) * 0.65);
+    } finally {
+      if (ctx) {
+        try {
+          await ctx.close();
+        } catch {
+          // ignore close errors
+        }
+      }
     }
   }
 }

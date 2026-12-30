@@ -20,13 +20,28 @@ export function SettingsView() {
     try {
       const tts = createTTSProvider(settings.ttsProvider, keys);
       const stt = createSTTProvider(settings.sttProvider, keys);
-      if (tts.testConnection) await tts.testConnection();
-      else if (stt.testConnection) await stt.testConnection();
-      else {
+      const checks: Array<{ label: string; run: () => Promise<void> }> = [];
+      if (tts.testConnection) checks.push({ label: 'TTS', run: () => tts.testConnection!() });
+      if (stt.testConnection) checks.push({ label: 'STT', run: () => stt.testConnection!() });
+      if (checks.length === 0) {
         setStatusMessage('Browser Native mode requires no API connection.');
         return;
       }
-      setStatusMessage('Connection succeeded.');
+      const results = await Promise.allSettled(checks.map((c) => c.run()));
+      if (results.every((r) => r.status === 'fulfilled')) {
+        setStatusMessage(
+          checks.length > 1 ? 'Connection succeeded (TTS & STT).' : 'Connection succeeded.'
+        );
+      } else {
+        const summary = checks
+          .map((c, idx) => {
+            const res = results[idx];
+            if (res.status === 'fulfilled') return `${c.label}: OK`;
+            return `${c.label}: ${res.reason instanceof Error ? res.reason.message : 'Connection failed.'}`;
+          })
+          .join(' · ');
+        setStatusMessage(summary);
+      }
     } catch (err) {
       setStatusMessage(err instanceof Error ? err.message : 'Connection failed.');
     } finally {

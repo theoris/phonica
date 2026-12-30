@@ -14,7 +14,7 @@ import {
   saveBYOKKeys,
   saveSettings
 } from './settingsStore';
-import { exportJsonBackup, importJsonBackup } from './backup';
+import { exportJsonBackup, exportZipBackup, importBackupPayload, importJsonBackup } from './backup';
 
 describe('Phonica local storage', () => {
   beforeEach(async () => {
@@ -151,5 +151,74 @@ describe('Phonica local storage', () => {
     expect(counts.decks).toBe(1);
     expect(counts.lessons).toBe(1);
     expect(loadSettings().activeLevel).toBe('B2');
+  });
+
+  it('preserves current sessionOnlyKeys and rejects null/invalid backup payloads', async () => {
+    saveSettings({ ...loadSettings(), sessionOnlyKeys: true, activeLevel: 'A1' });
+
+    await expect(importJsonBackup('null')).rejects.toThrow(/Unsupported backup format version/i);
+    await expect(importJsonBackup('{"version":2}')).rejects.toThrow(/Unsupported backup format version/i);
+
+    const payload = JSON.stringify({
+      version: 1,
+      exportedAt: new Date().toISOString(),
+      settings: {
+        activeLevel: 'C1',
+        sessionOnlyKeys: false,
+        scaffolds: { showText: false }
+      },
+      decks: [],
+      lessons: [],
+      attempts: [],
+      weakItems: []
+    });
+
+    await importJsonBackup(payload);
+    const merged = loadSettings();
+    expect(merged.sessionOnlyKeys).toBe(true);
+    expect(merged.activeLevel).toBe('C1');
+    expect(merged.scaffolds.showText).toBe(false);
+  });
+
+  it('sanitizes unsafe ZIP entry filenames while preserving asset IDs on restore', async () => {
+    // Use node:buffer Blob/File because jsdom 26 Blob loses its prototype across fake-indexeddb structuredClone.
+    const { Blob: NodeBlob, File: NodeFile } = await import('node:buffer');
+    const unsafeId = '../tts/openai/en-US/hello?world';
+    await db.mediaAssets.add({
+      id: unsafeId,
+      kind: 'tts-cache',
+      mimeType: 'audio/mpeg',
+      blob: new NodeBlob(['mock-mp3-data'], { type: 'audio/mpeg' }) as unknown as Blob,
+      byteSize: 13,
+      createdAt: 12345
+    });
+
+    const zipBlob = await exportZipBackup(true);
+    const zipBytes = await new Promise<ArrayBuffer>((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = () => resolve(reader.result as ArrayBuffer);
+      reader.onerror = () => reject(reader.error);
+      reader.readAsArrayBuffer(zipBlob);
+    });
+    const JSZip = (await import('jszip')).default;
+    const loadedZip = await JSZip.loadAsync(zipBytes);
+    const mediaEntries = Object.keys(loadedZip.files).filter(
+      (name) => name.startsWith('media/') && !loadedZip.files[name].dir
+    );
+    expect(mediaEntries).toHaveLength(1);
+    expect(mediaEntries[0]).not.toContain('..');
+    expect(mediaEntries[0]).not.toContain('?');
+    expect(mediaEntries[0].split('/')).toHaveLength(2);
+
+    await db.mediaAssets.clear();
+    const zipFile = new NodeFile([new Uint8Array(zipBytes)], 'phonica-backup.zip', {
+      type: 'application/zip'
+    }) as unknown as File;
+    await importBackupPayload(zipFile);
+
+    const restored = await db.mediaAssets.get(unsafeId);
+    expect(restored).toBeDefined();
+    expect(restored?.id).toBe(unsafeId);
+    expect(restored?.byteSize).toBe(13);
   });
 });

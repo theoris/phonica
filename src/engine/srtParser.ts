@@ -13,8 +13,8 @@ function toSeconds(h: string, m: string, s: string, ms: string): number {
 }
 
 export function parseSrt(rawSrt: string): SrtSegment[] {
-  const normalized = rawSrt.replace(/^\uFEFF/, '').replace(/\r\n/g, '\n');
-  const blocks = normalized.split(/\n{2,}/);
+  const normalized = rawSrt.replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
+  const blocks = normalized.split(/\n[ \t]*\n+/);
   const segments: SrtSegment[] = [];
 
   for (const block of blocks) {

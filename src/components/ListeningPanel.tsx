@@ -176,20 +176,25 @@ export function ListeningPanel({
                 {item.listeningQuestion.options.map((opt) => {
                   const chosen = selectedOption === opt.id;
                   const isCorrect = opt.id === item.listeningQuestion?.answerId;
+                  const locked = selectedOption !== null;
                   return (
                     <button
                       key={opt.id}
                       type="button"
+                      disabled={locked}
                       onClick={() => {
+                        if (locked) return;
                         setSelectedOption(opt.id);
                         onChecked(isCorrect ? 100 : 0);
                       }}
                       className={`text-left px-3.5 py-2.5 rounded-xl border text-sm transition ${
-                        !chosen
+                        !locked
                           ? 'border-slate-200 hover:bg-slate-50'
                           : isCorrect
                             ? 'border-emerald-500 bg-emerald-50 text-emerald-900 font-medium'
-                            : 'border-rose-400 bg-rose-50 text-rose-900'
+                            : chosen
+                              ? 'border-rose-400 bg-rose-50 text-rose-900'
+                              : 'border-slate-200 opacity-60'
                       }`}
                     >
                       {resolveLocalizedText(opt.text, locale)}

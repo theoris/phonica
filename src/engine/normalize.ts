@@ -44,7 +44,10 @@ export function normalizeText(input: string): string {
   return lowered
     .split(/\s+/)
     .filter(Boolean)
-    .map((token) => CONTRACTIONS[token] ?? token.replace(/^'+|'+$/g, ''))
+    .map((token) => {
+      const clean = token.replace(/^'+|'+$/g, '');
+      return CONTRACTIONS[clean] ?? clean;
+    })
     .join(' ')
     .replace(/\s+/g, ' ')
     .trim();

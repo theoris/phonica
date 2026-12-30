@@ -29,12 +29,22 @@ export function playAudioBlobSegment(
   let stopped = false;
   let settled = false;
   let timer: number | undefined;
+  let onLoadedMetadata: (() => void) | null = null;
   let resolvePromise: (() => void) | null = null;
 
   const cleanup = () => {
     if (timer !== undefined) {
       window.clearTimeout(timer);
       timer = undefined;
+    }
+    if (onLoadedMetadata) {
+      if (typeof audio.removeEventListener === 'function') {
+        audio.removeEventListener('loadedmetadata', onLoadedMetadata);
+      }
+      if (audio.onloadedmetadata === onLoadedMetadata) {
+        audio.onloadedmetadata = null;
+      }
+      onLoadedMetadata = null;
     }
     audio.onended = null;
     audio.onerror = null;
@@ -61,22 +71,42 @@ export function playAudioBlobSegment(
       reject(new ProviderError('Audio Player', 'network', 'Failed to play audio clip.'));
     };
     if (startTimeSec !== undefined) {
-      audio.currentTime = Math.max(0, startTimeSec);
-    }
-    if (endTimeSec !== undefined && startTimeSec !== undefined && endTimeSec > startTimeSec) {
-      const durationMs = ((endTimeSec - startTimeSec) / Math.max(0.25, speed)) * 1000;
-      timer = window.setTimeout(() => {
-        if (!stopped) {
-          finish();
+      const seekTarget = Math.max(0, startTimeSec);
+      if (audio.readyState >= 1) {
+        audio.currentTime = seekTarget;
+      } else {
+        onLoadedMetadata = () => {
+          onLoadedMetadata = null;
+          if (!stopped && !settled) {
+            audio.currentTime = seekTarget;
+          }
+        };
+        if (typeof audio.addEventListener === 'function') {
+          audio.addEventListener('loadedmetadata', onLoadedMetadata, { once: true });
+        } else {
+          audio.onloadedmetadata = onLoadedMetadata;
         }
-      }, durationMs);
+      }
     }
-    void audio.play().catch((err) => {
-      if (settled) return;
-      settled = true;
-      cleanup();
-      reject(err);
-    });
+    void audio
+      .play()
+      .then(() => {
+        if (stopped || settled) return;
+        if (endTimeSec !== undefined && startTimeSec !== undefined && endTimeSec > startTimeSec) {
+          const durationMs = ((endTimeSec - startTimeSec) / Math.max(0.25, speed)) * 1000;
+          timer = window.setTimeout(() => {
+            if (!stopped) {
+              finish();
+            }
+          }, durationMs);
+        }
+      })
+      .catch((err) => {
+        if (settled) return;
+        settled = true;
+        cleanup();
+        reject(err);
+      });
   });
 
   return {

@@ -25,10 +25,17 @@ export const DEFAULT_KEYS: BYOKKeys = {
   geminiApiKey: ''
 };
 
+function cloneDefaultSettings(): UserSettings {
+  return {
+    ...DEFAULT_SETTINGS,
+    scaffolds: { ...DEFAULT_SETTINGS.scaffolds }
+  };
+}
+
 export function loadSettings(): UserSettings {
   try {
     const raw = localStorage.getItem(SETTINGS_KEY);
-    if (!raw) return DEFAULT_SETTINGS;
+    if (!raw) return cloneDefaultSettings();
     const parsed = JSON.parse(raw) as Partial<UserSettings>;
     return {
       ...DEFAULT_SETTINGS,
@@ -39,7 +46,7 @@ export function loadSettings(): UserSettings {
       }
     };
   } catch {
-    return DEFAULT_SETTINGS;
+    return cloneDefaultSettings();
   }
 }
 

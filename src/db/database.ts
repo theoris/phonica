@@ -30,21 +30,23 @@ export class PhonicaDB extends Dexie {
 export const db = new PhonicaDB();
 
 export async function recordAttempt(attempt: Omit<PracticeAttempt, 'id'>): Promise<number> {
-  const id = await db.attempts.add(attempt);
-  const existing = await db.weakItems.get(attempt.itemId);
-  const isWeak = attempt.score < 80;
-  const next: WeakItem = {
-    itemId: attempt.itemId,
-    level: attempt.level,
-    attempts: (existing?.attempts ?? 0) + 1,
-    errorCount: (existing?.errorCount ?? 0) + (isWeak ? 1 : 0),
-    lastScore: attempt.score,
-    lastPracticedAt: attempt.timestamp
-  };
-  if (isWeak || existing) {
-    await db.weakItems.put(next);
-  }
-  return id;
+  return db.transaction('rw', db.attempts, db.weakItems, async () => {
+    const id = await db.attempts.add(attempt);
+    const existing = await db.weakItems.get(attempt.itemId);
+    const isWeak = attempt.score < 80;
+    const next: WeakItem = {
+      itemId: attempt.itemId,
+      level: attempt.level,
+      attempts: (existing?.attempts ?? 0) + 1,
+      errorCount: (existing?.errorCount ?? 0) + (isWeak ? 1 : 0),
+      lastScore: attempt.score,
+      lastPracticedAt: attempt.timestamp
+    };
+    if (isWeak || existing) {
+      await db.weakItems.put(next);
+    }
+    return id;
+  });
 }
 
 export async function getWeakItems(): Promise<WeakItem[]> {
@@ -55,12 +57,11 @@ export async function getWeakItems(): Promise<WeakItem[]> {
 }
 
 export async function deleteDeckCascade(deckId: string): Promise<void> {
-  const deckLessons = await db.lessons.where('deckId').equals(deckId).toArray();
-  const assetIds = deckLessons
-    .map((l) => l.mediaAssetId)
-    .filter((id): id is string => Boolean(id));
-
   await db.transaction('rw', db.decks, db.lessons, db.mediaAssets, async () => {
+    const deckLessons = await db.lessons.where('deckId').equals(deckId).toArray();
+    const assetIds = deckLessons
+      .map((l) => l.mediaAssetId)
+      .filter((id): id is string => Boolean(id));
     await db.lessons.where('deckId').equals(deckId).delete();
     if (assetIds.length > 0) {
       await db.mediaAssets.bulkDelete(assetIds);

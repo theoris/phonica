@@ -7,6 +7,7 @@ import { parseSrt } from './srtParser';
 describe('normalize and sentence splitting', () => {
   it('strips punctuation, lowercases, and expands common contractions', () => {
     expect(normalizeText("It's couldn't, right?")).toBe('it is could not right');
+    expect(normalizeText("'it's'")).toBe('it is');
     expect(tokenizeWords("I'm gonna go!")).toEqual(['i', 'am', 'going', 'to', 'go']);
   });
 
@@ -31,8 +32,13 @@ describe('computeWordDiff', () => {
     expect(res.wordStatuses.find((w) => w.word === 'think')?.status).toBe('substituted');
     expect(res.wordStatuses.find((w) => w.word === 'this')?.status).toBe('omitted');
     expect(res.wordStatuses.find((w) => w.status === 'inserted')?.spoken).toBe('now');
+    expect(res.score).toBe(40);
     expect(res.score).toBeLessThan(100);
     expect(res.score).toBeGreaterThan(0);
+
+    const extra = computeWordDiff('hello world', 'hello world extra');
+    expect(extra.score).toBeLessThan(100);
+    expect(extra.score).toBe(67);
   });
 
   it('returns 0 when spoken transcript is empty', () => {
@@ -55,6 +61,8 @@ describe('dictation and fill-in-the-blank', () => {
 
   it('returns the next missing word hint', () => {
     expect(getNextHintWord('Could you tell me', 'Could')).toBe('Could you');
+    expect(getNextHintWord('Could you tell me', 'Wrong')).toBe('Could');
+    expect(getNextHintWord('Could you tell me', 'Could wrong')).toBe('Could you');
     expect(getNextHintWord('Could you tell me', 'Could you tell me')).toBe('Could you tell me');
   });
 
@@ -82,6 +90,14 @@ I'm doing great!`;
     expect(parsed).toEqual([
       { index: 1, startTimeSec: 1.5, endTimeSec: 4.25, text: 'Hello there, how are you?' },
       { index: 2, startTimeSec: 5, endTimeSec: 8, text: "I'm doing great!" }
+    ]);
+  });
+
+  it('handles lone CR line endings and whitespace-only blank lines', () => {
+    const sample = "1\r00:00:01,000 --> 00:00:02,000\rFirst line\r   \r2\r00:00:02,500 --> 00:00:03,500\rSecond line";
+    expect(parseSrt(sample)).toEqual([
+      { index: 1, startTimeSec: 1, endTimeSec: 2, text: 'First line' },
+      { index: 2, startTimeSec: 2.5, endTimeSec: 3.5, text: 'Second line' }
     ]);
   });
 });

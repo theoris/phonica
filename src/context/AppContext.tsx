@@ -1,4 +1,4 @@
-import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react';
+import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
 import i18n from '../i18n/config';
 import { LEVEL_DEFAULTS } from '../content/levels';
 import { getBuiltInLessonsByLevel } from '../content';
@@ -25,6 +25,7 @@ interface AppContextValue {
   setActiveTab: (tab: ActiveTab) => void;
   settings: UserSettings;
   updateSettings: (patch: Partial<UserSettings>) => void;
+  refreshSettings: () => void;
   updateScaffolds: (patch: Partial<ScaffoldSettings>) => void;
   applyLevelDefaults: (level: CEFRLevel) => void;
   keys: BYOKKeys;
@@ -43,58 +44,65 @@ interface AppContextValue {
 const AppContext = createContext<AppContextValue | null>(null);
 
 export function AppProvider({ children }: { children: ReactNode }) {
-  const [settings, setSettings] = useState<UserSettings>(() => loadSettings());
-  const [keys, setKeys] = useState<BYOKKeys>(() => loadBYOKKeys(loadSettings().sessionOnlyKeys));
+  const initialSettingsRef = useRef<UserSettings | null>(null);
+  if (initialSettingsRef.current === null) {
+    initialSettingsRef.current = loadSettings();
+  }
+  const initialSettings = initialSettingsRef.current;
+
+  const [settings, setSettings] = useState<UserSettings>(initialSettings);
+  const [keys, setKeys] = useState<BYOKKeys>(() => loadBYOKKeys(initialSettings.sessionOnlyKeys));
   const [activeTab, setActiveTab] = useState<ActiveTab>('learn');
   const [sessionItems, setSessionItems] = useState<LessonItem[]>(() =>
-    getBuiltInLessonsByLevel(loadSettings().activeLevel)
+    getBuiltInLessonsByLevel(initialSettings.activeLevel)
   );
-  const [sessionMode, setSessionMode] = useState<PracticeMode>(() => loadSettings().defaultMode);
+  const [sessionMode, setSessionMode] = useState<PracticeMode>(initialSettings.defaultMode);
   const [sessionIndex, setSessionIndex] = useState(0);
   const [dbRevision, setDbRevision] = useState(0);
+  const didMountRef = useRef(false);
 
   useEffect(() => {
     void i18n.changeLanguage(settings.uiLocale);
   }, [settings.uiLocale]);
 
+  useEffect(() => {
+    if (!didMountRef.current) {
+      didMountRef.current = true;
+      return;
+    }
+    saveSettings(settings);
+  }, [settings]);
+
   const updateSettings = useCallback((patch: Partial<UserSettings>) => {
-    setSettings((prev) => {
-      const next: UserSettings = {
-        ...prev,
-        ...patch,
-        scaffolds: patch.scaffolds ? { ...prev.scaffolds, ...patch.scaffolds } : prev.scaffolds
-      };
-      saveSettings(next);
-      return next;
-    });
+    setSettings((prev) => ({
+      ...prev,
+      ...patch,
+      scaffolds: patch.scaffolds ? { ...prev.scaffolds, ...patch.scaffolds } : prev.scaffolds
+    }));
+  }, []);
+
+  const refreshSettings = useCallback(() => {
+    setSettings(loadSettings());
   }, []);
 
   const updateScaffolds = useCallback((patch: Partial<ScaffoldSettings>) => {
-    setSettings((prev) => {
-      const next: UserSettings = {
-        ...prev,
-        scaffolds: { ...prev.scaffolds, ...patch }
-      };
-      saveSettings(next);
-      return next;
-    });
+    setSettings((prev) => ({
+      ...prev,
+      scaffolds: { ...prev.scaffolds, ...patch }
+    }));
   }, []);
 
   const applyLevelDefaults = useCallback((level: CEFRLevel) => {
     const cfg = LEVEL_DEFAULTS[level];
-    setSettings((prev) => {
-      const next: UserSettings = {
-        ...prev,
-        activeLevel: level,
-        scaffolds: {
-          ...cfg.defaultScaffolds,
-          speed: cfg.defaultSpeed,
-          accent: prev.scaffolds.accent
-        }
-      };
-      saveSettings(next);
-      return next;
-    });
+    setSettings((prev) => ({
+      ...prev,
+      activeLevel: level,
+      scaffolds: {
+        ...cfg.defaultScaffolds,
+        speed: cfg.defaultSpeed,
+        accent: prev.scaffolds.accent
+      }
+    }));
     setSessionItems(getBuiltInLessonsByLevel(level));
     setSessionIndex(0);
   }, []);
@@ -137,6 +145,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
         setActiveTab,
         settings,
         updateSettings,
+        refreshSettings,
         updateScaffolds,
         applyLevelDefaults,
         keys,

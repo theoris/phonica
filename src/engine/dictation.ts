@@ -15,10 +15,18 @@ export function getNextHintWord(targetText: string, currentTyped: string): strin
   const targetWords = targetText.trim().split(/\s+/).filter(Boolean);
   const typedWords = currentTyped.trim().split(/\s+/).filter(Boolean);
   if (targetWords.length === 0) return '';
-  if (typedWords.length >= targetWords.length) {
+  let matched = 0;
+  while (
+    matched < targetWords.length &&
+    matched < typedWords.length &&
+    normalizeText(typedWords[matched]) === normalizeText(targetWords[matched])
+  ) {
+    matched += 1;
+  }
+  if (matched >= targetWords.length) {
     return targetWords.join(' ');
   }
-  return targetWords.slice(0, typedWords.length + 1).join(' ');
+  return targetWords.slice(0, matched + 1).join(' ');
 }
 
 export interface BlankPart {

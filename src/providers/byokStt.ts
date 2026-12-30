@@ -106,6 +106,9 @@ export class OpenAIWhisperProvider implements STTAssessmentProvider {
   }
 
   async testConnection(): Promise<void> {
+    if (!this.isAvailable()) {
+      throw new ProviderError('OpenAI Whisper', 'config', 'OpenAI API key is missing.');
+    }
     const res = await fetch('https://api.openai.com/v1/models', {
       headers: { Authorization: `Bearer ${this.apiKey}` }
     });
@@ -176,9 +179,11 @@ export class AzureAssessmentProvider implements STTAssessmentProvider {
     const best = json.NBest?.[0];
     const transcript = best?.Display ?? json.DisplayText ?? '';
     const { wordStatuses, score } = computeWordDiff(req.targetText, transcript);
-    const phonemes: PhonemeScore[] = (best?.Words ?? []).flatMap((w) =>
-      (w.Phonemes ?? []).map((p) => ({ phoneme: `${w.Word}:/${p.Phoneme}/`, accuracy: Math.round(p.AccuracyScore) }))
-    );
+    const phonemes: PhonemeScore[] = (best?.Words ?? [])
+      .flatMap((w) =>
+        (w.Phonemes ?? []).map((p) => ({ phoneme: `${w.Word}:/${p.Phoneme}/`, accuracy: Math.round(p.AccuracyScore) }))
+      )
+      .sort((a, b) => a.accuracy - b.accuracy);
 
     return {
       providerId: this.id,
@@ -193,6 +198,9 @@ export class AzureAssessmentProvider implements STTAssessmentProvider {
   }
 
   async testConnection(): Promise<void> {
+    if (!this.isAvailable()) {
+      throw new ProviderError('Azure Assessment', 'config', 'Azure Speech key or region is missing.');
+    }
     const res = await fetch(
       `https://${this.region}.api.cognitive.microsoft.com/sts/v1.0/issueToken`,
       {
@@ -267,6 +275,9 @@ export class GeminiAudioProvider implements STTAssessmentProvider {
   }
 
   async testConnection(): Promise<void> {
+    if (!this.isAvailable()) {
+      throw new ProviderError('Gemini Audio', 'config', 'Gemini API key is missing.');
+    }
     const res = await fetch(
       `https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(this.apiKey)}`
     );
