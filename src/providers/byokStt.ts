@@ -21,15 +21,59 @@ function blobToBase64(blob: Blob): Promise<string> {
   });
 }
 
+function toUtf8Base64(text: string): string {
+  const bytes = new TextEncoder().encode(text);
+  let binary = '';
+  for (let i = 0; i < bytes.length; i += 1) {
+    binary += String.fromCharCode(bytes[i]);
+  }
+  return btoa(binary);
+}
+
+function parseJsonObject(providerName: string, rawText: string | undefined): Record<string, unknown> {
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(rawText ?? '{}');
+  } catch {
+    throw new ProviderError(providerName, 'network', `${providerName}: Invalid JSON response from model.`);
+  }
+  if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+    throw new ProviderError(providerName, 'network', `${providerName}: Expected a JSON object response from model.`);
+  }
+  return parsed as Record<string, unknown>;
+}
+
+function asString(value: unknown): string {
+  return typeof value === 'string' ? value : '';
+}
+
+function parseEnrichmentResponse(
+  providerName: string,
+  rawText: string | undefined
+): { ipa: string; linkedText: string; translationEn: string; translationTh: string; tipEn: string; tipTh: string } {
+  const parsed = parseJsonObject(providerName, rawText);
+  return {
+    ipa: asString(parsed.ipa),
+    linkedText: asString(parsed.linkedText),
+    translationEn: asString(parsed.translationEn),
+    translationTh: asString(parsed.translationTh),
+    tipEn: asString(parsed.tipEn),
+    tipTh: asString(parsed.tipTh)
+  };
+}
+
 export class OpenAIWhisperProvider implements STTAssessmentProvider {
   readonly id = 'openai-whisper' as const;
   readonly supportsPhonemes = false;
   readonly supportsTextFeedback = false;
+  private readonly apiKey: string;
 
-  constructor(private readonly apiKey: string) {}
+  constructor(apiKey: string) {
+    this.apiKey = apiKey.trim();
+  }
 
   isAvailable(): boolean {
-    return this.apiKey.trim().length > 0;
+    return this.apiKey.length > 0;
   }
 
   async assess(req: STTAssessmentRequest): Promise<AssessmentResult> {
@@ -75,14 +119,16 @@ export class AzureAssessmentProvider implements STTAssessmentProvider {
   readonly id = 'azure-assessment' as const;
   readonly supportsPhonemes = true;
   readonly supportsTextFeedback = false;
+  private readonly subscriptionKey: string;
+  private readonly region: string;
 
-  constructor(
-    private readonly subscriptionKey: string,
-    private readonly region: string
-  ) {}
+  constructor(subscriptionKey: string, region: string) {
+    this.subscriptionKey = subscriptionKey.trim();
+    this.region = region.trim();
+  }
 
   isAvailable(): boolean {
-    return this.subscriptionKey.trim().length > 0 && this.region.trim().length > 0;
+    return this.subscriptionKey.length > 0 && this.region.length > 0;
   }
 
   async assess(req: STTAssessmentRequest): Promise<AssessmentResult> {
@@ -92,7 +138,7 @@ export class AzureAssessmentProvider implements STTAssessmentProvider {
     if (!req.audioBlob) {
       throw new ProviderError('Azure Assessment', 'config', 'Recorded audio is required.');
     }
-    const paConfig = btoa(
+    const paConfig = toUtf8Base64(
       JSON.stringify({
         ReferenceText: req.targetText,
         GradingSystem: 'HundredMark',
@@ -138,9 +184,9 @@ export class AzureAssessmentProvider implements STTAssessmentProvider {
       providerId: this.id,
       transcript,
       overallScore: Math.round(best?.PronScore ?? score),
-      accuracyScore: best?.AccuracyScore ? Math.round(best.AccuracyScore) : undefined,
-      fluencyScore: best?.FluencyScore ? Math.round(best.FluencyScore) : undefined,
-      completenessScore: best?.CompletenessScore ? Math.round(best.CompletenessScore) : undefined,
+      accuracyScore: typeof best?.AccuracyScore === 'number' ? Math.round(best.AccuracyScore) : undefined,
+      fluencyScore: typeof best?.FluencyScore === 'number' ? Math.round(best.FluencyScore) : undefined,
+      completenessScore: typeof best?.CompletenessScore === 'number' ? Math.round(best.CompletenessScore) : undefined,
       phonemes: phonemes.slice(0, 12),
       wordStatuses
     };
@@ -164,11 +210,14 @@ export class GeminiAudioProvider implements STTAssessmentProvider {
   readonly id = 'gemini-audio' as const;
   readonly supportsPhonemes = false;
   readonly supportsTextFeedback = true;
+  private readonly apiKey: string;
 
-  constructor(private readonly apiKey: string) {}
+  constructor(apiKey: string) {
+    this.apiKey = apiKey.trim();
+  }
 
   isAvailable(): boolean {
-    return this.apiKey.trim().length > 0;
+    return this.apiKey.length > 0;
   }
 
   async assess(req: STTAssessmentRequest): Promise<AssessmentResult> {
@@ -204,16 +253,16 @@ export class GeminiAudioProvider implements STTAssessmentProvider {
     const payload = (await res.json()) as {
       candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>;
     };
-    const raw = payload.candidates?.[0]?.content?.parts?.[0]?.text ?? '{}';
-    const parsed = JSON.parse(raw) as { transcript?: string; score?: number; feedback?: string };
-    const transcript = parsed.transcript ?? '';
+    const raw = payload.candidates?.[0]?.content?.parts?.[0]?.text;
+    const parsed = parseJsonObject('Gemini Audio', raw);
+    const transcript = typeof parsed.transcript === 'string' ? parsed.transcript : '';
     const { wordStatuses, score } = computeWordDiff(req.targetText, transcript);
     return {
       providerId: this.id,
       transcript,
       overallScore: typeof parsed.score === 'number' ? Math.round(parsed.score) : score,
       wordStatuses,
-      feedbackText: parsed.feedback
+      feedbackText: typeof parsed.feedback === 'string' ? parsed.feedback : undefined
     };
   }
 
@@ -233,10 +282,12 @@ export async function enrichTextWithBYOK(
   locale: UILocale
 ): Promise<{ ipa: string; linkedText: string; translationEn: string; translationTh: string; tipEn: string; tipTh: string }> {
   const prompt = `For the English sentence "${sentence}", return JSON with keys: ipa, linkedText, translationEn (simple English meaning), translationTh (natural Thai translation), tipEn (pronunciation tip in English), tipTh (pronunciation tip in Thai). Locale priority: ${locale}.`;
+  const geminiApiKey = keys.geminiApiKey.trim();
+  const openaiApiKey = keys.openaiApiKey.trim();
 
-  if (keys.geminiApiKey.trim()) {
+  if (geminiApiKey) {
     const res = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(keys.geminiApiKey)}`,
+      `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(geminiApiKey)}`,
       {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -248,14 +299,14 @@ export async function enrichTextWithBYOK(
     );
     if (!res.ok) throw mapHttpError('Gemini', res.status);
     const data = (await res.json()) as { candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }> };
-    return JSON.parse(data.candidates?.[0]?.content?.parts?.[0]?.text ?? '{}');
+    return parseEnrichmentResponse('Gemini', data.candidates?.[0]?.content?.parts?.[0]?.text);
   }
 
-  if (keys.openaiApiKey.trim()) {
+  if (openaiApiKey) {
     const res = await fetch('https://api.openai.com/v1/chat/completions', {
       method: 'POST',
       headers: {
-        Authorization: `Bearer ${keys.openaiApiKey}`,
+        Authorization: `Bearer ${openaiApiKey}`,
         'Content-Type': 'application/json'
       },
       body: JSON.stringify({
@@ -266,7 +317,7 @@ export async function enrichTextWithBYOK(
     });
     if (!res.ok) throw mapHttpError('OpenAI', res.status);
     const data = (await res.json()) as { choices?: Array<{ message?: { content?: string } }> };
-    return JSON.parse(data.choices?.[0]?.message?.content ?? '{}');
+    return parseEnrichmentResponse('OpenAI', data.choices?.[0]?.message?.content);
   }
 
   throw new ProviderError('BYOK Enrichment', 'config', 'Configure an OpenAI or Gemini API key in Settings first.');

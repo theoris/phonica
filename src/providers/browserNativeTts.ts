@@ -27,20 +27,36 @@ export function playAudioBlobSegment(
   audio.playbackRate = speed;
 
   let stopped = false;
+  let settled = false;
   let timer: number | undefined;
+  let resolvePromise: (() => void) | null = null;
 
   const cleanup = () => {
-    if (timer !== undefined) window.clearTimeout(timer);
+    if (timer !== undefined) {
+      window.clearTimeout(timer);
+      timer = undefined;
+    }
+    audio.onended = null;
+    audio.onerror = null;
     audio.pause();
     URL.revokeObjectURL(url);
   };
 
+  const finish = () => {
+    if (settled) return;
+    settled = true;
+    cleanup();
+    resolvePromise?.();
+  };
+
   const promise = new Promise<void>((resolve, reject) => {
+    resolvePromise = resolve;
     audio.onended = () => {
-      cleanup();
-      resolve();
+      finish();
     };
     audio.onerror = () => {
+      if (settled) return;
+      settled = true;
       cleanup();
       reject(new ProviderError('Audio Player', 'network', 'Failed to play audio clip.'));
     };
@@ -51,12 +67,13 @@ export function playAudioBlobSegment(
       const durationMs = ((endTimeSec - startTimeSec) / Math.max(0.25, speed)) * 1000;
       timer = window.setTimeout(() => {
         if (!stopped) {
-          cleanup();
-          resolve();
+          finish();
         }
       }, durationMs);
     }
     void audio.play().catch((err) => {
+      if (settled) return;
+      settled = true;
       cleanup();
       reject(err);
     });
@@ -66,7 +83,7 @@ export function playAudioBlobSegment(
     promise,
     stop: () => {
       stopped = true;
-      cleanup();
+      finish();
     }
   };
 }
