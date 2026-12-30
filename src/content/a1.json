@@ -1,0 +1,78 @@
+[
+  {
+    "id": "a1-daily-001",
+    "level": "A1",
+    "category": "Daily Life",
+    "text": "Good morning, how are you?",
+    "ipa": "/ɡʊd ˈmɔːrnɪŋ haʊ ɑːr juː/",
+    "linkedText": "Good morning, how-ar-you?",
+    "focusTags": ["final-consonants", "linking-sounds"],
+    "translations": {
+      "th": "สวัสดีตอนเช้าครับ/ค่ะ สบายดีไหม",
+      "en": "A friendly greeting used in the morning to ask someone how they feel."
+    },
+    "tips": {
+      "th": "ออกเสียงท้ายคำ 'Good' (/d/) เบาๆ และเชื่อม 'how are' ให้ลื่นไหล",
+      "en": "Keep the final /d/ in 'Good' light and link 'how are' smoothly."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดกำลังทำอะไร?", "en": "What is the speaker doing?" },
+      "options": [
+        { "id": "a", "text": { "th": "ทักทายตอนเช้า", "en": "Greeting someone in the morning" } },
+        { "id": "b", "text": { "th": "บอกลาตอนกลางคืน", "en": "Saying goodbye at night" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "a1-phonics-002",
+    "level": "A1",
+    "category": "Phonetics Focus",
+    "text": "Think about this tree.",
+    "ipa": "/θɪŋk əˈbaʊt ðɪs triː/",
+    "linkedText": "Thin-kə-bout this tree.",
+    "focusTags": ["th-sound", "consonant-clusters"],
+    "translations": {
+      "th": "ลองคิดเกี่ยวกับต้นไม้ต้นนี้ดูสิ",
+      "en": "Pay attention to this specific tree."
+    },
+    "tips": {
+      "th": "คำว่า 'Think' (/θ/) ให้แลบลิ้นแตะฟันบนเบาๆ แล้วพ่นลม ส่วน 'this' (/ð/) ให้สั่นเส้นเสียงด้วย อย่าออกเป็น 'ท' หรือ 'ด'",
+      "en": "Place the tongue tip gently between your teeth for voiceless /θ/ in 'Think' and voiced /ð/ in 'this'."
+    }
+  },
+  {
+    "id": "a1-daily-003",
+    "level": "A1",
+    "category": "Daily Life",
+    "text": "I like red apples very much.",
+    "ipa": "/aɪ laɪk rɛd ˈæpəlz ˈvɛri mʌtʃ/",
+    "linkedText": "I like re-dapples very much.",
+    "focusTags": ["r-l-sound", "v-w-sound", "final-consonants"],
+    "translations": {
+      "th": "ฉันชอบแอปเปิลสีแดงมากเลย",
+      "en": "Expressing a strong preference for red apples."
+    },
+    "tips": {
+      "th": "แยกเสียง 'like' (/l/) กับ 'red' (/r/) ให้ชัด และคำว่า 'very' (/v/) ใช้ฟันบนแตะริมฝีปากล่าง",
+      "en": "Contrast /l/ in 'like' with /r/ in 'red', and lightly touch upper teeth to lower lip for /v/ in 'very'."
+    }
+  },
+  {
+    "id": "a1-daily-004",
+    "level": "A1",
+    "category": "Daily Life",
+    "text": "Please close the door softly.",
+    "ipa": "/pliːz kloʊz ðə dɔːr ˈsɒftli/",
+    "linkedText": "Please close the door softly.",
+    "focusTags": ["consonant-clusters", "final-consonants"],
+    "translations": {
+      "th": "กรุณาปิดประตูเบาๆ หน่อยครับ/ค่ะ",
+      "en": "A polite request to shut the door quietly."
+    },
+    "tips": {
+      "th": "ระวังเสียงควบกล้ำ 'Please' (/pl/) และ 'close' (/kl/) ไม่ควรแทรกสระ 'อะ' ระหว่างพยัญชนะ และออกเสียง /z/ ท้ายคำ",
+      "en": "Keep /pl/ in 'Please' and /kl/ in 'close' tight without inserting an extra vowel; voice the final /z/."
+    }
+  }
+]

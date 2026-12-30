@@ -1,0 +1,78 @@
+[
+  {
+    "id": "b2-work-001",
+    "level": "B2",
+    "category": "Work",
+    "text": "Let's circle back to that proposal once we've reviewed the budget.",
+    "ipa": "/lɛts ˈsɜːrkəl bæk tə ðæt prəˈpoʊzəl wʌns wiːv rɪˈvjuːd ðə ˈbʌdʒɪt/",
+    "linkedText": "Let's circle back t'that proposal once we've reviewd the budget.",
+    "focusTags": ["stress-intonation", "reductions", "final-consonants"],
+    "translations": {
+      "th": "เดี๋ยวเราค่อยกลับมาคุยเรื่องข้อเสนอนั้นอีกทีหลังจากตรวจงบประมาณเสร็จ",
+      "en": "Delaying discussion of a proposal until after examining the budget."
+    },
+    "tips": {
+      "th": "สังเกตการออกเสียง '-ed' ใน 'reviewed' ออกเป็น /d/ (/rɪˈvjuːd/) ไม่ใช่ 'เอ็ด' และเน้นน้ำหนักคำว่า 'circle back'",
+      "en": "The '-ed' ending in 'reviewed' is a crisp /d/, not an extra syllable. Stress 'circle back' and 'budget'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ต้องทำอะไรก่อนกลับมาคุยเรื่องข้อเสนอ?", "en": "What must happen before revisiting the proposal?" },
+      "options": [
+        { "id": "a", "text": { "th": "ตรวจสอบงบประมาณ", "en": "Reviewing the budget" } },
+        { "id": "b", "text": { "th": "จ้างทีมใหม่", "en": "Hiring a new team" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-daily-002",
+    "level": "B2",
+    "category": "Daily Life",
+    "text": "I wouldn't have noticed the mistake if you hadn't pointed it out.",
+    "ipa": "/aɪ ˈwʊdnt hæv ˈnoʊtɪst ðə mɪˈsteɪk ɪf juː ˈhædnt ˈpɔɪntɪd ɪt aʊt/",
+    "linkedText": "I wouldn't've noticed the mistake if you hadn't pointi-di-tout.",
+    "focusTags": ["reductions", "linking-sounds", "final-consonants"],
+    "translations": {
+      "th": "ฉันคงไม่ทันสังเกตเห็นจุดผิดพลาดเลยถ้าคุณไม่ทักขึ้นมา",
+      "en": "Thanking someone for catching an error you would have missed."
+    },
+    "tips": {
+      "th": "'pointed it out' เชื่อมกันเป็น /ˈpɔɪn.tɪ.dɪ.taʊt/ โดยในสำเนียงอเมริกันเสียง /t/ ระหว่างสระจะออกคล้ายเสียง d สั้น (flap t)",
+      "en": "In American English, 'pointed it out' links together with soft flapped /t/ sounds between vowels."
+    }
+  },
+  {
+    "id": "b2-phonics-003",
+    "level": "B2",
+    "category": "Phonetics Focus",
+    "text": "The sixth strength of this strategy is its strict flexibility.",
+    "ipa": "/ðə sɪksθ strɛŋθ əv ðɪs ˈstrætədʒi ɪz ɪts strɪkt ˌflɛksəˈbɪləti/",
+    "linkedText": "The sixth strength of this strategy is its strict flexibility.",
+    "focusTags": ["consonant-clusters", "th-sound"],
+    "translations": {
+      "th": "จุดแข็งข้อที่หกของกลยุทธ์นี้คือความยืดหยุ่นที่มีวินัย",
+      "en": "Highlighting structured adaptability as the strategy's sixth advantage."
+    },
+    "tips": {
+      "th": "ค่อยๆ ฝึกกลุ่มพยัญชนะซ้อนใน 'sixth' (/ksθ/) และ 'strength' (/strɛŋθ/) ที่ความเร็ว 0.85x ก่อนเร่งขึ้น",
+      "en": "Practice the dense clusters in 'sixth' (/ksθ/) and 'strength' (/strɛŋθ/) at 0.85x before speeding up."
+    }
+  },
+  {
+    "id": "b2-work-004",
+    "level": "B2",
+    "category": "Work",
+    "text": "It's worth double-checking the assumptions before pitching it to stakeholders.",
+    "ipa": "/ɪts wɜːrθ ˈdʌbəl ˈtʃɛkɪŋ ði əˈsʌmpʃənz bɪˈfɔːr ˈpɪtʃɪŋ ɪt tə ˈsteɪkˌhoʊldərz/",
+    "linkedText": "It's worth double-checking th'assumptions before pitching-it t'stakeholders.",
+    "focusTags": ["linking-sounds", "stress-intonation", "consonant-clusters"],
+    "translations": {
+      "th": "คุ้มค่าที่จะตรวจทานสมมติฐานอีกครั้งก่อนนำไปเสนอนำเสนอผู้มีส่วนได้ส่วนเสีย",
+      "en": "Advising verification of underlying assumptions before a formal presentation."
+    },
+    "tips": {
+      "th": "ออกเสียง /θ/ ท้ายคำว่า 'worth' และคุมจังหวะพยางค์เน้นใน 'assumptions' และ 'stakeholders'",
+      "en": "Hold the voiceless /θ/ in 'worth' and keep primary stress clear on 'assumptions' and 'stakeholders'."
+    }
+  }
+]

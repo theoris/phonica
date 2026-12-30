@@ -1,0 +1,78 @@
+[
+  {
+    "id": "b1-work-001",
+    "level": "B1",
+    "category": "Work",
+    "text": "I'm going to send you the updated report this afternoon.",
+    "ipa": "/aɪm ˈɡoʊɪŋ tə sɛnd juː ði ʌpˈdeɪtɪd rɪˈpɔːrt ðɪs ˌæftərˈnuːn/",
+    "linkedText": "I'm gonna sen-joo the updated report thi-safternoon.",
+    "focusTags": ["reductions", "linking-sounds", "th-sound"],
+    "translations": {
+      "th": "ฉันจะส่งรายงานฉบับอัปเดตให้คุณช่วงบ่ายวันนี้",
+      "en": "Informing a colleague they will receive the revised report later today."
+    },
+    "tips": {
+      "th": "คำว่า 'going to' ในภาษาพูดลดเสียงเป็น 'gonna' (/ˈɡənə/) และ 'send you' เชื่อมเป็น /sɛndʒuː/",
+      "en": "Listen for 'going to' reducing to 'gonna', and 'send you' blending into /sɛndʒuː/."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดจะส่งรายงานเมื่อไหร่?", "en": "When will the speaker send the report?" },
+      "options": [
+        { "id": "a", "text": { "th": "ช่วงบ่ายวันนี้", "en": "This afternoon" } },
+        { "id": "b", "text": { "th": "เช้าวันพรุ่งนี้", "en": "Tomorrow morning" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b1-travel-002",
+    "level": "B1",
+    "category": "Travel",
+    "text": "We should have left earlier to avoid the traffic jam.",
+    "ipa": "/wiː ʃʊd hæv lɛft ˈɜːrliər tuː əˈvɔɪd ðə ˈtræfɪk dʒæm/",
+    "linkedText": "We shoulda left earlier to-avoid the traffic jam.",
+    "focusTags": ["reductions", "final-consonants", "v-w-sound"],
+    "translations": {
+      "th": "เราน่าจะออกเดินทางเร็วกว่านี้จะได้เลี่ยงรถติด",
+      "en": "Expressing regret about not departing sooner to miss heavy traffic."
+    },
+    "tips": {
+      "th": "จุดที่คนมักฟังพลาดคือ 'should have' ซึ่งออกเสียงเร็วๆ เป็น 'shoulda' (/ˈʃʊdə/)",
+      "en": "Native speakers typically compress 'should have' into weak 'shoulda' (/ˈʃʊdə/)."
+    }
+  },
+  {
+    "id": "b1-daily-003",
+    "level": "B1",
+    "category": "Daily Life",
+    "text": "Do you want to grab a cup of coffee after work?",
+    "ipa": "/duː juː wɒnt tə ɡræb ə kʌp əv ˈkɒfi ˈæftər wɜːrk/",
+    "linkedText": "D'ya wanna grab-a cup-ə coffee after work?",
+    "focusTags": ["reductions", "linking-sounds"],
+    "translations": {
+      "th": "หลังเลิกงานไปแวะดื่มกาแฟกันไหม",
+      "en": "A casual invitation to get coffee together once work finishes."
+    },
+    "tips": {
+      "th": "สังเกตจังหวะ Stress: เน้นคำสำคัญ 'grab', 'cup', 'coffee', 'work' ส่วน 'want to' ลดเป็น 'wanna' และ 'of' เป็น /ə/",
+      "en": "Stress the content words ('grab', 'cup', 'coffee', 'work') while 'want to' becomes 'wanna'."
+    }
+  },
+  {
+    "id": "b1-phonics-004",
+    "level": "B1",
+    "category": "Phonetics Focus",
+    "text": "Her brother really loves collecting vintage watches.",
+    "ipa": "/hɜːr ˈbrʌðər ˈriːəli lʌvz kəˈlɛktɪŋ ˈvɪntɪdʒ ˈwɒtʃɪz/",
+    "linkedText": "Her brother really loves collecting vintage watches.",
+    "focusTags": ["r-l-sound", "v-w-sound", "th-sound"],
+    "translations": {
+      "th": "พี่ชาย/น้องชายของเธอชอบสะสมนาฬิกาวินเทจมาก",
+      "en": "Describing someone's strong hobby of collecting classic watches."
+    },
+    "tips": {
+      "th": "ประโยคนี้ฝึกครบ 3 เสียงยาก: 'brother' (/ð/), 'really loves' (/r/→/l/), และ 'vintage watches' (/v/→/w/)",
+      "en": "A triple contrast drill: voiced /ð/ in 'brother', /r/ vs /l/ in 'really loves', and /v/ vs /w/ in 'vintage watches'."
+    }
+  }
+]

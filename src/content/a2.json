@@ -1,0 +1,78 @@
+[
+  {
+    "id": "a2-daily-001",
+    "level": "A2",
+    "category": "Daily Life",
+    "text": "Could you tell me what time it is?",
+    "ipa": "/kʊd juː tɛl miː wɒt taɪm ɪt ɪz/",
+    "linkedText": "Cou-joo tell me wha-ti-mi-tiz?",
+    "focusTags": ["linking-sounds", "final-consonants"],
+    "translations": {
+      "th": "ช่วยบอกผมหน่อยได้ไหมครับว่าตอนนี้กี่โมงแล้ว",
+      "en": "A polite way to ask someone for the current time."
+    },
+    "tips": {
+      "th": "สังเกตการเชื่อมเสียง 'Could you' มักออกเสียงควบเป็น /kʊdʒuː/ (คุด-จู) และ 'time it is' เชื่อมเสียงเป็น /taɪ.mɪ.tɪz/",
+      "en": "Notice how 'Could you' blends into /kʊdʒuː/, and 'time it is' links smoothly across word boundaries."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดต้องการทราบอะไร?", "en": "What is the speaker asking for?" },
+      "options": [
+        { "id": "a", "text": { "th": "เวลาปัจจุบัน", "en": "The current time" } },
+        { "id": "b", "text": { "th": "ตารางเวลารถไฟ", "en": "The train schedule" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "a2-travel-002",
+    "level": "A2",
+    "category": "Travel",
+    "text": "Turn left at the traffic light.",
+    "ipa": "/tɜːrn lɛft æt ðə ˈtræfɪk laɪt/",
+    "linkedText": "Turn lef-tat the traffic light.",
+    "focusTags": ["r-l-sound", "final-consonants", "consonant-clusters"],
+    "translations": {
+      "th": "เลี้ยวซ้ายตรงสัญญาณไฟจราจร",
+      "en": "Directions telling you to go left when reaching the stoplight."
+    },
+    "tips": {
+      "th": "ออกเสียง /ft/ ท้ายคำ 'left' และ /tr/ ต้นคำ 'traffic' ให้กระชับชัดเจน",
+      "en": "Release the /ft/ cluster in 'left' and keep /l/ clear in both 'left' and 'light'."
+    }
+  },
+  {
+    "id": "a2-daily-003",
+    "level": "A2",
+    "category": "Daily Life",
+    "text": "I have been waiting for twenty minutes.",
+    "ipa": "/aɪ hæv biːn ˈweɪtɪŋ fɔːr ˈtwɛnti ˈmɪnɪts/",
+    "linkedText": "I've been waiting for twenty minutes.",
+    "focusTags": ["v-w-sound", "final-consonants"],
+    "translations": {
+      "th": "ฉันรอมาประมาณยี่สิบนาทีแล้ว",
+      "en": "Saying you started waiting twenty minutes ago and are still waiting."
+    },
+    "tips": {
+      "th": "แยกเสียง /v/ ใน 'have' ออกจาก /w/ ใน 'waiting' และอย่าลืมเสียง /ts/ ท้ายคำว่า 'minutes'",
+      "en": "Contrast /v/ in 'have' with rounded /w/ in 'waiting', and keep the final /ts/ on 'minutes'."
+    }
+  },
+  {
+    "id": "a2-work-004",
+    "level": "A2",
+    "category": "Work",
+    "text": "Let me check my schedule and call you back.",
+    "ipa": "/lɛt miː tʃɛk maɪ ˈskɛdʒuːl ænd kɔːl juː bæk/",
+    "linkedText": "Lemme check my schedule an' call-ya back.",
+    "focusTags": ["linking-sounds", "reductions", "final-consonants"],
+    "translations": {
+      "th": "ขอผมเช็กตารางเวลาก่อนแล้วจะโทรกลับนะครับ",
+      "en": "Promising to return a phone call after checking availability."
+    },
+    "tips": {
+      "th": "ในคำพูดจริง 'Let me' มักลดเสียงคล้าย 'lemme' และ 'and' ออกเสียงสั้นเป็น /ən/",
+      "en": "In natural speech, 'Let me' often reduces to 'lemme', and 'and' weakens to /ən/."
+    }
+  }
+]

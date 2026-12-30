@@ -1,0 +1,78 @@
+[
+  {
+    "id": "c1-presentation-001",
+    "level": "C1",
+    "category": "Presentation",
+    "text": "Paradoxically, imposing tighter constraints often accelerates creative breakthroughs rather than stifling them.",
+    "ipa": "/ˌpærəˈdɒksɪkli ɪmˈpoʊzɪŋ ˈtaɪtər kənˈstreɪnts ˈɒfən əkˈsɛləreɪts kriˈeɪtɪv ˈbreɪkθruːz ˈræðər ðæn ˈstaɪflɪŋ ðəm/",
+    "linkedText": "Paradoxically, imposing tighter constraints often accelerates creative breakthroughs rather than stifling-em.",
+    "focusTags": ["stress-intonation", "consonant-clusters", "th-sound"],
+    "translations": {
+      "th": "เป็นเรื่องน่าประหลาดที่การกำหนดข้อจำกัดให้เข้มงวดขึ้นกลับช่วยเร่งการค้นพบเชิงสร้างสรรค์มากกว่าจะปิดกั้น",
+      "en": "Surprisingly, stricter limits frequently spark more innovation instead of blocking it."
+    },
+    "tips": {
+      "th": "ใช้เสียงหยุด (pause) สั้นๆ หลัง 'Paradoxically' เพื่อดึงความสนใจ และคุมเสียง /θ/ ใน 'breakthroughs' กับ /ð/ ใน 'rather than'",
+      "en": "Add a brief rhetorical pause after 'Paradoxically' and distinguish /θ/ in 'breakthroughs' from /ð/ in 'rather than'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ตามประโยคนี้ ข้อจำกัดที่เข้มงวดส่งผลอย่างไร?", "en": "According to the speaker, what do tighter constraints often do?" },
+      "options": [
+        { "id": "a", "text": { "th": "ช่วยเร่งให้เกิดนวัตกรรมสร้างสรรค์", "en": "Accelerate creative breakthroughs" } },
+        { "id": "b", "text": { "th": "ทำให้ทีมเลิกทำงาน", "en": "Stop teams from working completely" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "c1-analysis-002",
+    "level": "C1",
+    "category": "Work",
+    "text": "Had the leadership anticipated the shift earlier, the transition would have felt far less disruptive.",
+    "ipa": "/hæd ðə ˈliːdərʃɪp ænˈtɪsɪpeɪtɪd ðə ʃɪft ˈɜːrliər ðə trænˈzɪʃən wʊd hæv fɛlt fɑːr lɛs dɪsˈrʌptɪv/",
+    "linkedText": "Had the leadership anticipated the shift earlier, the transition woulda felt far less disruptive.",
+    "focusTags": ["reductions", "stress-intonation", "final-consonants"],
+    "translations": {
+      "th": "หากผู้บริหารคาดการณ์ความเปลี่ยนแปลงได้เร็วกว่านี้ ช่วงเปลี่ยนผ่านคงไม่ราบรื่นน้อยขนาดนี้ (คงกระทบกระเทือนน้อยกว่ามาก)",
+      "en": "If leaders had foreseen the change sooner, moving through it would have been much smoother."
+    },
+    "tips": {
+      "th": "จับจังหวะ inversion 'Had the leadership...' และเสียงลด 'would have' → 'woulda' ในความเร็วธรรมชาติ",
+      "en": "Notice the rising suspense on the inverted clause 'Had the leadership...' and the weak form 'woulda'."
+    }
+  },
+  {
+    "id": "c1-nuance-003",
+    "level": "C1",
+    "category": "Presentation",
+    "text": "We shouldn't conflate widespread visibility with genuine long-term credibility.",
+    "ipa": "/wiː ˈʃʊdnt kənˈfleɪt ˈwaɪdsprɛd ˌvɪzəˈbɪləti wɪð ˈdʒɛnjuɪn lɒŋ tɜːrm ˌkrɛdəˈbɪləti/",
+    "linkedText": "We shouldn't conflate widespread visibility with genuine long-term credibility.",
+    "focusTags": ["stress-intonation", "v-w-sound", "r-l-sound"],
+    "translations": {
+      "th": "เราไม่ควรเหมารวมว่าการเป็นที่รู้จักวงกว้างหมายถึงความน่าเชื่อถือในระยะยาวที่แท้จริง",
+      "en": "Being widely seen is not the same thing as earning lasting trust."
+    },
+    "tips": {
+      "th": "เน้นคู่คำตรงข้าม 'visibility' กับ 'credibility' เพื่อสื่อความหมายเชิงเปรียบเทียบให้คมชัด",
+      "en": "Use contrastive stress on 'visibility' and 'credibility' to sharpen the rhetorical distinction."
+    }
+  },
+  {
+    "id": "c1-phonics-004",
+    "level": "C1",
+    "category": "Phonetics Focus",
+    "text": "Thoroughly evaluating subtle vocal nuances distinguishes persuasive speakers from merely fluent ones.",
+    "ipa": "/ˈθɜːrəli ɪˈvæljueɪtɪŋ ˈsʌtəl ˈvoʊkəl ˈnuːɑːnsɪz dɪˈstɪŋɡwɪʃɪz pərˈsweɪsɪv ˈspiːkərz frəm ˈmɪərli ˈfluːənt wʌnz/",
+    "linkedText": "Thoroughly evaluating subtle vocal nuances distinguishes persuasive speakers from merely fluent ones.",
+    "focusTags": ["th-sound", "v-w-sound", "stress-intonation"],
+    "translations": {
+      "th": "การประเมินรายละเอียดเล็กๆ น้อยๆ ของน้ำเสียงอย่างถี่ถ้วนคือสิ่งที่แยกผู้พูดที่โน้มน้าวใจได้ออกจากคนที่แค่พูดคล่อง",
+      "en": "Carefully mastering small shifts in tone separates convincing speakers from those who only speak fluently."
+    },
+    "tips": {
+      "th": "คำว่า 'subtle' ไม่ออกเสียงตัว b (/ˈsʌtəl/) และระวังเสียง -es ท้ายคำ 'nuances' กับ 'distinguishes' (/ɪz/)",
+      "en": "Remember the silent 'b' in 'subtle' (/ˈsʌtəl/) and pronounce the extra syllable /-ɪz/ in 'nuances' and 'distinguishes'."
+    }
+  }
+]
