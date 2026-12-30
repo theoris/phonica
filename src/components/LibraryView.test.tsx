@@ -1,0 +1,36 @@
+import { fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { beforeEach, describe, expect, it } from 'vitest';
+import '../i18n/config';
+import { AppProvider } from '../context/AppContext';
+import { db } from '../db/database';
+import { LibraryView } from './LibraryView';
+
+describe('LibraryView', () => {
+  beforeEach(async () => {
+    await db.decks.clear();
+    await db.lessons.clear();
+    await db.mediaAssets.clear();
+    await db.weakItems.clear();
+  });
+
+  it('creates a custom text deck and displays it in My Library', async () => {
+    render(
+      <AppProvider>
+        <LibraryView />
+      </AppProvider>
+    );
+    fireEvent.click(screen.getByRole('button', { name: /สร้างชุดบทเรียน|New Custom Deck/i }));
+    fireEvent.change(screen.getByLabelText(/ชื่อชุดบทเรียน|Deck Title/i), {
+      target: { value: 'Daily Shadowing' }
+    });
+    fireEvent.change(screen.getByPlaceholderText(/วางประโยค|Paste English/i), {
+      target: { value: 'Hello world. Nice to meet you.' }
+    });
+    fireEvent.click(screen.getByRole('button', { name: /บันทึก|Save Deck/i }));
+
+    await waitFor(() => {
+      expect(screen.getByText('Daily Shadowing')).toBeInTheDocument();
+    });
+    expect(await db.lessons.count()).toBe(2);
+  });
+});
