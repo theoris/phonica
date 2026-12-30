@@ -53,16 +53,23 @@ export function PracticeRoom() {
   const [userAudioUrl, setUserAudioUrl] = useState<string | null>(null);
   const [userPeaks, setUserPeaks] = useState<number[]>([]);
   const [assessment, setAssessment] = useState<AssessmentResult | null>(null);
+  const [sttRuntimeFallback, setSttRuntimeFallback] = useState(false);
   const [errorBanner, setErrorBanner] = useState<{ message: string; isByok: boolean } | null>(null);
   const [micError, setMicError] = useState(false);
 
   const recorderRef = useRef(new AudioRecorderService());
   const loopTimerRef = useRef<number | null>(null);
+  const userAudioUrlRef = useRef<string | null>(null);
+  const activeItemIdRef = useRef<string | undefined>(current?.id);
+  activeItemIdRef.current = current?.id;
+  const stopRequestedRef = useRef(false);
 
   const ttsProvider = useMemo(
     () => createTTSProvider(settings.ttsProvider, keys),
     [settings.ttsProvider, keys]
   );
+  const ttsProviderRef = useRef(ttsProvider);
+  ttsProviderRef.current = ttsProvider;
   const sttProvider = useMemo(
     () => createSTTProvider(settings.sttProvider, keys),
     [settings.sttProvider, keys]
@@ -79,6 +86,14 @@ export function PracticeRoom() {
     [currentText]
   );
 
+  const replaceUserAudioUrl = useCallback((nextUrl: string | null) => {
+    if (userAudioUrlRef.current) {
+      URL.revokeObjectURL(userAudioUrlRef.current);
+    }
+    userAudioUrlRef.current = nextUrl;
+    setUserAudioUrl(nextUrl);
+  }, []);
+
   useEffect(() => {
     setMode(sessionMode);
   }, [sessionMode]);
@@ -86,16 +101,35 @@ export function PracticeRoom() {
   useEffect(() => {
     setAssessment(null);
     setUserPeaks([]);
-    if (userAudioUrl) {
-      URL.revokeObjectURL(userAudioUrl);
-      setUserAudioUrl(null);
+    setSttRuntimeFallback(false);
+    replaceUserAudioUrl(null);
+  }, [current?.id, replaceUserAudioUrl]);
+
+  useEffect(() => {
+    if (mode !== 'listening' || listenSubMode !== 'passive-loop') {
+      setIsLooping(false);
     }
-    setIsLooping(false);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [current?.id]);
+  }, [mode, listenSubMode]);
+
+  useEffect(() => {
+    const recorder = recorderRef.current;
+    return () => {
+      ttsProviderRef.current.stop();
+      recorder.cancel();
+      if (loopTimerRef.current !== null) {
+        window.clearTimeout(loopTimerRef.current);
+        loopTimerRef.current = null;
+      }
+      if (userAudioUrlRef.current) {
+        URL.revokeObjectURL(userAudioUrlRef.current);
+        userAudioUrlRef.current = null;
+      }
+    };
+  }, []);
 
   const handlePlayOriginal = useCallback(async () => {
     if (!current) return;
+    stopRequestedRef.current = false;
     setErrorBanner(null);
     setIsPlaying(true);
     try {
@@ -109,15 +143,27 @@ export function PracticeRoom() {
         endTimeSec: current.endTimeSec
       });
     } catch (err) {
-      const isByok = settings.ttsProvider !== 'browser-native';
-      setErrorBanner({
-        message: err instanceof Error ? err.message : 'Playback failed',
-        isByok
-      });
+      if (!stopRequestedRef.current) {
+        const isByok = settings.ttsProvider !== 'browser-native';
+        setErrorBanner({
+          message: err instanceof Error ? err.message : 'Playback failed',
+          isByok
+        });
+      }
     } finally {
       setIsPlaying(false);
     }
   }, [current, ttsProvider, settings.scaffolds.accent, settings.scaffolds.speed, settings.ttsProvider]);
+
+  const handleTogglePlay = useCallback(() => {
+    if (isPlaying) {
+      stopRequestedRef.current = true;
+      ttsProvider.stop();
+      setIsPlaying(false);
+      return;
+    }
+    void handlePlayOriginal();
+  }, [isPlaying, handlePlayOriginal, ttsProvider]);
 
   useEffect(() => {
     if (!isLooping) {
@@ -127,7 +173,7 @@ export function PracticeRoom() {
     let cancelled = false;
     const run = async () => {
       await handlePlayOriginal();
-      if (!cancelled) {
+      if (!cancelled && items.length > 0) {
         loopTimerRef.current = window.setTimeout(() => {
           setSessionIndex((sessionIndex + 1) % items.length);
         }, 900);
@@ -149,27 +195,35 @@ export function PracticeRoom() {
       setIsRecording(false);
       try {
         const rec = await recorderRef.current.stop();
-        if (userAudioUrl) URL.revokeObjectURL(userAudioUrl);
-        setUserAudioUrl(URL.createObjectURL(rec.blob));
+        replaceUserAudioUrl(URL.createObjectURL(rec.blob));
         setUserPeaks(rec.peaks);
 
-        await db.mediaAssets.add({
-          id: `rec-${Date.now()}`,
-          kind: 'user-recording',
-          mimeType: rec.blob.type || 'audio/webm',
-          blob: rec.blob,
-          byteSize: rec.blob.size,
-          relatedItemId: current.id,
-          createdAt: Date.now()
-        });
+        try {
+          await db.mediaAssets.add({
+            id: `rec-${Date.now()}`,
+            kind: 'user-recording',
+            mimeType: rec.blob.type || 'audio/webm',
+            blob: rec.blob,
+            byteSize: rec.blob.size,
+            relatedItemId: current.id,
+            createdAt: Date.now()
+          });
+        } catch (dbErr) {
+          setErrorBanner({
+            message: dbErr instanceof Error ? dbErr.message : 'Could not save recording locally',
+            isByok: false
+          });
+        }
 
         if (!useSelfAssessment && settings.sttProvider !== 'browser-native') {
+          const itemId = current.id;
           const result = await sttProvider.assess({
             targetText: current.text,
             accent: settings.scaffolds.accent,
             locale: settings.uiLocale,
             audioBlob: rec.blob
           });
+          if (activeItemIdRef.current !== itemId) return;
           setAssessment(result);
           await recordAttempt({
             itemId: current.id,
@@ -197,6 +251,7 @@ export function PracticeRoom() {
       await recorderRef.current.start();
       setIsRecording(true);
       if (settings.sttProvider === 'browser-native' && isSpeechRecognitionSupported()) {
+        const itemId = current.id;
         void sttProvider
           .assess({
             targetText: current.text,
@@ -204,6 +259,7 @@ export function PracticeRoom() {
             locale: settings.uiLocale
           })
           .then(async (result) => {
+            if (activeItemIdRef.current !== itemId) return;
             setAssessment(result);
             await recordAttempt({
               itemId: current.id,
@@ -218,7 +274,9 @@ export function PracticeRoom() {
             bumpDbRevision();
           })
           .catch(() => {
-            // Fall back smoothly to self-assessment via recorded blob
+            if (activeItemIdRef.current === itemId) {
+              setSttRuntimeFallback(true);
+            }
           });
       }
     } catch (err) {
@@ -231,7 +289,7 @@ export function PracticeRoom() {
   }, [
     current,
     isRecording,
-    userAudioUrl,
+    replaceUserAudioUrl,
     useSelfAssessment,
     settings,
     sttProvider,
@@ -262,20 +320,22 @@ export function PracticeRoom() {
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
+      if (e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
       const target = e.target as HTMLElement | null;
       if (target && ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName)) return;
+      const key = e.key.toLowerCase();
       if (e.code === 'Space') {
         e.preventDefault();
-        void handlePlayOriginal();
-      } else if (e.key.toLowerCase() === 'r') {
+        handleTogglePlay();
+      } else if (key === 'r' && mode !== 'listening') {
         void handleToggleRecord();
-      } else if (e.key.toLowerCase() === 'p') {
+      } else if (key === 'p' && mode !== 'listening') {
         handlePlayMyVoice();
-      } else if (e.key.toLowerCase() === 'h') {
+      } else if (key === 'h') {
         updateScaffolds({
-          translationMode: settings.scaffolds.translationMode === 'off' ? 'th' : 'off'
+          translationMode: settings.scaffolds.translationMode === 'off' ? settings.uiLocale : 'off'
         });
-      } else if (e.key === 'ArrowRight' || e.key.toLowerCase() === 'n') {
+      } else if (e.key === 'ArrowRight' || key === 'n') {
         setSessionIndex(Math.min(items.length - 1, sessionIndex + 1));
       } else if (e.key === 'ArrowLeft') {
         setSessionIndex(Math.max(0, sessionIndex - 1));
@@ -284,11 +344,13 @@ export function PracticeRoom() {
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [
-    handlePlayOriginal,
+    handleTogglePlay,
     handleToggleRecord,
     handlePlayMyVoice,
     updateScaffolds,
     settings.scaffolds.translationMode,
+    settings.uiLocale,
+    mode,
     items.length,
     sessionIndex,
     setSessionIndex
@@ -439,7 +501,7 @@ export function PracticeRoom() {
 
             <PronunciationFeedback
               result={assessment}
-              isSelfAssessment={useSelfAssessment}
+              isSelfAssessment={useSelfAssessment || sttRuntimeFallback}
               onSelfAssess={handleSelfAssess}
             />
           </div>
@@ -460,11 +522,11 @@ export function PracticeRoom() {
         <div className="flex items-center gap-2 sm:gap-3">
           <button
             type="button"
-            onClick={() => void handlePlayOriginal()}
+            onClick={handleTogglePlay}
             className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-sky-100 text-sky-800 text-sm font-semibold hover:bg-sky-200"
           >
             {isPlaying ? <Square className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
-            <span className="hidden sm:inline">{t('playOriginal')}</span>
+            <span className="hidden sm:inline">{isPlaying ? t('stopAudio') : t('playOriginal')}</span>
           </button>
 
           {mode !== 'listening' && (
