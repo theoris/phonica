@@ -1,6 +1,7 @@
-# Design Specification: Open-Source Local-First English Pronunciation & Listening PWA
+# Design Specification: Phonica — Open-Source Local-First English Pronunciation & Listening PWA
 
 - **Date:** 2026-12-30
+- **Project Name:** Phonica (`https://github.com/theoris/phonica`)
 - **Status:** Draft — Ready for User Review
 - **Architecture:** Pure Client-Side Progressive Web App (Approach 1)
 
