@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { BookOpen, FolderHeart, Mic, Settings } from 'lucide-react';
+import { BookA, BookOpen, FolderHeart, Mic, Settings } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { useApp } from '../context/AppContext';
 import type { ActiveTab } from '../types/domain';
@@ -7,6 +7,7 @@ import { AnimeMascot } from './AnimeMascot';
 
 const NAV_ITEMS: Array<{ id: ActiveTab; labelKey: string; icon: typeof BookOpen }> = [
   { id: 'learn', labelKey: 'navLearn', icon: BookOpen },
+  { id: 'ipa', labelKey: 'navIpa', icon: BookA },
   { id: 'practice', labelKey: 'navPractice', icon: Mic },
   { id: 'library', labelKey: 'navLibrary', icon: FolderHeart },
   { id: 'settings', labelKey: 'navSettings', icon: Settings }

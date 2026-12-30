@@ -26,7 +26,45 @@ export type TranslationMode = 'th' | 'en' | 'off';
 
 export type UILocale = 'en' | 'th';
 
-export type ActiveTab = 'learn' | 'practice' | 'library' | 'settings';
+export type ActiveTab = 'learn' | 'ipa' | 'practice' | 'library' | 'settings';
+
+export type PhonemeCategory = 'short-vowel' | 'long-vowel' | 'diphthong' | 'consonant';
+
+export type ArticulationPlace =
+  | 'bilabial'
+  | 'labiodental'
+  | 'dental'
+  | 'alveolar'
+  | 'postalveolar'
+  | 'palatal'
+  | 'velar'
+  | 'glottal'
+  | 'vowel';
+
+export type LipShape = 'spread' | 'neutral' | 'rounded' | 'pressed' | 'teeth-on-lip';
+
+export interface PhonemeExample {
+  word: string;
+  ipa: string;
+  highlight: string;
+  meaning: LocalizedText;
+}
+
+export interface PhonemeEntry {
+  id: string;
+  symbol: string;
+  category: PhonemeCategory;
+  voiced: boolean;
+  place: ArticulationPlace;
+  lipShape: LipShape;
+  tongueX: number;
+  tongueY: number;
+  nasal?: boolean;
+  name: LocalizedText;
+  howTo: LocalizedText;
+  thaiMistake: LocalizedText;
+  examples: PhonemeExample[];
+}
 
 export type TTSProviderId = 'browser-native' | 'openai-tts' | 'azure-tts';
 
