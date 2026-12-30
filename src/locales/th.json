@@ -108,5 +108,15 @@
   "hideLessons": "ซ่อนรายการประโยค",
   "lessonsCount": "ข้อ",
   "noLessonsMatch": "ไม่พบบทเรียนที่ตรงกับตัวกรอง",
-  "swipeHint": "ปัดซ้าย/ขวาเพื่อเปลี่ยนหน้า"
+  "swipeHint": "ปัดซ้าย/ขวาเพื่อเปลี่ยนหน้า",
+  "orderSequential": "เรียงตาม ID",
+  "orderRandom": "สุ่มข้อ",
+  "reshuffle": "สุ่มใหม่",
+  "searchLessonPlaceholder": "ค้นหาด้วย ID หรือคำศัพท์...",
+  "comboStreak": "คอมโบ",
+  "rankA1": "RANK E",
+  "rankA2": "RANK D",
+  "rankB1": "RANK C",
+  "rankB2": "RANK B",
+  "rankC1": "RANK S"
 }

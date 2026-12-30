@@ -1,6 +1,6 @@
 [
   {
-    "id": "b2-work-001",
+    "id": "b2-001",
     "level": "B2",
     "category": "Work",
     "text": "Let's circle back to that proposal once we've reviewed the budget.",
@@ -25,7 +25,7 @@
     }
   },
   {
-    "id": "b2-daily-002",
+    "id": "b2-002",
     "level": "B2",
     "category": "Daily Life",
     "text": "I wouldn't have noticed the mistake if you hadn't pointed it out.",
@@ -42,7 +42,7 @@
     }
   },
   {
-    "id": "b2-phonics-003",
+    "id": "b2-003",
     "level": "B2",
     "category": "Phonetics Focus",
     "text": "The sixth strength of this strategy is its strict flexibility.",
@@ -59,7 +59,7 @@
     }
   },
   {
-    "id": "b2-work-004",
+    "id": "b2-004",
     "level": "B2",
     "category": "Work",
     "text": "It's worth double-checking the assumptions before pitching it to stakeholders.",
@@ -73,6 +73,978 @@
     "tips": {
       "th": "ออกเสียง /θ/ ท้ายคำว่า 'worth' และคุมจังหวะพยางค์เน้นใน 'assumptions' และ 'stakeholders'",
       "en": "Hold the voiceless /θ/ in 'worth' and keep primary stress clear on 'assumptions' and 'stakeholders'."
+    }
+  },
+  {
+    "id": "b2-005",
+    "level": "B2",
+    "category": "Work",
+    "text": "We're running behind schedule, so we'll have to cut corners somewhere or push the launch back.",
+    "ipa": "/wɪr ˈrʌnɪŋ bɪˈhaɪnd ˈskɛdʒuːl soʊ wiːl hæv tə kʌt ˈkɔːrnərz ˈsʌmwɛr ɔːr pʊʃ ðə lɔːntʃ bæk/",
+    "linkedText": "We're running behin'schedule, so we'll hafta cut corners somewhere-or push the launch back.",
+    "focusTags": ["reductions", "linking-sounds", "stress-intonation"],
+    "translations": {
+      "th": "ตอนนี้เราทำเวลาไม่ทันกำหนดแล้ว คงต้องลดขั้นตอนบางอย่างหรือไม่ก็เลื่อนวันเปิดตัวออกไป",
+      "en": "Explaining that a delayed timeline requires either compromising on scope or postponing the launch."
+    },
+    "tips": {
+      "th": "คำว่า 'have to' มักลดรูปเป็น /ˈhæftə/ และเชื่อมเสียง /r/ จาก 'somewhere' เข้ากับ 'or' ได้อย่างลื่นไหล",
+      "en": "Reduce 'have to' to /ˈhæftə/ and link the final /r/ of 'somewhere' smoothly into 'or'."
+    }
+  },
+  {
+    "id": "b2-006",
+    "level": "B2",
+    "category": "Work",
+    "text": "Could you walk me through the reasoning behind your latest forecast?",
+    "ipa": "/kʊdʒə wɔːk miː θruː ðə ˈriːzənɪŋ bɪˈhaɪnd jʊr ˈleɪtɪst ˈfɔːrkæst/",
+    "linkedText": "Couldja walk me through the reasoning behin'jer latest forecast?",
+    "focusTags": ["reductions", "th-sound", "v-w-sound"],
+    "translations": {
+      "th": "ช่วยอธิบายเหตุผลเบื้องหลังการคาดการณ์ล่าสุดของคุณให้ฟังหน่อยได้ไหม",
+      "en": "Asking a colleague to explain the logic supporting their recent projection."
+    },
+    "tips": {
+      "th": "'Could you' มักเชื่อมเป็น /ˈkʊdʒə/ และห่อปากออกเสียง /w/ ใน 'walk' ให้ชัดเจนก่อนตามด้วยเสียง /θ/ ใน 'through'",
+      "en": "Blend 'Could you' into /ˈkʊdʒə/, round your lips for /w/ in 'walk', and place your tongue between your teeth for 'through'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดกำลังขอให้ทำอะไร?", "en": "What is the speaker asking for?" },
+      "options": [
+        { "id": "a", "text": { "th": "อธิบายเหตุผลของการคาดการณ์ล่าสุด", "en": "An explanation of the latest forecast" } },
+        { "id": "b", "text": { "th": "ยกเลิกการประชุมประจำสัปดาห์", "en": "Canceling the weekly meeting" } },
+        { "id": "c", "text": { "th": "ส่งไฟล์งบประมาณใหม่", "en": "Resending a budget spreadsheet" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-007",
+    "level": "B2",
+    "category": "Work",
+    "text": "Once the client signs off on the draft, I'll hand the project over to engineering.",
+    "ipa": "/wʌns ðə ˈklaɪənt saɪnz ɔːf ɒn ðə dræft aɪl hænd ðə ˈprɑːdʒɛkt ˈoʊvər tuː ˌɛndʒəˈnɪrɪŋ/",
+    "linkedText": "Once the client sign-zoff-on the draft, I'll han'the projec-tover t'engineering.",
+    "focusTags": ["linking-sounds", "final-consonants", "consonant-clusters"],
+    "translations": {
+      "th": "พอทางลูกค้าอนุมัติร่างนี้แล้ว ฉันจะส่งต่อโปรเจกต์ให้ทีมวิศวกรรมดำเนินการต่อ",
+      "en": "Stating that engineering handoff will happen right after client approval."
+    },
+    "tips": {
+      "th": "เชื่อม 'signs off on' ต่อเนื่องเป็น /saɪn.zɔːf.ɒn/ และออกเสียงควบกล้ำ 'draft' (/dræft/) ให้ครบทั้ง /f/ และ /t/",
+      "en": "Link 'signs off on' continuously and release both final consonants in 'draft' (/ft/)."
+    }
+  },
+  {
+    "id": "b2-008",
+    "level": "B2",
+    "category": "Daily Life",
+    "text": "I've been meaning to sort out the spare room, but something always comes up.",
+    "ipa": "/aɪv bɪn ˈmiːnɪŋ tə sɔːrt aʊt ðə spɛr ruːm bʌt ˈsʌmθɪŋ ˈɔːlweɪz kʌmz ʌp/",
+    "linkedText": "I've been meaning t'sor-tout the spare room, but something always come-zup.",
+    "focusTags": ["linking-sounds", "reductions", "r-l-sound"],
+    "translations": {
+      "th": "ฉันตั้งใจจะจัดห้องว่างมาตลอด แต่ก็มีเรื่องแทรกเข้ามาทุกที",
+      "en": "Admitting you keep postponing a chore because unexpected tasks keep appearing."
+    },
+    "tips": {
+      "th": "'sort out' เชื่อมเป็น /sɔːr.taʊt/ และ 'comes up' เชื่อมเสียง /z/ เป็น /kʌmzʌp/ ส่วน 'been' ในประโยคนี้ลดรูปเป็น /bɪn/",
+      "en": "Link 'sort out' and 'comes up' (/kʌmzʌp/), and reduce unstressed 'been' to /bɪn/."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ทำไมห้องว่างถึงยังไม่ได้จัดสักที?", "en": "Why hasn't the spare room been organized yet?" },
+      "options": [
+        { "id": "a", "text": { "th": "มีเรื่องอื่นแทรกเข้ามาตลอด", "en": "Other unexpected things keep coming up" } },
+        { "id": "b", "text": { "th": "ไม่มีกล่องเก็บของ", "en": "There are no storage boxes" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-009",
+    "level": "B2",
+    "category": "Daily Life",
+    "text": "By the time I got around to replying, the whole thread had moved on.",
+    "ipa": "/baɪ ðə taɪm aɪ ɡɑːt əˈraʊnd tə rɪˈplaɪɪŋ ðə hoʊl θrɛd hæd muːvd ɒn/",
+    "linkedText": "By the time I go-taroun't'replying, the whole threa-dhad move-don.",
+    "focusTags": ["linking-sounds", "th-sound", "r-l-sound"],
+    "translations": {
+      "th": "กว่าฉันจะได้ตอบกลับ คนในกระทู้นั้นก็เปลี่ยนไปคุยเรื่องอื่นกันหมดแล้ว",
+      "en": "Noting that a conversation moved forward before you managed to respond."
+    },
+    "tips": {
+      "th": "ระวังความต่างระหว่าง /θ/ กับ /r/ ใน 'thread' (/θrɛd/) และเชื่อม 'moved on' เป็น /muːvdɒn/",
+      "en": "Transition smoothly from /θ/ to /r/ in 'thread' and link the /d/ of 'moved' into 'on'."
+    }
+  },
+  {
+    "id": "b2-010",
+    "level": "B2",
+    "category": "Daily Life",
+    "text": "It completely slipped my mind that the landlord was stopping by this afternoon.",
+    "ipa": "/ɪt kəmˈpliːtli slɪpt maɪ maɪnd ðæt ðə ˈlændlɔːrd wəz ˈstɑːpɪŋ baɪ ðɪs ˌæftərˈnuːn/",
+    "linkedText": "It completely slip-my mind that the landlor'was stopping by this-afternoon.",
+    "focusTags": ["final-consonants", "stress-intonation", "reductions"],
+    "translations": {
+      "th": "ฉันลืมสนิทเลยว่าเจ้าของบ้านเช่าจะแวะมาช่วงบ่ายวันนี้",
+      "en": "Confessing you completely forgot about a scheduled visit from the landlord."
+    },
+    "tips": {
+      "th": "ในคำว่า 'slipped' เสียง /t/ มักเบาลงเมื่อตามด้วย 'my' และลดรูป 'was' เป็น /wəz/ เพื่อคุมจังหวะประโยค",
+      "en": "Keep 'slipped' crisp without adding an extra vowel and reduce 'was' to /wəz/."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดลืมเรื่องอะไร?", "en": "What did the speaker forget?" },
+      "options": [
+        { "id": "a", "text": { "th": "เจ้าของบ้านเช่าจะแวะมาตอนบ่าย", "en": "That the landlord was visiting this afternoon" } },
+        { "id": "b", "text": { "th": "ลืมจ่ายค่าไฟประจำเดือน", "en": "Paying the monthly electricity bill" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-011",
+    "level": "B2",
+    "category": "Daily Life",
+    "text": "We might as well leave twenty minutes early in case the bridge is backed up.",
+    "ipa": "/wiː maɪt æz wɛl liːv ˈtwɛnti ˈmɪnɪts ˈɜːrli ɪn keɪs ðə brɪdʒ ɪz bækt ʌp/",
+    "linkedText": "We migh-tas well leave twenty minute-searly in case the bri-jis back-tup.",
+    "focusTags": ["linking-sounds", "v-w-sound", "stress-intonation"],
+    "translations": {
+      "th": "เราออกเร็วกว่าเดิมสักยี่สิบนาทีเลยดีกว่า เผื่อรถติดตรงสะพาน",
+      "en": "Suggesting leaving early as a precaution against bridge traffic."
+    },
+    "tips": {
+      "th": "วลี 'might as well' เชื่อมไหลเป็น /maɪtəzwɛl/ และระวังเสียง /v/ ใน 'leave' ไม่ให้กลายเป็นเสียง /f/ หรือ /w/",
+      "en": "Flow smoothly through 'might as well' and vibrate your lower lip cleanly on the /v/ in 'leave'."
+    }
+  },
+  {
+    "id": "b2-012",
+    "level": "B2",
+    "category": "Food & Cafe",
+    "text": "Could I swap the fries for a side salad, and go easy on the dressing?",
+    "ipa": "/kʊd aɪ swɑːp ðə fraɪz fɔːr ə saɪd ˈsæləd ænd ɡoʊ ˈiːzi ɒn ðə ˈdrɛsɪŋ/",
+    "linkedText": "Cou-dI swap the fries for-a side salad, an'go easy on the dressing?",
+    "focusTags": ["linking-sounds", "r-l-sound", "reductions"],
+    "translations": {
+      "th": "ขอเปลี่ยนจากเฟรนช์ฟรายส์เป็นสลัดจานเล็กแทนได้ไหมคะ แล้วขอน้ำสลัดน้อยหน่อย",
+      "en": "Politely asking to substitute a side dish and use less dressing."
+    },
+    "tips": {
+      "th": "เชื่อม 'Could I' เป็น /kʊ.daɪ/ และ 'for a' เป็น /fɔːrə/ พร้อมแยกเสียง /r/ ใน 'fries' กับ /l/ ใน 'salad' ให้ชัด",
+      "en": "Link 'Could I' (/kʊdaɪ/) and 'for a' (/fɔːrə/), keeping /r/ in 'fries' distinct from /l/ in 'salad'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดสั่งอาหารเพิ่มเติมหรือปรับเปลี่ยนอย่างไร?", "en": "What change does the speaker request for their order?" },
+      "options": [
+        { "id": "a", "text": { "th": "เปลี่ยนเป็นสลัดและใส่น้ำสลัดน้อยลง", "en": "A side salad instead of fries, with light dressing" } },
+        { "id": "b", "text": { "th": "เพิ่มเฟรนช์ฟรายส์และขอน้ำสลัดแยก", "en": "Extra fries with dressing on the side" } },
+        { "id": "c", "text": { "th": "เปลี่ยนเป็นซุปประจำวัน", "en": "Switching to the soup of the day" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-013",
+    "level": "B2",
+    "category": "Food & Cafe",
+    "text": "This roast has a slightly smoky aftertaste, which pairs surprisingly well with oat milk.",
+    "ipa": "/ðɪs roʊst hæz ə ˈslaɪtli ˈsmoʊki ˈæftərteɪst wɪtʃ pɛrz sərˈpraɪzɪŋli wɛl wɪð oʊt mɪlk/",
+    "linkedText": "This roast ha-za slightly smoky aftertaste, which pairs surprisingly well wi-thoat milk.",
+    "focusTags": ["r-l-sound", "v-w-sound", "linking-sounds"],
+    "translations": {
+      "th": "กาแฟคั่วตัวนี้มีรสติดปลายลิ้นแบบกลิ่นรมควันนิดๆ ซึ่งเข้ากับนมโอ๊ตได้อย่างไม่น่าเชื่อ",
+      "en": "Describing how a smoky coffee roast complements oat milk unexpectedly well."
+    },
+    "tips": {
+      "th": "แยกเสียง /r/ ใน 'roast' และ /l/ ใน 'slightly' ให้ต่างกันชัดเจน และเชื่อม 'with oat' ด้วยเสียง /ð/",
+      "en": "Contrast /r/ in 'roast' with /l/ in 'slightly', and link 'with oat' smoothly across /ð/."
+    }
+  },
+  {
+    "id": "b2-014",
+    "level": "B2",
+    "category": "Food & Cafe",
+    "text": "We waited forty minutes for a table, only to find out the kitchen had run out of ramen.",
+    "ipa": "/wiː ˈweɪtɪd ˈfɔːrti ˈmɪnɪts fɔːr ə ˈteɪbəl ˈoʊnli tə faɪnd aʊt ðə ˈkɪtʃən hæd rʌn aʊt əv ˈrɑːmən/",
+    "linkedText": "We waited forty minutes for-a table, only t'fin-dout the kitchen had ru-nou-tov ramen.",
+    "focusTags": ["linking-sounds", "reductions", "r-l-sound"],
+    "translations": {
+      "th": "เรารอโต๊ะตั้งสี่สิบนาที แต่พอถึงคิวกลับรู้ว่าครัวทำราเมนหมดแล้ว",
+      "en": "Expressing mild frustration after waiting only to learn the signature dish sold out."
+    },
+    "tips": {
+      "th": "กลุ่มกริยาวลี 'find out' และ 'run out of' เชื่อมเสียงต่อเนื่องเป็น /faɪn.daʊt/ และ /rʌ.naʊ.təv/",
+      "en": "Link the phrasal verbs 'find out' and 'run out of' into smooth continuous syllables."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "เกิดอะไรขึ้นหลังจากรอโต๊ะ 40 นาที?", "en": "What happened after they waited forty minutes for a table?" },
+      "options": [
+        { "id": "a", "text": { "th": "ราเมนที่ร้านหมดแล้ว", "en": "The kitchen had run out of ramen" } },
+        { "id": "b", "text": { "th": "ร้านปิดบริการก่อนเวลา", "en": "The restaurant closed early" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-015",
+    "level": "B2",
+    "category": "Food & Cafe",
+    "text": "I'm trying to cut back on caffeine after noon so it doesn't throw off my sleep.",
+    "ipa": "/aɪm ˈtraɪɪŋ tə kʌt bæk ɒn kæˈfiːn ˈæftər nuːn soʊ ɪt ˈdʌznt θroʊ ɔːf maɪ sliːp/",
+    "linkedText": "I'm trying t'cut ba-kon caffei-nafter noon so-it doesn'throw-off my sleep.",
+    "focusTags": ["reductions", "th-sound", "stress-intonation"],
+    "translations": {
+      "th": "ฉันพยายามลดคาเฟอีนหลังเที่ยงอยู่ จะได้ไม่ไปรบกวนการนอน",
+      "en": "Explaining a habit of limiting afternoon caffeine to protect sleep quality."
+    },
+    "tips": {
+      "th": "เน้นคำว่า 'cut back' และ 'throw off' ซึ่งเป็นหัวใจของความหมาย พร้อมออกเสียง /θr/ ใน 'throw' ให้ชัด",
+      "en": "Stress the phrasal verbs 'cut back' and 'throw off', and keep the /θr/ cluster in 'throw' crisp."
+    }
+  },
+  {
+    "id": "b2-016",
+    "level": "B2",
+    "category": "Food & Cafe",
+    "text": "Don't bother heating up the leftovers; they're actually pretty good straight out of the fridge.",
+    "ipa": "/doʊnt ˈbɑːðər ˈhiːtɪŋ ʌp ðə ˈlɛftoʊvərz ðɛr ˈæktʃuəli ˈprɪti ɡʊd streɪt aʊt əv ðə frɪdʒ/",
+    "linkedText": "Don't bother heating-up the leftovers; they're actually pretty good straigh-tou-tov the fridge.",
+    "focusTags": ["th-sound", "linking-sounds", "consonant-clusters"],
+    "translations": {
+      "th": "ไม่ต้องเสียเวลาอุ่นของที่เหลือหรอก กินเย็นๆ จากตู้เย็นเลยก็อร่อยดีนะ",
+      "en": "Reassuring someone not to reheat leftover food because it tastes fine cold."
+    },
+    "tips": {
+      "th": "ออกเสียง /ð/ สั่นใน 'bother' และเชื่อม 'straight out of' เป็น /streɪ.taʊ.təv/ โดยรักษาเสียง /fr/ ใน 'fridge'",
+      "en": "Voice the /ð/ in 'bother', link 'straight out of', and release the final /dʒ/ in 'fridge'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดแนะนำให้ทำอย่างไรกับอาหารที่เหลือ?", "en": "What does the speaker suggest doing with the leftovers?" },
+      "options": [
+        { "id": "a", "text": { "th": "กินได้เลยโดยไม่ต้องอุ่น", "en": "Eating them cold without reheating" } },
+        { "id": "b", "text": { "th": "ทิ้งไปเพราะเสียแล้ว", "en": "Throwing them away" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-017",
+    "level": "B2",
+    "category": "Travel",
+    "text": "Our connecting flight got pushed back an hour, which left us scrambling across the terminal.",
+    "ipa": "/ˈaʊər kəˈnɛktɪŋ flaɪt ɡɑːt pʊʃt bæk ən ˈaʊər wɪtʃ lɛft ʌs ˈskræmblɪŋ əˈkrɔːs ðə ˈtɜːrmɪnəl/",
+    "linkedText": "Our connecting fligh-got push-ba-kan hour, which lef-tus scrambling across the terminal.",
+    "focusTags": ["final-consonants", "linking-sounds", "consonant-clusters"],
+    "translations": {
+      "th": "เที่ยวบินต่อเครื่องของเราดีเลย์ไปหนึ่งชั่วโมง เลยต้องรีบวิ่งวุ่นข้ามอาคารผู้โดยสารกันใหญ่",
+      "en": "Recounting a flight delay that forced a rushed transfer across the airport."
+    },
+    "tips": {
+      "th": "ใน 'pushed back' ออกเสียง /t/ ท้ายคำ 'pushed' เชื่อมเบาๆ กับ 'back' และฝึกกลุ่มเสียง /skr/ ใน 'scrambling'",
+      "en": "Pronounce 'pushed' with a crisp /t/ before 'back', and articulate the /skr/ cluster in 'scrambling'."
+    }
+  },
+  {
+    "id": "b2-018",
+    "level": "B2",
+    "category": "Travel",
+    "text": "It pays to book the window seat early if you want a decent view of the coastline.",
+    "ipa": "/ɪt peɪz tə bʊk ðə ˈwɪndoʊ siːt ˈɜːrli ɪf juː wɑːnt ə ˈdiːsənt vjuː əv ðə ˈkoʊstlaɪn/",
+    "linkedText": "It pays t'book the window sea-tearly if you wan-ta decent view-ov the coastline.",
+    "focusTags": ["v-w-sound", "reductions", "linking-sounds"],
+    "translations": {
+      "th": "การจองที่นั่งริมหน้าต่างล่วงหน้ามันคุ้มนะ ถ้าอยากเห็นวิวแนวชายฝั่งสวยๆ",
+      "en": "Advising reserving a window seat ahead of time for scenic coastal views."
+    },
+    "tips": {
+      "th": "แยกเสียง /w/ ใน 'window' และ 'want' ออกจากเสียง /v/ ใน 'view' โดย 'view' ต้องแตะฟันบนกับริมฝีปากล่าง",
+      "en": "Distinguish rounded /w/ in 'window' and 'want' from labiodental /v/ in 'view'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ทำไมผู้พูดถึงแนะนำให้จองที่นั่งริมหน้าต่างล่วงหน้า?", "en": "Why does the speaker recommend booking a window seat early?" },
+      "options": [
+        { "id": "a", "text": { "th": "เพื่อจะได้เห็นวิวชายฝั่งสวยๆ", "en": "To get a good view of the coastline" } },
+        { "id": "b", "text": { "th": "เพราะมีพื้นที่วางขามากกว่า", "en": "Because it has extra legroom" } },
+        { "id": "c", "text": { "th": "เพื่อจะได้ลงจากเครื่องเป็นคนแรก", "en": "To get off the plane first" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-019",
+    "level": "B2",
+    "category": "Travel",
+    "text": "Instead of sticking to the main tourist drag, we wandered through a quiet neighborhood.",
+    "ipa": "/ɪnˈstɛd əv ˈstɪkɪŋ tə ðə meɪn ˈtʊrɪst dræɡ wiː ˈwɑːndərd θruː ə ˈkwaɪət ˈneɪbərhʊd/",
+    "linkedText": "Instea-dov sticking t'the main tourist drag, we wandered through-a quiet neighborhood.",
+    "focusTags": ["th-sound", "v-w-sound", "r-l-sound"],
+    "translations": {
+      "th": "แทนที่จะเดินตามถนนท่องเที่ยวสายหลัก พวกเราเลยเดินลัดเลาะเข้าไปในย่านที่อยู่อาศัยเงียบๆ แทน",
+      "en": "Describing choosing a peaceful local area over a crowded tourist street."
+    },
+    "tips": {
+      "th": "เชื่อม 'Instead of' เป็น /ɪnˈstɛdəv/ และระวังเสียง /w/ ใน 'wandered' กับ 'quiet' (/kw/) ให้ปากกลมชัด",
+      "en": "Link 'Instead of' (/ɪnˈstɛdəv/) and round your lips cleanly on /w/ in 'wandered' and 'quiet'."
+    }
+  },
+  {
+    "id": "b2-020",
+    "level": "B2",
+    "category": "Travel",
+    "text": "Make sure your passport has at least six months left on it before checking in.",
+    "ipa": "/meɪk ʃʊr jʊr ˈpæspɔːrt hæz æt liːst sɪks mʌnθs lɛft ɒn ɪt bɪˈfɔːr ˈtʃɛkɪŋ ɪn/",
+    "linkedText": "Make sure yer passpor-tha-zat least six months lef-ton-it before checking-in.",
+    "focusTags": ["th-sound", "consonant-clusters", "linking-sounds"],
+    "translations": {
+      "th": "เช็กให้ดีว่าพาสปอร์ตของคุณเหลืออายุอย่างน้อยหกเดือนก่อนไปเช็กอินนะ",
+      "en": "Reminding travelers to verify six months of passport validity before check-in."
+    },
+    "tips": {
+      "th": "ฝึกกลุ่มเสียงท้ายคำใน 'months' (/nθs/) โดยไม่ต้องใส่ออกเสียงสระแทรก และเชื่อม 'left on it' ต่อเนื่องกัน",
+      "en": "Practice the /nθs/ cluster in 'months' without inserting a vowel, and link 'left on it'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ต้องตรวจสอบอะไรในพาสปอร์ตก่อนเช็กอิน?", "en": "What should you check on your passport before checking in?" },
+      "options": [
+        { "id": "a", "text": { "th": "อายุคงเหลืออย่างน้อยหกเดือน", "en": "That it has at least six months of validity left" } },
+        { "id": "b", "text": { "th": "หน้าว่างสำหรับตราประทับสามหน้า", "en": "Three blank pages for stamps" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-021",
+    "level": "B2",
+    "category": "Travel",
+    "text": "The train was packed to capacity, yet the conductor still managed to squeeze everyone in.",
+    "ipa": "/ðə treɪn wəz pækt tə kəˈpæsəti jɛt ðə kənˈdʌktər stɪl ˈmænɪdʒd tə skwiːz ˈɛvriwʌn ɪn/",
+    "linkedText": "The train was pac-t'capacity, yet the conductor still manage-t'squee-zeveryon-in.",
+    "focusTags": ["final-consonants", "consonant-clusters", "stress-intonation"],
+    "translations": {
+      "th": "รถไฟแน่นจนแทบไม่มีที่ยืนแล้ว แต่เจ้าหน้าที่ก็ยังช่วยจัดสรรให้ทุกคนเบียดขึ้นไปได้",
+      "en": "Describing how a train conductor fit all passengers aboard despite overcrowding."
+    },
+    "tips": {
+      "th": "คำว่า 'squeeze' มีพยัญชนะควบกล้ำ /skw/ ที่ต้องห่อปากในจังหวะท้าย และเน้นพยางค์กลางของ 'capacity'",
+      "en": "Articulate the /skw/ onset in 'squeeze' and place clear stress on the second syllable of 'capacity'."
+    }
+  },
+  {
+    "id": "b2-022",
+    "level": "B2",
+    "category": "Social",
+    "text": "We really hit it off at the conference and ended up chatting for hours.",
+    "ipa": "/wiː ˈrɪəli hɪt ɪt ɔːf æt ðə ˈkɑːnfərəns ænd ˈɛndɪd ʌp ˈtʃætɪŋ fɔːr ˈaʊərz/",
+    "linkedText": "We really hi-ti-toff at the conference an'ende-dup chatting for-hours.",
+    "focusTags": ["linking-sounds", "reductions", "r-l-sound"],
+    "translations": {
+      "th": "เราคุยกันถูกคอมากตอนเจอกันที่งานสัมมนา จนลงเอยด้วยการคุยยาวเป็นชั่วโมงๆ",
+      "en": "Saying you immediately clicked with someone and had a long conversation."
+    },
+    "tips": {
+      "th": "สำนวน 'hit it off' เชื่อมเป็น /hɪ.dɪ.dɔːf/ ด้วยเสียง flap t เบาๆ และ 'ended up' เชื่อมเป็น /ˈɛndɪdʌp/",
+      "en": "Link 'hit it off' with light flapped /t/ sounds and connect 'ended up' smoothly."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ความสัมพันธ์ของทั้งสองคนในงานสัมมนาเป็นอย่างไร?", "en": "How did the conversation at the conference go?" },
+      "options": [
+        { "id": "a", "text": { "th": "เข้ากันได้ดีมากและคุยกันนาน", "en": "They got along immediately and talked for hours" } },
+        { "id": "b", "text": { "th": "ต่างคนต่างรีบแยกย้ายกลับ", "en": "They left right after introducing themselves" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-023",
+    "level": "B2",
+    "category": "Social",
+    "text": "I didn't mean to put you on the spot—feel free to think it over first.",
+    "ipa": "/aɪ ˈdɪdnt miːn tə pʊt juː ɒn ðə spɑːt fiːl friː tə θɪŋk ɪt ˈoʊvər fɜːrst/",
+    "linkedText": "I didn't mean t'pu-tchou on the spot—feel free t'thin-ki-tover first.",
+    "focusTags": ["reductions", "linking-sounds", "th-sound"],
+    "translations": {
+      "th": "ฉันไม่ได้ตั้งใจจะกดดันให้ตอบทันทีนะ ลองกลับไปคิดดูก่อนได้เลยตามสบาย",
+      "en": "Apologizing for catching someone off guard and giving them time to decide."
+    },
+    "tips": {
+      "th": "เชื่อม 'put you' เป็น /ˈpʊtʃə/ และ 'think it over' เป็น /ˈθɪŋ.kɪ.ˈtoʊvər/ พร้อมออกเสียง /θ/ ใน 'think' ให้ชัด",
+      "en": "Blend 'put you' into /ˈpʊtʃə/, link 'think it over', and keep /θ/ clear in 'think'."
+    }
+  },
+  {
+    "id": "b2-024",
+    "level": "B2",
+    "category": "Social",
+    "text": "Even though we've drifted apart a bit, we always pick up right where we left off.",
+    "ipa": "/ˈiːvən ðoʊ wiːv ˈdrɪftɪd əˈpɑːrt ə bɪt wiː ˈɔːlweɪz pɪk ʌp raɪt wɛr wiː lɛft ɔːf/",
+    "linkedText": "Even though we've drifte-dapar-t'bit, we always pi-kup right where we lef-toff.",
+    "focusTags": ["linking-sounds", "th-sound", "v-w-sound"],
+    "translations": {
+      "th": "ถึงแม้ช่วงหลังเราไม่ค่อยได้เจอกัน แต่พอได้คุยกันเมื่อไรก็ต่อติดเหมือนเดิมทุกที",
+      "en": "Describing a friendship that feels effortless even after time apart."
+    },
+    "tips": {
+      "th": "สังเกตการเชื่อม 'pick up' (/pɪkʌp/) และ 'left off' (/lɛftɔːf/) รวมถึงเสียง /v/ ใน 'even' กับ 'we've'",
+      "en": "Link 'pick up' and 'left off', and keep /v/ voiced in 'even' and 'we've' without shifting to /w/."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ประโยคนี้บอกอะไรเกี่ยวกับความสัมพันธ์ของเพื่อนคู่นี้?", "en": "What does this say about their friendship?" },
+      "options": [
+        { "id": "a", "text": { "th": "ต่อติดกันได้ทันทีแม้ห่างหายไปนาน", "en": "They reconnect effortlessly whenever they meet" } },
+        { "id": "b", "text": { "th": "ทะเลาะกันบ่อยเมื่อกลับมาคุยกัน", "en": "They argue whenever they catch up" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-025",
+    "level": "B2",
+    "category": "Social",
+    "text": "She has a knack for smoothing over awkward silences before anyone notices.",
+    "ipa": "/ʃiː hæz ə næk fɔːr ˈsmuːðɪŋ ˈoʊvər ˈɔːkwərd ˈsaɪlənsɪz bɪˈfɔːr ˈɛniwʌn ˈnoʊtɪsɪz/",
+    "linkedText": "She ha-za knack fer smoothing-over awkward silences before-anyone notices.",
+    "focusTags": ["th-sound", "stress-intonation", "final-consonants"],
+    "translations": {
+      "th": "เธอเก่งเรื่องการคลี่คลายความเงียบที่น่าอึดอัดได้ก่อนที่ใครจะทันสังเกตเสียอีก",
+      "en": "Praising someone's natural talent for easing tense or awkward social moments."
+    },
+    "tips": {
+      "th": "ตัว 'k' ใน 'knack' ไม่ออกเสียง (/næk/) ส่วน 'smoothing' ใช้เสียง /ð/ สั่น และออกเสียงลงท้าย /-ɪz/ ใน 'silences' กับ 'notices'",
+      "en": "Keep the 'k' silent in 'knack', voice /ð/ in 'smoothing', and pronounce the /-ɪz/ plural/verb endings clearly."
+    }
+  },
+  {
+    "id": "b2-026",
+    "level": "B2",
+    "category": "Social",
+    "text": "Honestly, I'd rather catch up over coffee than squeeze into a noisy bar.",
+    "ipa": "/ˈɑːnɪstli aɪd ˈræðər kætʃ ʌp ˈoʊvər ˈkɔːfi ðæn skwiːz ˈɪntuː ə ˈnɔɪzi bɑːr/",
+    "linkedText": "Honestly, I'd rather ca-tchup over coffee than squee-zinto a noisy bar.",
+    "focusTags": ["th-sound", "linking-sounds", "stress-intonation"],
+    "translations": {
+      "th": "เอาจริงๆ ฉันอยากนั่งจิบกาแฟคุยอัปเดตชีวิตกันมากกว่าไปเบียดในบาร์เสียงดังนะ",
+      "en": "Expressing a preference for a quiet coffee catch-up over a crowded bar."
+    },
+    "tips": {
+      "th": "'Honestly' ไม่ออกเสียง 'h' (/ˈɑːnɪstli/) และเชื่อม 'catch up' (/kætʃʌp/) โดยเน้นคำเปรียบเทียบ 'coffee' กับ 'bar'",
+      "en": "Drop the silent 'h' in 'Honestly', link 'catch up', and contrast 'coffee' with 'noisy bar'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดอยากนัดเจอกันที่ไหนมากกว่า?", "en": "Where would the speaker prefer to meet?" },
+      "options": [
+        { "id": "a", "text": { "th": "ร้านกาแฟที่คุยกันสบายๆ", "en": "Over coffee in a quieter setting" } },
+        { "id": "b", "text": { "th": "บาร์ที่คนเยอะและเสียงดัง", "en": "A crowded, noisy bar" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-027",
+    "level": "B2",
+    "category": "Shopping",
+    "text": "It looks like a bargain on paper, yet once you factor in shipping, it's barely cheaper.",
+    "ipa": "/ɪt lʊks laɪk ə ˈbɑːrɡən ɒn ˈpeɪpər jɛt wʌns juː ˈfæktər ɪn ˈʃɪpɪŋ ɪts ˈbɛrli ˈtʃiːpər/",
+    "linkedText": "It looks li-ka bargain-on paper, yet once you factor-in shipping, it's barely cheaper.",
+    "focusTags": ["stress-intonation", "linking-sounds", "r-l-sound"],
+    "translations": {
+      "th": "ดูเผินๆ เหมือนจะถูกคุ้มมาก แต่พอรวมค่าส่งเข้าไปแล้วก็แทบไม่ต่างจากราคาปกติเลย",
+      "en": "Pointing out that a deal loses its advantage once shipping fees are included."
+    },
+    "tips": {
+      "th": "ออกเสียงท้าย /r/ ใน 'factor' เชื่อมเข้า 'in' เป็น /ˈfæktərɪn/ และแยกเสียง /r/ กับ /l/ ใน 'barely' (/ˈbɛrli/)",
+      "en": "Link the /r/ of 'factor' into 'in', and transition cleanly from /r/ to /l/ in 'barely'."
+    }
+  },
+  {
+    "id": "b2-028",
+    "level": "B2",
+    "category": "Shopping",
+    "text": "Do you happen to carry this jacket in a slightly darker shade of navy?",
+    "ipa": "/duː juː ˈhæpən tə ˈkɛri ðɪs ˈdʒækɪt ɪn ə ˈslaɪtli ˈdɑːrkər ʃeɪd əv ˈneɪvi/",
+    "linkedText": "D'you happen t'carry this jacke-tin-a slightly darker sha-dov navy?",
+    "focusTags": ["reductions", "linking-sounds", "v-w-sound"],
+    "translations": {
+      "th": "ไม่ทราบว่าทางร้านมีแจ็กเก็ตรุ่นนี้เป็นสีกรมท่าที่เข้มกว่านี้อีกนิดไหมคะ",
+      "en": "Politely asking a store clerk if an item is available in a darker navy color."
+    },
+    "tips": {
+      "th": "ลดรูป 'Do you' เป็น /dʒə/ หรือ /dəjə/ และเชื่อม 'jacket in a' ให้ลื่นไหลโดยไม่สะดุดเสียง /t/",
+      "en": "Soften 'Do you' in casual speech and link 'jacket in a' without pausing after 'jacket'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ลูกค้ากำลังมองหาอะไรจากพนักงาน?", "en": "What is the shopper asking the clerk for?" },
+      "options": [
+        { "id": "a", "text": { "th": "แจ็กเก็ตสีกรมท่าที่เข้มกว่านี้", "en": "The same jacket in a darker navy shade" } },
+        { "id": "b", "text": { "th": "ส่วนลดสำหรับสินค้ามีตำหนิ", "en": "A discount on a damaged item" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-029",
+    "level": "B2",
+    "category": "Shopping",
+    "text": "Hold onto the receipt in case the fabric shrinks after the first wash.",
+    "ipa": "/hoʊld ˈɔːntuː ðə rɪˈsiːt ɪn keɪs ðə ˈfæbrɪk ʃrɪŋks ˈæftər ðə fɜːrst wɑːʃ/",
+    "linkedText": "Hol-dont'the receipt in case the fabric shrinks after the first wash.",
+    "focusTags": ["consonant-clusters", "final-consonants", "v-w-sound"],
+    "translations": {
+      "th": "เก็บใบเสร็จไว้ด้วยนะ เผื่อซักครั้งแรกแล้วผ้าหด",
+      "en": "Advising someone to keep the receipt in case the garment shrinks when washed."
+    },
+    "tips": {
+      "th": "ตัว 'p' ใน 'receipt' ไม่ออกเสียง (/rɪˈsiːt/) และฝึกกลุ่มเสียงควบกล้ำ /ʃr/ และ /ŋks/ ใน 'shrinks'",
+      "en": "Keep the 'p' silent in 'receipt' and articulate both /ʃr/ and /ŋks/ cleanly in 'shrinks'."
+    }
+  },
+  {
+    "id": "b2-030",
+    "level": "B2",
+    "category": "Shopping",
+    "text": "I'm torn between paying extra for durability and grabbing a cheaper temporary fix.",
+    "ipa": "/aɪm tɔːrn bɪˈtwiːn ˈpeɪɪŋ ˈɛkstrə fɔːr ˌdʊrəˈbɪləti ænd ˈɡræbɪŋ ə ˈtʃiːpər ˈtɛmpəreri fɪks/",
+    "linkedText": "I'm torn between paying extra fer durability an'grabbing-a cheaper temporary fix.",
+    "focusTags": ["stress-intonation", "reductions", "r-l-sound"],
+    "translations": {
+      "th": "ฉันยังลังเลอยู่ระหว่างยอมจ่ายแพงขึ้นเพื่อของทนทาน กับซื้อของถูกใช้แก้ขัดไปก่อน",
+      "en": "Weighing a long-lasting investment against a low-cost short-term purchase."
+    },
+    "tips": {
+      "th": "เน้นคำคู่ตรงข้าม 'durability' และ 'temporary' เพื่อสื่อความหมายการตัดสินใจ และลดรูป 'for' เป็น /fər/",
+      "en": "Contrast 'durability' with 'temporary' using clear word stress, and reduce 'for' to /fər/."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดกำลังลังเลเรื่องอะไร?", "en": "What dilemma is the speaker weighing?" },
+      "options": [
+        { "id": "a", "text": { "th": "ซื้อของทนทานราคาสูงหรือซื้อของถูกใช้ชั่วคราว", "en": "Paying more for durability vs. buying a cheaper temporary option" } },
+        { "id": "b", "text": { "th": "จ่ายด้วยเงินสดหรือบัตรเครดิต", "en": "Paying with cash or a credit card" } },
+        { "id": "c", "text": { "th": "สั่งซื้อออนไลน์หรือไปรับที่ร้าน", "en": "Ordering online or picking up in store" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-031",
+    "level": "B2",
+    "category": "Shopping",
+    "text": "Their return policy is surprisingly lenient as long as the tags are still attached.",
+    "ipa": "/ðɛr rɪˈtɜːrn ˈpɑːləsi ɪz sərˈpraɪzɪŋli ˈliːniənt æz lɔːŋ æz ðə tæɡz ɑːr stɪl əˈtætʃt/",
+    "linkedText": "Their return policy's surprisingly lenient as long-as the tag-zer still-attached.",
+    "focusTags": ["final-consonants", "linking-sounds", "r-l-sound"],
+    "translations": {
+      "th": "นโยบายการคืนสินค้าของร้านนี้ยืดหยุ่นกว่าที่คิดมาก ตราบใดที่ป้ายราคายังติดอยู่ครบ",
+      "en": "Noting that a store allows easy returns provided the original tags remain on."
+    },
+    "tips": {
+      "th": "ออกเสียงลงท้าย /-tʃt/ ใน 'attached' ให้คมชัด และเชื่อม 'as long as' ต่อเนื่องด้วยเสียง /z/",
+      "en": "End 'attached' with a crisp /tʃt/ cluster and link 'as long as' smoothly."
+    }
+  },
+  {
+    "id": "b2-032",
+    "level": "B2",
+    "category": "Health",
+    "text": "My shoulder's been acting up ever since I slept in an awkward position last week.",
+    "ipa": "/maɪ ˈʃoʊldərz bɪn ˈæktɪŋ ʌp ˈɛvər sɪns aɪ slɛpt ɪn ən ˈɔːkwərd pəˈzɪʃən læst wiːk/",
+    "linkedText": "My shoulder's bi-nacting-up ever since-I slep-tin-an awkward position last week.",
+    "focusTags": ["linking-sounds", "final-consonants", "v-w-sound"],
+    "translations": {
+      "th": "ไหล่ฉันปวดแปลบๆ มาตลอดตั้งแต่เผลอนอนผิดท่าเมื่อสัปดาห์ก่อน",
+      "en": "Explaining recurring shoulder pain caused by sleeping awkwardly."
+    },
+    "tips": {
+      "th": "สำนวน 'acting up' เชื่อมเป็น /ˈæktɪŋʌp/ และระวังเสียงควบกล้ำท้ายคำใน 'slept' (/pt/) ก่อนเชื่อมเข้า 'in'",
+      "en": "Link 'acting up' and 'slept in an', keeping the /p/ and /t/ in 'slept' distinct."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "อาการปวดไหล่เริ่มเกิดขึ้นตั้งแต่เมื่อไร?", "en": "When did the speaker's shoulder start bothering them?" },
+      "options": [
+        { "id": "a", "text": { "th": "ตั้งแต่นอนผิดท่าเมื่อสัปดาห์ที่แล้ว", "en": "Since sleeping in an awkward position last week" } },
+        { "id": "b", "text": { "th": "หลังจากยกของหนักเมื่อเช้านี้", "en": "After lifting heavy boxes this morning" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-033",
+    "level": "B2",
+    "category": "Health",
+    "text": "The doctor advised me to ease back into running rather than pushing through the soreness.",
+    "ipa": "/ðə ˈdɑːktər ədˈvaɪzd miː tuː iːz bæk ˈɪntuː ˈrʌnɪŋ ˈræðər ðæn ˈpʊʃɪŋ θruː ðə ˈsɔːrnəs/",
+    "linkedText": "The doctor-advised me t'ease back into running rather than pushing through the soreness.",
+    "focusTags": ["th-sound", "v-w-sound", "r-l-sound"],
+    "translations": {
+      "th": "คุณหมอแนะนำให้ค่อยๆ กลับมาวิ่งทีละน้อย แทนที่จะฝืนวิ่งทั้งที่ยังปวดเมื่อยอยู่",
+      "en": "Sharing medical advice to resume running gradually instead of ignoring pain."
+    },
+    "tips": {
+      "th": "แยกเสียง /ð/ ใน 'rather' กับ 'than' และ /θ/ ใน 'through' ให้ชัด รวมถึงเสียง /v/ ใน 'advised'",
+      "en": "Contrast voiced /ð/ in 'rather than' with voiceless /θ/ in 'through', and keep /v/ voiced in 'advised'."
+    }
+  },
+  {
+    "id": "b2-034",
+    "level": "B2",
+    "category": "Health",
+    "text": "Staying hydrated makes a noticeable difference in how quickly I bounce back from fatigue.",
+    "ipa": "/ˈsteɪɪŋ ˈhaɪdreɪtɪd meɪks ə ˈnoʊtɪsəbəl ˈdɪfərəns ɪn haʊ ˈkwɪkli aɪ baʊns bæk frʌm fəˈtiːɡ/",
+    "linkedText": "Staying hydrated make-sa noticeable difference-in how quickly I bounce back fr'm fatigue.",
+    "focusTags": ["stress-intonation", "reductions", "final-consonants"],
+    "translations": {
+      "th": "การดื่มน้ำให้เพียงพอช่วยให้ฉันฟื้นตัวจากความเหนื่อยล้าได้เร็วขึ้นอย่างเห็นได้ชัด",
+      "en": "Noting that proper hydration speeds up recovery from tiredness."
+    },
+    "tips": {
+      "th": "เน้นพยางค์แรกใน 'hydrated' (/ˈhaɪdreɪtɪd/) และพยางค์สองใน 'fatigue' (/fəˈtiːɡ/) พร้อมออกเสียง /ɡ/ ท้ายคำเบาๆ",
+      "en": "Stress the first syllable of 'hydrated' and the second syllable of 'fatigue'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "การดื่มน้ำให้เพียงพอช่วยผู้พูดเรื่องอะไร?", "en": "What benefit of staying hydrated does the speaker mention?" },
+      "options": [
+        { "id": "a", "text": { "th": "ฟื้นตัวจากความเหนื่อยล้าได้เร็วขึ้น", "en": "Recovering faster from fatigue" } },
+        { "id": "b", "text": { "th": "ช่วยลดอาการปวดศีรษะทันที", "en": "Curing headaches immediately" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-035",
+    "level": "B2",
+    "category": "Health",
+    "text": "I've been coming down with a scratchy throat, so I'm calling it an early night.",
+    "ipa": "/aɪv bɪn ˈkʌmɪŋ daʊn wɪð ə ˈskrætʃi θroʊt soʊ aɪm ˈkɔːlɪŋ ɪt ən ˈɜːrli naɪt/",
+    "linkedText": "I've been coming down wi-tha scratchy throat, so I'm calling-i-tan early night.",
+    "focusTags": ["consonant-clusters", "th-sound", "linking-sounds"],
+    "translations": {
+      "th": "ฉันเริ่มรู้สึกเจ็บคอเหมือนจะเป็นหวัดแล้ว คืนนี้เลยว่าจะรีบเข้านอนเร็วหน่อย",
+      "en": "Deciding to go to bed early because early cold symptoms are starting."
+    },
+    "tips": {
+      "th": "ฝึกกลุ่มเสียง /skr/ ใน 'scratchy' และ /θr/ ใน 'throat' แล้วเชื่อม 'calling it an' เป็น /ˈkɔː.lɪ.ŋɪ.tən/",
+      "en": "Practice the /skr/ cluster in 'scratchy' and /θr/ in 'throat', then link 'calling it an'."
+    }
+  },
+  {
+    "id": "b2-036",
+    "level": "B2",
+    "category": "Health",
+    "text": "Stretching for ten minutes before bed helps me wind down and clear my head.",
+    "ipa": "/ˈstrɛtʃɪŋ fɔːr tɛn ˈmɪnɪts bɪˈfɔːr bɛd hɛlps miː waɪnd daʊn ænd klɪr maɪ hɛd/",
+    "linkedText": "Stretching fer ten minutes before bed helps me win-down an'clear my head.",
+    "focusTags": ["consonant-clusters", "v-w-sound", "reductions"],
+    "translations": {
+      "th": "การยืดเหยียดสักสิบนาทีก่อนนอนช่วยให้ฉันผ่อนคลายและสมองโล่งขึ้นมาก",
+      "en": "Describing a brief bedtime stretching routine that helps relax both body and mind."
+    },
+    "tips": {
+      "th": "ออกเสียง /str/ ใน 'Stretching' ให้ชัด ส่วน 'wind down' ออกเสียง /waɪnd/ (ไม่ใช่วินด์) และเชื่อมเสียง /d/ ต่อเนื่องกัน",
+      "en": "Pronounce 'wind' as /waɪnd/ in 'wind down' and blend the shared /d/ smoothly into 'down'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดทำอะไรเป็นเวลา 10 นาทีก่อนนอน?", "en": "What does the speaker do for ten minutes before bed?" },
+      "options": [
+        { "id": "a", "text": { "th": "ยืดเหยียดร่างกายเพื่อผ่อนคลาย", "en": "Stretching to wind down and clear their head" } },
+        { "id": "b", "text": { "th": "จดบันทึกแผนงานวันพรุ่งนี้", "en": "Writing down tomorrow's schedule" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-037",
+    "level": "B2",
+    "category": "Tech & Media",
+    "text": "Ever since the latest update rolled out, the app has been draining my battery twice as fast.",
+    "ipa": "/ˈɛvər sɪns ðə ˈleɪtɪst ˈʌpdeɪt roʊld aʊt ði æp hæz bɪn ˈdreɪnɪŋ maɪ ˈbætəri twaɪs æz fæst/",
+    "linkedText": "Ever since the latest upda-troll-dout, th'app's been draining my battery twi-cas fast.",
+    "focusTags": ["linking-sounds", "v-w-sound", "stress-intonation"],
+    "translations": {
+      "th": "ตั้งแต่อัปเดตเวอร์ชันล่าสุดออกมา แอปนี้ก็กินแบตเร็วขึ้นเป็นสองเท่าเลย",
+      "en": "Complaining that a recent software update doubled battery consumption."
+    },
+    "tips": {
+      "th": "เชื่อม 'rolled out' เป็น /roʊl.daʊt/ และ 'twice as' เป็น /twaɪ.səz/ พร้อมแยกเสียง /v/ ใน 'Ever' จาก /w/ ใน 'twice'",
+      "en": "Link 'rolled out' and 'twice as', keeping /v/ in 'Ever' distinct from /w/ in 'twice'."
+    }
+  },
+  {
+    "id": "b2-038",
+    "level": "B2",
+    "category": "Tech & Media",
+    "text": "Before clicking any link, hover over the address to verify where it actually leads.",
+    "ipa": "/bɪˈfɔːr ˈklɪkɪŋ ˈɛni lɪŋk ˈhʌvər ˈoʊvər ði əˈdrɛs tə ˈvɛrəfaɪ wɛr ɪt ˈæktʃuəli liːdz/",
+    "linkedText": "Before clicking-any link, hover-over th'address t'verify where-i-tactually leads.",
+    "focusTags": ["v-w-sound", "linking-sounds", "r-l-sound"],
+    "translations": {
+      "th": "ก่อนจะคลิกลิงก์ไหน ให้เอาเมาส์ไปชี้ดูที่อยู่ปลายทางก่อนเพื่อตรวจให้แน่ใจว่ามันพาไปที่ไหน",
+      "en": "Advising users to preview a URL by hovering before clicking a link."
+    },
+    "tips": {
+      "th": "ฝึกสลับเสียง /v/ และ /w/ ต่อเนื่องใน 'hover over... verify where' โดยแตะฟันล่างสำหรับ /v/ และห่อปากสำหรับ /w/",
+      "en": "Practice switching cleanly between /v/ ('hover', 'verify') and /w/ ('where')."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "คำแนะนำด้านความปลอดภัยในประโยคนี้คืออะไร?", "en": "What safety habit does the speaker recommend?" },
+      "options": [
+        { "id": "a", "text": { "th": "เอาเมาส์ชี้ตรวจสอบลิงก์ก่อนคลิก", "en": "Hovering over the link address before clicking" } },
+        { "id": "b", "text": { "th": "เปลี่ยนรหัสผ่านทุกสัปดาห์", "en": "Changing passwords every week" } },
+        { "id": "c", "text": { "th": "ปิดการแจ้งเตือนทั้งหมด", "en": "Turning off all notifications" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-039",
+    "level": "B2",
+    "category": "Tech & Media",
+    "text": "That documentary raised some compelling questions, even though a few claims felt stretched.",
+    "ipa": "/ðæt ˌdɑːkjəˈmɛntəri reɪzd sʌm kəmˈpɛlɪŋ ˈkwɛstʃənz ˈiːvən ðoʊ ə fjuː kleɪmz fɛlt strɛtʃt/",
+    "linkedText": "That documentary raised some compelling questions, even though-a few claims felt stretched.",
+    "focusTags": ["consonant-clusters", "final-consonants", "stress-intonation"],
+    "translations": {
+      "th": "สารคดีเรื่องนั้นตั้งคำถามได้น่าสนใจมาก ถึงแม้ข้ออ้างบางอย่างจะดูเกินจริงไปหน่อยก็ตาม",
+      "en": "Giving a balanced review of a thought-provoking documentary with some exaggerated claims."
+    },
+    "tips": {
+      "th": "คำว่า 'stretched' มีเสียงควบกล้ำทั้งต้นและท้าย (/strɛtʃt/) ให้ออกเสียง /tʃt/ ปิดท้ายโดยไม่เพิ่มพยางค์",
+      "en": "Articulate both the /str/ onset and the crisp /-tʃt/ ending of 'stretched' in one syllable."
+    }
+  },
+  {
+    "id": "b2-040",
+    "level": "B2",
+    "category": "Tech & Media",
+    "text": "I had to mute half the group chats because my phone wouldn't stop buzzing all morning.",
+    "ipa": "/aɪ hæd tə mjuːt hæf ðə ɡruːp tʃæts bɪˈkɔːz maɪ foʊn ˈwʊdnt stɑːp ˈbʌzɪŋ ɔːl ˈmɔːrnɪŋ/",
+    "linkedText": "I had t'mute half the group chats b'cause my phone wouldn't stop buzzing-all morning.",
+    "focusTags": ["reductions", "final-consonants", "stress-intonation"],
+    "translations": {
+      "th": "ฉันต้องปิดเสียงแชตกลุ่มไปตั้งครึ่งหนึ่ง เพราะมือถือสั่นไม่หยุดเลยตลอดทั้งเช้า",
+      "en": "Explaining why you silenced several group chats due to constant morning notifications."
+    },
+    "tips": {
+      "th": "ตัว 'l' ใน 'half' ไม่ออกเสียง (/hæf/) และลดรูป 'to' กับ 'because' เพื่อรักษาจังหวะประโยคที่เป็นธรรมชาติ",
+      "en": "Keep the 'l' silent in 'half' (/hæf/) and reduce 'to' and 'because' to maintain natural rhythm."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ทำไมผู้พูดถึงปิดเสียงแชตกลุ่มหลายห้อง?", "en": "Why did the speaker mute half the group chats?" },
+      "options": [
+        { "id": "a", "text": { "th": "โทรศัพท์แจ้งเตือนสั่นไม่หยุดตลอดเช้า", "en": "Their phone kept buzzing nonstop all morning" } },
+        { "id": "b", "text": { "th": "แบตเตอรี่โทรศัพท์ใกล้หมด", "en": "Their phone battery was almost dead" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-041",
+    "level": "B2",
+    "category": "Tech & Media",
+    "text": "The algorithm keeps feeding me clips from hobbies I looked up once out of curiosity.",
+    "ipa": "/ði ˈælɡərɪðəm kiːps ˈfiːdɪŋ miː klɪps frʌm ˈhɑːbiz aɪ lʊkt ʌp wʌns aʊt əv ˌkjʊriˈɑːsəti/",
+    "linkedText": "Th'algorithm keeps feeding me clips fr'm hobbies-I look-tup once ou-tov curiosity.",
+    "focusTags": ["th-sound", "linking-sounds", "stress-intonation"],
+    "translations": {
+      "th": "อัลกอริทึมเอาแต่ส่งคลิปงานอดิเรกที่ฉันแค่เคยลองเสิร์ชดูด้วยความอยากรู้อยากเห็นแค่ครั้งเดียวมาให้ไม่หยุด",
+      "en": "Noting how social feeds keep recommending topics you only searched once out of curiosity."
+    },
+    "tips": {
+      "th": "สังเกตเสียง /ð/ กลางคำว่า 'algorithm' (/ˈælɡərɪðəm/) และเชื่อม 'looked up' (/lʊktʌp/) กับ 'out of' (/aʊtəv/)",
+      "en": "Voice the /ð/ in 'algorithm' and link 'looked up' and 'out of' smoothly."
+    }
+  },
+  {
+    "id": "b2-042",
+    "level": "B2",
+    "category": "Phonetics Focus",
+    "text": "Three thousand thrilled travelers thronged through the brightly lit terminal.",
+    "ipa": "/θriː ˈθaʊzənd θrɪld ˈtrævələrz θrɔːŋd θruː ðə ˈbraɪtli lɪt ˈtɜːrmɪnəl/",
+    "linkedText": "Three thousand thrilled travelers thronged through the brightly lit terminal.",
+    "focusTags": ["th-sound", "r-l-sound", "consonant-clusters"],
+    "translations": {
+      "th": "นักเดินทางที่ตื่นเต้นสามพันคนหลั่งไหลผ่านอาคารผู้โดยสารที่สว่างไสว",
+      "en": "A phonetic drill practicing voiceless /θ/ clusters alongside /r/ and /l/."
+    },
+    "tips": {
+      "th": "เน้นฝึกเสียง /θ/ และ /θr/ ใน 'Three, thousand, thrilled, thronged, through' โดยไม่ปล่อยให้กลายเป็นเสียง /t/ หรือ /s/",
+      "en": "Keep your tongue tip lightly between your teeth for every /θ/ and /θr/ without slipping into /t/ or /s/."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ประโยคนี้เน้นฝึกกลุ่มเสียงใดเป็นหลัก?", "en": "Which consonant contrast is highlighted throughout this drill?" },
+      "options": [
+        { "id": "a", "text": { "th": "เสียง /θ/ และควบกล้ำ /θr/", "en": "The voiceless /θ/ and /θr/ clusters" } },
+        { "id": "b", "text": { "th": "เสียง /p/ และ /b/ ท้ายคำ", "en": "Final /p/ and /b/ stops" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-043",
+    "level": "B2",
+    "category": "Phonetics Focus",
+    "text": "Vicky verified whether the vivid velvet curtains would survive various weather events.",
+    "ipa": "/ˈvɪki ˈvɛrəfaɪd ˈwɛðər ðə ˈvɪvɪd ˈvɛlvɪt ˈkɜːrtənz wʊd sərˈvaɪv ˈvɛriəs ˈwɛðər ɪˈvɛnts/",
+    "linkedText": "Vicky verified whether the vivid velvet curtains would survive various weather-events.",
+    "focusTags": ["v-w-sound", "th-sound", "final-consonants"],
+    "translations": {
+      "th": "วิกกี้ตรวจสอบว่าผ้าม่านกำมะหยี่สีสดจะทนต่อสภาพอากาศที่หลากหลายได้หรือไม่",
+      "en": "A targeted contrast drill separating labiodental /v/ from rounded /w/."
+    },
+    "tips": {
+      "th": "ฝึกสลับตำแหน่งปากระหว่าง /v/ (แตะฟันบนกับริมฝีปากล่าง) ใน 'Vicky, verified, vivid, velvet' กับ /w/ (ห่อปากกลม) ใน 'whether, would, weather'",
+      "en": "Anchor /v/ with top teeth on the lower lip and round both lips cleanly for /w/ in 'whether', 'would', and 'weather'."
+    }
+  },
+  {
+    "id": "b2-044",
+    "level": "B2",
+    "category": "Phonetics Focus",
+    "text": "Reluctant rural leaders rarely rely on reckless literary rules.",
+    "ipa": "/rɪˈlʌktənt ˈrʊrəl ˈliːdərz ˈrɛrli rɪˈlaɪ ɒn ˈrɛkləs ˈlɪtəreri ruːlz/",
+    "linkedText": "Reluctant rural leaders rarely rely-on reckless literary rules.",
+    "focusTags": ["r-l-sound", "consonant-clusters", "stress-intonation"],
+    "translations": {
+      "th": "ผู้นำในชนบทที่ลังเลมักไม่ค่อยพึ่งพากฎเกณฑ์ทางวรรณกรรมที่บ้าบิ่นนัก",
+      "en": "An articulation exercise contrasting /r/ and /l/ within the same words."
+    },
+    "tips": {
+      "th": "คำอย่าง 'rural', 'rarely', 'rely', 'rules' บังคับให้ลิ้นเปลี่ยนตำแหน่งระหว่าง /r/ (ไม่แตะเพดาน) และ /l/ (ปลายลิ้นแตะปุ่มเหงือก)",
+      "en": "Keep the tongue tip curled back without touching the roof for /r/, then tap the alveolar ridge firmly for /l/."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ประโยคฝึกออกเสียงนี้ทดสอบทักษะใด?", "en": "What pronunciation skill does this sentence specifically target?" },
+      "options": [
+        { "id": "a", "text": { "th": "การแยกเสียง /r/ และ /l/ ในคำที่ต่อเนื่องกัน", "en": "Separating /r/ and /l/ in rapid succession" } },
+        { "id": "b", "text": { "th": "การลดรูปกริยาช่วยในอดีตกาล", "en": "Reducing past-tense modal verbs" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-045",
+    "level": "B2",
+    "category": "Phonetics Focus",
+    "text": "Crisp scripts spark swift shifts in strict twelfth-grade standards.",
+    "ipa": "/krɪsp skrɪpts spɑːrk swɪft ʃɪfts ɪn strɪkt ˈtwɛlfθ ɡreɪd ˈstændərdz/",
+    "linkedText": "Crisp scripts spark swift shifts-in strict twelfth-grade standards.",
+    "focusTags": ["consonant-clusters", "final-consonants", "th-sound"],
+    "translations": {
+      "th": "สคริปต์ที่กระชับคมคายจุดประกายการเปลี่ยนแปลงอย่างรวดเร็วต่อมาตรฐานชั้นมัธยมปลายปีสุดท้ายที่เข้มงวด",
+      "en": "A high-density consonant cluster drill covering /skr/, /pts/, /fts/, and /lfθ/."
+    },
+    "tips": {
+      "th": "อ่านช้าๆ ก่อนเพื่อไม่ให้เสียงพยัญชนะท้ายใน 'scripts' (/pts/), 'shifts' (/fts/) และ 'twelfth' (/lfθ/) ตกหล่น",
+      "en": "Slow down first so none of the final clusters in 'scripts', 'shifts', or 'twelfth' get dropped."
+    }
+  },
+  {
+    "id": "b2-046",
+    "level": "B2",
+    "category": "Story & Opinion",
+    "text": "Looking back, turning down that internship turned out to be a blessing in disguise.",
+    "ipa": "/ˈlʊkɪŋ bæk ˈtɜːrnɪŋ daʊn ðæt ˈɪntɜːrnʃɪp tɜːrnd aʊt tə biː ə ˈblɛsɪŋ ɪn dɪsˈɡaɪz/",
+    "linkedText": "Looking back, turning down that-internship turn-dout t'be-a blessing-in disguise.",
+    "focusTags": ["linking-sounds", "stress-intonation", "reductions"],
+    "translations": {
+      "th": "พอมองย้อนกลับไป การปฏิเสธฝึกงานครั้งนั้นกลับกลายเป็นโชคดีที่ซ่อนอยู่เสียอีก",
+      "en": "Reflecting that rejecting an opportunity ultimately led to a better outcome."
+    },
+    "tips": {
+      "th": "เชื่อม 'turned out' (/tɜːrn.daʊt/) และ 'blessing in' (/ˈblɛ.sɪ.ŋɪn/) พร้อมเน้นคำว่า 'turning down' และ 'blessing'",
+      "en": "Link 'turned out' and 'blessing in', placing main emphasis on 'turning down' and 'blessing'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดรู้สึกอย่างไรกับการปฏิเสธฝึกงานในอดีตเมื่อมองย้อนกลับไป?", "en": "How does the speaker view turning down the internship now?" },
+      "options": [
+        { "id": "a", "text": { "th": "กลายเป็นเรื่องดีที่คาดไม่ถึงในภายหลัง", "en": "It turned out to be a positive outcome" } },
+        { "id": "b", "text": { "th": "เป็นการตัดสินใจที่เสียใจที่สุด", "en": "It was the biggest regret of their career" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-047",
+    "level": "B2",
+    "category": "Story & Opinion",
+    "text": "To be fair, the policy sounds great in theory, though putting it into practice is another story.",
+    "ipa": "/tuː biː fɛr ðə ˈpɑːləsi saʊndz ɡreɪt ɪn ˈθɪri ðoʊ ˈpʊtɪŋ ɪt ˈɪntuː ˈpræktɪs ɪz əˈnʌðər ˈstɔːri/",
+    "linkedText": "T'be fair, the policy sounds grea-tin theory, though putting-i-tinto practice is-another story.",
+    "focusTags": ["th-sound", "linking-sounds", "stress-intonation"],
+    "translations": {
+      "th": "พูดกันตามตรง นโยบายนี้ฟังดูดีในทางทฤษฎีนะ แต่พอเอาไปปฏิบัติจริงก็อีกเรื่องหนึ่งเลย",
+      "en": "Acknowledging that a promising idea may be much harder to implement in reality."
+    },
+    "tips": {
+      "th": "ใช้น้ำเสียงเน้นคู่ตรงข้ามระหว่าง 'theory' (/ˈθɪri/) กับ 'practice' (/ˈpræktɪs/) และเชื่อม 'putting it into' ให้ลื่นไหล",
+      "en": "Contrast 'theory' with 'practice' through pitch and stress, and link 'putting it into' smoothly."
+    }
+  },
+  {
+    "id": "b2-048",
+    "level": "B2",
+    "category": "Story & Opinion",
+    "text": "What struck me most wasn't the plot twist itself, but how calmly the characters reacted.",
+    "ipa": "/wʌt strʌk miː moʊst ˈwɑːznt ðə plɑːt twɪst ɪtˈsɛlf bʌt haʊ ˈkɑːmli ðə ˈkɛrəktərz riˈæktɪd/",
+    "linkedText": "What struck me most wasn't the plot twis-titself, but how calmly the characters reacted.",
+    "focusTags": ["consonant-clusters", "stress-intonation", "final-consonants"],
+    "translations": {
+      "th": "สิ่งที่ทำให้ฉันประทับใจที่สุดไม่ใช่จุดหักมุมของเรื่อง แต่เป็นท่าทีที่นิ่งสงบของตัวละครต่างหาก",
+      "en": "Highlighting that the characters' calm reactions were more memorable than the twist."
+    },
+    "tips": {
+      "th": "ตัว 'l' ใน 'calmly' ไม่ออกเสียง (/ˈkɑːmli/) และเชื่อม 'twist itself' ให้เสียง /t/ เข้าไปเป็นพยางค์เริ่มต้นของ 'itself'",
+      "en": "Keep the 'l' silent in 'calmly' (/ˈkɑːmli/) and link the final /t/ of 'twist' into 'itself'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "อะไรทำให้ผู้พูดประทับใจมากที่สุด?", "en": "What impressed the speaker the most?" },
+      "options": [
+        { "id": "a", "text": { "th": "ความสงบนิ่งของตัวละครเมื่อเกิดเหตุการณ์", "en": "How calmly the characters reacted" } },
+        { "id": "b", "text": { "th": "ฉากจบที่หักมุมอย่างคาดไม่ถึง", "en": "The plot twist by itself" } },
+        { "id": "c", "text": { "th": "ดนตรีประกอบตลอดทั้งเรื่อง", "en": "The background soundtrack" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b2-049",
+    "level": "B2",
+    "category": "Story & Opinion",
+    "text": "I'm on the fence about moving abroad; part of me craves change, while another dreads starting over.",
+    "ipa": "/aɪm ɒn ðə fɛns əˈbaʊt ˈmuːvɪŋ əˈbrɔːd pɑːrt əv miː kreɪvz tʃeɪndʒ waɪl əˈnʌðər drɛdz ˈstɑːrtɪŋ ˈoʊvər/",
+    "linkedText": "I'm on the fence-about moving-abroad; par-tov me craves change, while-another dreads starting-over.",
+    "focusTags": ["stress-intonation", "linking-sounds", "r-l-sound"],
+    "translations": {
+      "th": "ฉันยังลังเลเรื่องย้ายไปอยู่ต่างประเทศ ใจหนึ่งก็อยากเปลี่ยนบรรยากาศ แต่อีกใจก็หวั่นกับการเริ่มต้นใหม่",
+      "en": "Describing mixed feelings about relocating abroad due to excitement versus fear of starting fresh."
+    },
+    "tips": {
+      "th": "หยุดเว้นจังหวะสั้นๆ ที่เครื่องหมาย ';' เพื่อแยกสองความคิด แล้วเน้นเสียงคำว่า 'craves' และ 'dreads'",
+      "en": "Pause briefly at the semicolon and give strong stress to 'craves' and 'dreads' to show the inner conflict."
+    }
+  },
+  {
+    "id": "b2-050",
+    "level": "B2",
+    "category": "Story & Opinion",
+    "text": "People often take reliable public transit for granted until a strike brings the city to a standstill.",
+    "ipa": "/ˈpiːpəl ˈɔːfən teɪk rɪˈlaɪəbəl ˈpʌblɪk ˈtrænzɪt fɔːr ˈɡræntɪd ʌnˈtɪl ə straɪk brɪŋz ðə ˈsɪti tuː ə ˈstændstɪl/",
+    "linkedText": "People often take reliable public transit fer granted until-a strike brings the city to-a standstill.",
+    "focusTags": ["reductions", "r-l-sound", "consonant-clusters"],
+    "translations": {
+      "th": "ผู้คนมักมองข้ามความสำคัญของระบบขนส่งสาธารณะที่เชื่อถือได้ จนกว่าจะมีการหยุดงานประท้วงที่ทำให้ทั้งเมืองหยุดชะงัก",
+      "en": "Observing that dependable transit goes unappreciated until a strike halts city life."
+    },
+    "tips": {
+      "th": "ลดรูป 'for' ในสำนวน 'take ... for granted' เป็น /fər/ และฝึกกลุ่มเสียงควบกล้ำท้าย-ต้นคำใน 'standstill' (/ndst/)",
+      "en": "Reduce 'for' in 'take ... for granted' to /fər/ and pronounce the /ndst/ cluster cleanly in 'standstill'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ตามความเห็นของผู้พูด เมื่อไรผู้คนถึงจะตระหนักถึงคุณค่าของระบบขนส่งสาธารณะ?", "en": "According to the speaker, when do people stop taking transit for granted?" },
+      "options": [
+        { "id": "a", "text": { "th": "เมื่อมีการหยุดงานประท้วงจนเมืองหยุดชะงัก", "en": "When a strike brings the city to a standstill" } },
+        { "id": "b", "text": { "th": "เมื่อค่าโดยสารลดลงในช่วงวันหยุด", "en": "When ticket prices drop on holidays" } }
+      ],
+      "answerId": "a"
     }
   }
 ]

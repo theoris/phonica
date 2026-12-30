@@ -1,6 +1,6 @@
 [
   {
-    "id": "c1-presentation-001",
+    "id": "c1-001",
     "level": "C1",
     "category": "Presentation",
     "text": "Paradoxically, imposing tighter constraints often accelerates creative breakthroughs rather than stifling them.",
@@ -25,7 +25,7 @@
     }
   },
   {
-    "id": "c1-analysis-002",
+    "id": "c1-002",
     "level": "C1",
     "category": "Work",
     "text": "Had the leadership anticipated the shift earlier, the transition would have felt far less disruptive.",
@@ -42,7 +42,7 @@
     }
   },
   {
-    "id": "c1-nuance-003",
+    "id": "c1-003",
     "level": "C1",
     "category": "Presentation",
     "text": "We shouldn't conflate widespread visibility with genuine long-term credibility.",
@@ -59,7 +59,7 @@
     }
   },
   {
-    "id": "c1-phonics-004",
+    "id": "c1-004",
     "level": "C1",
     "category": "Phonetics Focus",
     "text": "Thoroughly evaluating subtle vocal nuances distinguishes persuasive speakers from merely fluent ones.",
@@ -73,6 +73,958 @@
     "tips": {
       "th": "คำว่า 'subtle' ไม่ออกเสียงตัว b (/ˈsʌtəl/) และระวังเสียง -es ท้ายคำ 'nuances' กับ 'distinguishes' (/ɪz/)",
       "en": "Remember the silent 'b' in 'subtle' (/ˈsʌtəl/) and pronounce the extra syllable /-ɪz/ in 'nuances' and 'distinguishes'."
+    }
+  },
+  {
+    "id": "c1-005",
+    "level": "C1",
+    "category": "Presentation",
+    "text": "Not only did the pilot outpace projections, but it also exposed critical bottlenecks in fulfillment.",
+    "ipa": "/nɑːt ˈoʊnli dɪd ðə ˈpaɪlət ˈaʊtpeɪs prəˈdʒɛkʃənz bət ɪt ˈɔːlsoʊ ɪkˈspoʊzd ˈkrɪtɪkəl ˈbɑːtəlnɛks ɪn fʊlˈfɪlmənt/",
+    "linkedText": "Not only did the pilot outpace projections, bu-dit also exposed critical bottlenecks in fulfillment.",
+    "focusTags": ["stress-intonation", "linking-sounds", "consonant-clusters"],
+    "translations": {
+      "th": "โครงการนำร่องไม่เพียงทำผลงานเกินคาด แต่ยังเผยให้เห็นจุดคอขวดสำคัญในกระบวนการจัดส่งอีกด้วย",
+      "en": "The trial exceeded forecasts and simultaneously revealed key operational delays."
+    },
+    "tips": {
+      "th": "ใช้เสียงสูงขึ้นเล็กน้อยในวลีinversion 'Not only did...' และเชื่อม 'but it' เป็น /bətɪt/ พร้อมคุมควบกล้ำท้ายคำ 'bottlenecks'",
+      "en": "Keep pitch lifted across 'Not only did...' to signal contrast, link 'but it', and release the /-ks/ cluster in 'bottlenecks'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "โครงการนำร่องเปิดเผยปัญหาใดนอกเหนือจากยอดที่เกินคาด?", "en": "Besides beating forecasts, what did the pilot reveal?" },
+      "options": [
+        { "id": "a", "text": { "th": "ปัญหาคอขวดสำคัญในขั้นตอนจัดส่ง", "en": "Critical bottlenecks in fulfillment" } },
+        { "id": "b", "text": { "th": "การขาดแคลนงบประมาณการตลาด", "en": "A lack of marketing funds" } },
+        { "id": "c", "text": { "th": "ความล่าช้าในการอนุมัติสัญญา", "en": "Contract approval delays" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "c1-006",
+    "level": "C1",
+    "category": "Presentation",
+    "text": "Rather than treating dissent as friction, seasoned leaders harness it to stress-test fragile assumptions.",
+    "ipa": "/ˈræðər ðæn ˈtriːtɪŋ dɪˈsɛnt æz ˈfrɪkʃən ˈsiːzənd ˈliːdərz ˈhɑːrnɪs ɪt tə ˈstrɛs tɛst ˈfrædʒəl əˈsʌmpʃənz/",
+    "linkedText": "Rather than treating dissent as friction, seasoned leaders harness-it to stress-test fragile assumptions.",
+    "focusTags": ["th-sound", "consonant-clusters", "stress-intonation"],
+    "translations": {
+      "th": "แทนที่จะมองความเห็นต่างว่าเป็นแรงเสียดทาน ผู้นำที่มีประสบการณ์จะนำมาใช้ทดสอบสมมติฐานที่เปราะบาง",
+      "en": "Experienced leaders use disagreement as a tool to challenge weak premises instead of dismissing it."
+    },
+    "tips": {
+      "th": "แยกเสียง /ð/ ใน 'Rather than' ให้ชัดและคุมกลุ่มพยัญชนะ /mptʃ/ ใน 'assumptions' ไม่ให้เสียงหาย",
+      "en": "Keep /ð/ voiced in 'Rather than' and articulate the /-mpʃ-/ cluster cleanly in 'assumptions'."
+    }
+  },
+  {
+    "id": "c1-007",
+    "level": "C1",
+    "category": "Presentation",
+    "text": "Compelling data rarely sways an audience unless it is anchored in a relatable human narrative.",
+    "ipa": "/kəmˈpɛlɪŋ ˈdeɪtə ˈrɛrli sweɪz ən ˈɔːdiəns ənˈlɛs ɪt ɪz ˈæŋkərd ɪn ə rɪˈleɪtəbəl ˈhjuːmən ˈnærətɪv/",
+    "linkedText": "Compelling data rarely sways-an audience unless-it-is anchored-in a relatable human narrative.",
+    "focusTags": ["linking-sounds", "r-l-sound", "v-w-sound"],
+    "translations": {
+      "th": "ข้อมูลที่น่าสนใจแทบไม่เปลี่ยนใจผู้ฟังได้ หากไม่ได้ยึดโยงกับเรื่องราวของมนุษย์ที่ผู้ฟังเข้าถึงได้",
+      "en": "Strong statistics seldom persuade people on their own without a personal story behind them."
+    },
+    "tips": {
+      "th": "ฝึกเสียง /r/ และ /l/ ต่อเนื่องใน 'rarely' และ 'relatable' พร้อมเชื่อมเสียง 'sways an' และ 'unless it is'",
+      "en": "Balance the /r/ and /l/ transitions in 'rarely' and 'relatable' while linking 'sways-an' and 'unless-it-is'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ตามคำกล่าวนี้ อะไรที่ทำให้ข้อมูลสามารถโน้มน้าวผู้ฟังได้?", "en": "What is needed for compelling data to sway an audience?" },
+      "options": [
+        { "id": "a", "text": { "th": "การผูกโยงกับเรื่องราวของมนุษย์ที่เข้าถึงได้", "en": "A relatable human narrative" } },
+        { "id": "b", "text": { "th": "กราฟที่มีตัวเลขมากขึ้น", "en": "Charts with higher numbers" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "c1-008",
+    "level": "C1",
+    "category": "Work",
+    "text": "Were we to outsource the core architecture now, we would forfeit invaluable institutional knowledge.",
+    "ipa": "/wɜːr wiː tu ˈaʊtsɔːrs ðə kɔːr ˈɑːrkɪtɛktʃər naʊ wiː wʊd ˈfɔːrfɪt ɪnˈvæljuəbəl ˌɪnstɪˈtuːʃənəl ˈnɑːlɪdʒ/",
+    "linkedText": "Were we to outsource the core architecture now, we'd forfeit invaluable institutional knowledge.",
+    "focusTags": ["v-w-sound", "stress-intonation", "reductions"],
+    "translations": {
+      "th": "หากเราจ้างภายนอกดูแลโครงสร้างหลักในตอนนี้ เราจะสูญเสียองค์ความรู้สำคัญขององค์กรไปอย่างน่าเสียดาย",
+      "en": "Outsourcing our primary system right now would mean losing irreplaceable internal expertise."
+    },
+    "tips": {
+      "th": "ระวังรูป silent 'k' ใน 'knowledge' (/ˈnɑːlɪdʒ/) และแยกเสียง /w/ ใน 'Were we' ออกจาก /v/ ใน 'invaluable'",
+      "en": "Keep the 'k' silent in 'knowledge', contrast /w/ in 'Were we' with /v/ in 'invaluable', and reduce 'we would' to 'we'd'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผลเสียของการจ้างภายนอกดูแลโครงสร้างหลักในตอนนี้คืออะไร?", "en": "What is the risk of outsourcing the core architecture now?" },
+      "options": [
+        { "id": "a", "text": { "th": "สูญเสียองค์ความรู้สำคัญภายในองค์กร", "en": "Losing invaluable institutional knowledge" } },
+        { "id": "b", "text": { "th": "ค่าใช้จ่ายรายเดือนจะลดลงทันที", "en": "Monthly costs will drop immediately" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "c1-009",
+    "level": "C1",
+    "category": "Work",
+    "text": "Ambiguous accountability inevitably breeds duplication of effort across cross-functional squads.",
+    "ipa": "/æmˈbɪɡjuəs əˌkaʊntəˈbɪləti ɪnˈɛvɪtəbli briːdz ˌduːplɪˈkeɪʃən əv ˈɛfərt əˈkrɒs krɒs ˈfʌŋkʃənəl skwɑːdz/",
+    "linkedText": "Ambiguous accountability inevitably breeds duplication-ov effort across cross-functional squads.",
+    "focusTags": ["consonant-clusters", "r-l-sound", "reductions"],
+    "translations": {
+      "th": "ความรับผิดชอบที่ไม่ชัดเจนย่อมก่อให้เกิดการทำงานซ้ำซ้อนระหว่างทีมข้ามสายงานอย่างหลีกเลี่ยงไม่ได้",
+      "en": "Unclear ownership always leads different teams to repeat the same work."
+    },
+    "tips": {
+      "th": "ลดเสียง 'of' เป็น /əv/ เชื่อมกับ 'effort' และออกเสียงควบกล้ำ /skw/ กับ /dz/ ท้ายคำใน 'squads' ให้ครบ",
+      "en": "Reduce 'of' to /əv/ into 'effort' and keep the /skw-/ onset and /-dz/ ending clear in 'squads'."
+    }
+  },
+  {
+    "id": "c1-010",
+    "level": "C1",
+    "category": "Work",
+    "text": "The board commended her nuanced diplomacy during an otherwise acrimonious merger negotiation.",
+    "ipa": "/ðə bɔːrd kəˈmɛndɪd hɜːr ˈnuːɑːnst dɪˈploʊməsi ˈdʊrɪŋ ən ˈʌðərwaɪz ˌækrɪˈmoʊniəs ˈmɜːrdʒər nɪˌɡoʊʃiˈeɪʃən/",
+    "linkedText": "The board commended-er nuanced diplomacy during an otherwise acrimonious merger negotiation.",
+    "focusTags": ["reductions", "final-consonants", "th-sound"],
+    "translations": {
+      "th": "คณะกรรมการชื่นชมทักษะการเจรจาอันละเอียดอ่อนของเธอระหว่างการควบรวมกิจการที่เต็มไปด้วยความตึงเครียด",
+      "en": "Directors praised her tactful handling of a bitter merger talk."
+    },
+    "tips": {
+      "th": "ลดเสียง 'her' เป็น /ər/ เชื่อมหลัง 'commended' และคุมกลุ่มพยัญชนะ /-nst/ ท้ายคำ 'nuanced'",
+      "en": "Drop the /h/ in unstressed 'her' ('commended-er') and pronounce the /-nst/ cluster at the end of 'nuanced'."
+    }
+  },
+  {
+    "id": "c1-011",
+    "level": "C1",
+    "category": "Work",
+    "text": "Seldom do quarterly retrospectives yield actionable reforms without candid upward feedback.",
+    "ipa": "/ˈsɛldəm duː ˈkwɔːrtərli ˌrɛtrəˈspɛktɪvz jiːld ˈækʃənəbəl rɪˈfɔːrmz wɪˈðaʊt ˈkændɪd ˈʌpwərd ˈfiːdbæk/",
+    "linkedText": "Seldom do quarterly retrospectives yield-actionable reforms without candid upward feedback.",
+    "focusTags": ["consonant-clusters", "stress-intonation", "th-sound"],
+    "translations": {
+      "th": "การทบทวนงานรายไตรมาสแทบไม่นำไปสู่การปฏิรูปที่ทำได้จริง หากปราศจากข้อเสนอแนะอย่างตรงไปตรงมาจากทีมงาน",
+      "en": "Quarterly reviews rarely produce real improvements unless staff can speak honestly to management."
+    },
+    "tips": {
+      "th": "จับจังหวะ inversion 'Seldom do...' และระวังเสียงท้ายคำ 'retrospectives' (/vz/) รวมถึง 'yield' (/ld/) ก่อนเชื่อมคำถัดไป",
+      "en": "Emphasize 'Seldom' for inverted word order, and articulate the /-vz/ ending of 'retrospectives' and /-ld/ in 'yield'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "อะไรคือเงื่อนไขที่ทำให้การทบทวนงานเกิดการปรับปรุงได้จริง?", "en": "What is required for quarterly retrospectives to lead to real reforms?" },
+      "options": [
+        { "id": "a", "text": { "th": "ข้อเสนอแนะอย่างตรงไปตรงมาต่อผู้บริหาร", "en": "Candid upward feedback" } },
+        { "id": "b", "text": { "th": "การจัดประชุมให้ถี่ขึ้นทุกสัปดาห์", "en": "Holding weekly instead of quarterly meetings" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "c1-012",
+    "level": "C1",
+    "category": "Daily Life",
+    "text": "Curating a calmer morning routine hinges less on willpower than on eliminating trivial decisions.",
+    "ipa": "/kjʊˈreɪtɪŋ ə ˈkɑːmər ˈmɔːrnɪŋ ruːˈtiːn ˈhɪndʒɪz lɛs ɒn ˈwɪlpaʊər ðæn ɒn ɪˈlɪmɪneɪtɪŋ ˈtrɪviəl dɪˈsɪʒənz/",
+    "linkedText": "Curating-a calmer morning routine hinges less-on willpower than-on eliminating trivial decisions.",
+    "focusTags": ["linking-sounds", "v-w-sound", "stress-intonation"],
+    "translations": {
+      "th": "การสร้างกิจวัตรยามเช้าที่สงบขึ้นอยู่กับพลังใจน้อยกว่าการตัดการตัดสินใจเรื่องจุกจิกออกไป",
+      "en": "A peaceful morning depends more on removing small choices than on relying on self-discipline."
+    },
+    "tips": {
+      "th": "คำว่า 'calmer' ไม่ออกเสียงตัว l (/ˈkɑːmər/) และเน้นคู่เปรียบเทียบ 'willpower' กับ 'trivial decisions' อย่างชัดเจน",
+      "en": "Keep 'l' silent in 'calmer' (/ˈkɑːmər/), link 'less-on' and 'than-on', and contrast 'willpower' with 'trivial decisions'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "สิ่งใดสำคัญต่อการจัดกิจวัตรยามเช้าให้สงบมากที่สุด?", "en": "What does a calmer morning routine depend on most?" },
+      "options": [
+        { "id": "a", "text": { "th": "การลดการตัดสินใจเรื่องเล็กๆ น้อยๆ", "en": "Eliminating trivial decisions" } },
+        { "id": "b", "text": { "th": "การตื่นนอนให้เร็วขึ้นสองชั่วโมง", "en": "Waking up two hours earlier" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "c1-013",
+    "level": "C1",
+    "category": "Daily Life",
+    "text": "What initially felt like an inconvenient detour ended up revealing our favorite neighborhood bakery.",
+    "ipa": "/wʌt ɪˈnɪʃəli fɛlt laɪk ən ˌɪnkənˈviːniənt ˈdiːtʊr ˈɛndɪd ʌp rɪˈviːlɪŋ aʊər ˈfeɪvərɪt ˈneɪbərhʊd ˈbeɪkəri/",
+    "linkedText": "What-initially felt like-an inconvenient detour ended-up revealing our favorite neighborhood bakery.",
+    "focusTags": ["linking-sounds", "v-w-sound", "final-consonants"],
+    "translations": {
+      "th": "เส้นทางอ้อมที่ตอนแรกดูน่าหงุดหงิดกลับพาเราไปเจอร้านเบเกอรีโปรดในย่านนั้นเข้าโดยบังเอิญ",
+      "en": "An annoying change of route led us to discover a bakery we now love."
+    },
+    "tips": {
+      "th": "เชื่อมเสียงต่อเนื่องใน 'felt like-an', 'ended-up' และแยกเสียง /v/ ใน 'revealing' กับ 'favorite' ให้ชัด",
+      "en": "Flow smoothly across 'like-an' and 'ended-up', while giving full /v/ vibration to 'revealing' and 'favorite'."
+    }
+  },
+  {
+    "id": "c1-014",
+    "level": "C1",
+    "category": "Daily Life",
+    "text": "Decluttering a cramped apartment requires ruthlessly parting with sentimental heirlooms we seldom inspect.",
+    "ipa": "/diːˈklʌtərɪŋ ə kræmpt əˈpɑːrtmənt rɪˈkwaɪərz ˈruːθləsli ˈpɑːrtɪŋ wɪð ˌsɛntɪˈmɛntəl ˈɛərluːmz wiː ˈsɛldəm ɪnˈspɛkt/",
+    "linkedText": "Decluttering-a cramped apartment requires ruthlessly parting with sentimental heirlooms we seldom-inspect.",
+    "focusTags": ["consonant-clusters", "th-sound", "r-l-sound"],
+    "translations": {
+      "th": "การจัดห้องชุดที่คับแคบให้โล่งต้องอาศัยความเด็ดขาดในการตัดใจจากของตกทอดทางใจที่เราแทบไม่เคยหยิบมาดู",
+      "en": "Tidying a small flat means being willing to let go of keepsakes you rarely look at."
+    },
+    "tips": {
+      "th": "คำว่า 'heirlooms' ไม่ออกเสียงตัว h (/ˈɛərluːmz/) และคุมควบกล้ำ /-mpt/ ใน 'cramped' กับเสียง /θ/ ใน 'ruthlessly'",
+      "en": "Remember the silent 'h' in 'heirlooms' (/ˈɛərluːmz/), release /-mpt/ in 'cramped', and voice /θ/ cleanly in 'ruthlessly'."
+    }
+  },
+  {
+    "id": "c1-015",
+    "level": "C1",
+    "category": "Daily Life",
+    "text": "I would sooner brew a mediocre espresso at home than queue forty minutes for an overpriced latte.",
+    "ipa": "/aɪ wʊd ˈsuːnər bruː ə ˌmiːdiˈoʊkər ɛˈsprɛsoʊ æt hoʊm ðæn kjuː ˈfɔːrti ˈmɪnɪts fɔːr ən ˌoʊvərˈpraɪst ˈlɑːteɪ/",
+    "linkedText": "I'd sooner brew-a mediocre espresso at home than queue forty minutes for-an overpriced latte.",
+    "focusTags": ["reductions", "linking-sounds", "stress-intonation"],
+    "translations": {
+      "th": "ฉันยอมชงเอสเพรสโซรสกลางๆ กินเองที่บ้าน ดีกว่าไปต่อแถวสี่สิบนาทีเพื่อซื้อลาเต้ราคาแพงเกินจริง",
+      "en": "I'd rather make average coffee in my kitchen than wait in a long line for an expensive cafe drink."
+    },
+    "tips": {
+      "th": "ลด 'I would' เป็น 'I'd' เน้นคำเปรียบเทียบ 'mediocre' กับ 'overpriced' และระวังรูป silent 'ue' ใน 'queue' (/kjuː/)",
+      "en": "Contract 'I would' to 'I'd', contrast 'mediocre' with 'overpriced', and keep 'queue' as a single syllable /kjuː/."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดเลือกทำสิ่งใดแทนการไปต่อแถวซื้อกาแฟ?", "en": "What does the speaker prefer doing instead of waiting in line for a latte?" },
+      "options": [
+        { "id": "a", "text": { "th": "ชงเอสเพรสโซดื่มเองที่บ้าน", "en": "Brewing espresso at home" } },
+        { "id": "b", "text": { "th": "สั่งกาแฟเดลิเวอรีจากร้านอื่น", "en": "Ordering delivery from another cafe" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "c1-016",
+    "level": "C1",
+    "category": "Daily Life",
+    "text": "Despite swearing off late-night scrolling, I caught myself absorbed in an obscure documentary at midnight.",
+    "ipa": "/dɪˈspaɪt ˈswɛrɪŋ ɒf leɪt naɪt ˈskroʊlɪŋ aɪ kɔːt maɪˈsɛlf əbˈzɔːrbd ɪn ən əbˈskjʊr ˌdɑːkjəˈmɛntəri æt ˈmɪdnaɪt/",
+    "linkedText": "Despite swearing-off late-night scrolling, I caught myself absorbed-in an-obscure documentary at midnight.",
+    "focusTags": ["linking-sounds", "consonant-clusters", "r-l-sound"],
+    "translations": {
+      "th": "แม้จะสาบานว่าจะเลิกไถหน้าจอก่อนนอน แต่ฉันก็เผลอตัวนั่งดูสารคดีเฉพาะทางตอนเที่ยงคืนจนได้",
+      "en": "Even after promising to stop using my phone at night, I got hooked on a niche film at midnight."
+    },
+    "tips": {
+      "th": "คุมเสียงท้ายคำ 'absorbed' (/bd/) ก่อนเชื่อมกับ 'in' และออกเสียงควบกล้ำ /skr-/ ใน 'scrolling' กับ /skj-/ ใน 'obscure'",
+      "en": "Link 'absorbed-in' cleanly without dropping the /d/, and articulate the /skr-/ and /skj-/ clusters."
+    }
+  },
+  {
+    "id": "c1-017",
+    "level": "C1",
+    "category": "Travel",
+    "text": "Scarcely had the overnight train cleared the mountain pass when dawn illuminated the terraced valley.",
+    "ipa": "/ˈskɛrsli hæd ði ˌoʊvərˈnaɪt treɪn klɪrd ðə ˈmaʊntən pæs wɛn dɔːn ɪˈluːmɪneɪtɪd ðə ˈtɛrəst ˈvæli/",
+    "linkedText": "Scarcely had the-overnight train cleared the mountain pass when dawn-illuminated the terraced valley.",
+    "focusTags": ["stress-intonation", "linking-sounds", "v-w-sound"],
+    "translations": {
+      "th": "รถไฟข้ามคืนเพิ่งพ้นช่องเขาได้ไม่นาน แสงรุ่งอรุณก็สาดส่องลงมายังหุบเขาขั้นบันได",
+      "en": "As soon as the night train exited the mountain pass, sunrise lit up the stepped valley below."
+    },
+    "tips": {
+      "th": "ใช้โครงสร้าง inversion 'Scarcely had...' พร้อมเปลี่ยน 'the' เป็น /ði/ หน้า 'overnight' และลงเสียง /t/ ท้ายคำ 'terraced'",
+      "en": "Lean into the inversion 'Scarcely had...', use /ði/ before 'overnight', and finish 'terraced' with a crisp /t/."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "เหตุการณ์ใดเกิดขึ้นทันทีหลังรถไฟพ้นช่องเขา?", "en": "What happened right after the train cleared the mountain pass?" },
+      "options": [
+        { "id": "a", "text": { "th": "แสงเช้าสาดส่องลงมายังหุบเขา", "en": "Dawn illuminated the terraced valley" } },
+        { "id": "b", "text": { "th": "รถไฟหยุดจอดฉุกเฉินบนสะพาน", "en": "The train stopped on a bridge" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "c1-018",
+    "level": "C1",
+    "category": "Travel",
+    "text": "Venturing beyond the touristy waterfront invariably yields subtler flavors and unhurried conversations.",
+    "ipa": "/ˈvɛntʃərɪŋ bɪˈjɑːnd ðə ˈtʊrɪsti ˈwɔːtərfrʌnt ɪnˈvɛriəbli jiːldz ˈsʌtlər ˈfleɪvərz ænd ʌnˈhɜːrid ˌkɑːnvərˈseɪʃənz/",
+    "linkedText": "Venturing beyond the touristy waterfront invariably yields subtler flavors-and unhurried conversations.",
+    "focusTags": ["v-w-sound", "consonant-clusters", "r-l-sound"],
+    "translations": {
+      "th": "การเดินออกไปให้พ้นย่านริมน้ำที่พลุกพล่านด้วยนักท่องเที่ยวมักพาไปพบรสชาติที่ละเมียดละไมและบทสนทนาที่ไม่เร่งรีบ",
+      "en": "Exploring away from crowded waterfront spots consistently brings better food and relaxed chats."
+    },
+    "tips": {
+      "th": "แยกเสียง /v/ ใน 'Venturing' และ 'invariably' ออกจาก /w/ ใน 'waterfront' พร้อมไม่ออกเสียง b ใน 'subtler'",
+      "en": "Contrast /v/ in 'Venturing' and 'invariably' against /w/ in 'waterfront', and keep the 'b' silent in 'subtler'."
+    }
+  },
+  {
+    "id": "c1-019",
+    "level": "C1",
+    "category": "Travel",
+    "text": "Having misread the regional timetable, we were stranded on a windswept platform for nearly two hours.",
+    "ipa": "/ˈhævɪŋ ˌmɪsˈrɛd ðə ˈriːdʒənəl ˈtaɪmteɪbəl wiː wɜːr ˈstrændɪd ɒn ə ˈwɪndswɛpt ˈplætfɔːrm fɔːr ˈnɪrli tuː ˈaʊərz/",
+    "linkedText": "Having misread the regional timetable, we were stranded-on a windswept platform for nearly two-hours.",
+    "focusTags": ["linking-sounds", "consonant-clusters", "v-w-sound"],
+    "translations": {
+      "th": "เพราะอ่านตารางเดินรถประจำภูมิภาคผิด เราจึงติดค้างอยู่บนชานชาลาที่ลมแรงเกือบสองชั่วโมง",
+      "en": "Because we read the local schedule wrong, we got stuck waiting on a windy station platform for almost two hours."
+    },
+    "tips": {
+      "th": "อ่าน 'misread' เป็นรูปอดีต /ˌmɪsˈrɛd/ และไม่ออกเสียง h ใน 'hours' (/ˈaʊərz/) พร้อมเชื่อม 'stranded-on'",
+      "en": "Pronounce past-participle 'misread' as /ˌmɪsˈrɛd/, keep 'h' silent in 'hours', and link 'stranded-on'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "เหตุใดผู้พูดจึงต้องรอที่ชานชาลาเกือบสองชั่วโมง?", "en": "Why were they stranded on the platform?" },
+      "options": [
+        { "id": "a", "text": { "th": "อ่านตารางเดินรถผิด", "en": "They misread the regional timetable" } },
+        { "id": "b", "text": { "th": "พายุหิมะทำให้รางรถไฟปิด", "en": "A snowstorm closed the tracks" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "c1-020",
+    "level": "C1",
+    "category": "Travel",
+    "text": "Lighter carry-on luggage spares you the hassle of wrangling over overhead compartments during tight layovers.",
+    "ipa": "/ˈlaɪtər ˈkæri ɑːn ˈlʌɡɪdʒ spɛrz juː ðə ˈhæsəl əv ˈræŋɡlɪŋ ˈoʊvər ˌoʊvərˈhɛd kəmˈpɑːrtmənts ˈdʊrɪŋ taɪt ˈleɪoʊvərz/",
+    "linkedText": "Lighter carry-on luggage spares you the hassle-ov wrangling-over overhead compartments during tight layovers.",
+    "focusTags": ["r-l-sound", "reductions", "linking-sounds"],
+    "translations": {
+      "th": "สัมภาระขึ้นเครื่องที่เบาลงช่วยให้คุณไม่ต้องวุ่นวายแย่งช่องเก็บของเหนือศีรษะระหว่างการต่อเครื่องที่เวลากระชั้น",
+      "en": "Packing a lighter cabin bag saves you from fighting for bin space on short connections."
+    },
+    "tips": {
+      "th": "คำว่า 'wrangling' ไม่ออกเสียงตัว w (/ˈræŋɡlɪŋ/) และเชื่อม 'hassle of' เป็น /ˈhæsələv/",
+      "en": "Keep the 'w' silent in 'wrangling' (/ˈræŋɡlɪŋ/) and blend 'hassle of' into a smooth /ˈhæsələv/."
+    }
+  },
+  {
+    "id": "c1-021",
+    "level": "C1",
+    "category": "Travel",
+    "text": "Even seasoned travelers occasionally underestimate how disorienting jet lag feels across twelve time zones.",
+    "ipa": "/ˈiːvən ˈsiːzənd ˈtrævələrz əˈkeɪʒənəli ˌʌndərˈɛstɪmeɪt haʊ dɪsˈɔːriɛntɪŋ dʒɛt læɡ fiːlz əˈkrɒs twɛlv taɪm zoʊnz/",
+    "linkedText": "Even seasoned travelers-occasionally underestimate how disorienting jet lag feels-across twelve time zones.",
+    "focusTags": ["final-consonants", "v-w-sound", "consonant-clusters"],
+    "translations": {
+      "th": "แม้แต่นักเดินทางผู้ช่ำชองก็ยังเผลอประเมินต่ำไปว่าอาการเจ็ตแล็กข้ามสิบสองเขตเวลานั้นชวนมึนงงเพียงใด",
+      "en": "Even experienced flyers sometimes misjudge how dizzying crossing twelve time zones can be."
+    },
+    "tips": {
+      "th": "คุมควบกล้ำท้ายคำใน 'twelve' (/lv/) และ 'zones' (/nz/) ให้ชัด พร้อมเชื่อม 'travelers-occasionally' กับ 'feels-across'",
+      "en": "Hold the /-lv/ cluster in 'twelve' and /-nz/ in 'zones', while linking 'travelers-occasionally' and 'feels-across'."
+    }
+  },
+  {
+    "id": "c1-022",
+    "level": "C1",
+    "category": "Social",
+    "text": "Genuine rapport often grows out of attentive silence rather than an eagerness to fill every pause.",
+    "ipa": "/ˈdʒɛnjuɪn ræˈpɔːr ˈɒfən ɡroʊz aʊt əv əˈtɛntɪv ˈsaɪləns ˈræðər ðæn ən ˈiːɡərnəs tə fɪl ˈɛvri pɔːz/",
+    "linkedText": "Genuine rapport often grows-out-ov attentive silence rather than-an eagerness to fill every pause.",
+    "focusTags": ["linking-sounds", "th-sound", "r-l-sound"],
+    "translations": {
+      "th": "ความสนิทใจที่แท้จริงมักงอกงามจากความเงียบที่ตั้งใจฟัง มากกว่าความกระตือรือร้นที่จะพูดแทรกทุกช่วงเว้นวรรค",
+      "en": "Real connection often comes from thoughtful listening instead of rushing to talk during quiet moments."
+    },
+    "tips": {
+      "th": "คำว่า 'rapport' ไม่ออกเสียงตัว t ท้ายคำ (/ræˈpɔːr/) และคำว่า 'often' มักไม่ออกเสียง t เช่นกัน (/ˈɒfən/)",
+      "en": "Keep the final 't' silent in 'rapport' (/ræˈpɔːr/) and link 'grows-out-of' seamlessly."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ตามประโยคนี้ ความสัมพันธ์ที่แท้จริงมักเกิดจากอะไร?", "en": "According to the sentence, what does genuine rapport grow out of?" },
+      "options": [
+        { "id": "a", "text": { "th": "การรับฟังอย่างตั้งใจแม้ในช่วงเงียบ", "en": "Attentive silence" } },
+        { "id": "b", "text": { "th": "การรีบพูดต่อทันทีเมื่อบทสนทนาหยุด", "en": "Filling every pause right away" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "c1-023",
+    "level": "C1",
+    "category": "Social",
+    "text": "Tactful candor preserves friendships far better than polite evasions that leave resentment festering.",
+    "ipa": "/ˈtæktfəl ˈkændər prɪˈzɜːrvz ˈfrɛndʃɪps fɑːr ˈbɛtər ðæn pəˈlaɪt ɪˈveɪʒənz ðæt liːv rɪˈzɛntmənt ˈfɛstərɪŋ/",
+    "linkedText": "Tactful candor preserves friendships far better than polite-evasions that leave resentment festering.",
+    "focusTags": ["consonant-clusters", "v-w-sound", "th-sound"],
+    "translations": {
+      "th": "ความตรงไปตรงมาอย่างมีมารยาทช่วยรักษามิตรภาพได้ดีกว่าการเลี่ยงตอบอย่างสุภาพที่ทิ้งความขุ่นเคืองให้สะสม",
+      "en": "Kind honesty keeps friendships healthier than polite avoidance that lets bitterness grow."
+    },
+    "tips": {
+      "th": "คุมเสียงท้ายคำ 'preserves' (/vz/) และ 'friendships' (/ps/) รวมถึงเสียง /v/ ใน 'evasions' และ 'leave'",
+      "en": "Articulate the /-vz/ ending in 'preserves' and /-ps/ in 'friendships', plus voiced /v/ in 'evasions' and 'leave'."
+    }
+  },
+  {
+    "id": "c1-024",
+    "level": "C1",
+    "category": "Social",
+    "text": "Hardly had she broached the sensitive topic when half the table discreetly shifted the conversation.",
+    "ipa": "/ˈhɑːrdli hæd ʃiː broʊtʃt ðə ˈsɛnsətɪv ˈtɑːpɪk wɛn hæf ðə ˈteɪbəl dɪˈskriːtli ˈʃɪftɪd ðə ˌkɑːnvərˈseɪʃən/",
+    "linkedText": "Hardly had she broached the sensitive topic when half the table discreetly shifted the conversation.",
+    "focusTags": ["stress-intonation", "final-consonants", "r-l-sound"],
+    "translations": {
+      "th": "เธอเพิ่งเกริ่นหัวข้อที่ละเอียดอ่อนขึ้นไม่ทันไร คนครึ่งโต๊ะก็เปลี่ยนเรื่องคุยอย่างแนบเนียนเสียแล้ว",
+      "en": "As soon as she brought up the delicate issue, half the guests smoothly changed the subject."
+    },
+    "tips": {
+      "th": "ใช้จังหวะ inversion 'Hardly had...' ไม่ออกเสียงตัว l ใน 'half' (/hæf/) และคุมเสียง /tʃt/ ท้ายคำ 'broached'",
+      "en": "Stress 'Hardly' for inversion, keep 'l' silent in 'half' (/hæf/), and finish 'broached' with a sharp /-tʃt/."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "คนครึ่งโต๊ะมีปฏิกิริยาอย่างไรเมื่อเธอเกริ่นประเด็นละเอียดอ่อน?", "en": "How did half the table react when she raised the sensitive topic?" },
+      "options": [
+        { "id": "a", "text": { "th": "เปลี่ยนเรื่องสนทนาอย่างแนบเนียน", "en": "They discreetly shifted the conversation" } },
+        { "id": "b", "text": { "th": "ขอให้เธออธิบายรายละเอียดเพิ่มเติม", "en": "They asked her to elaborate in detail" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "c1-025",
+    "level": "C1",
+    "category": "Social",
+    "text": "What sets thoughtful hosts apart is noticing who has been talked over in a boisterous group.",
+    "ipa": "/wʌt sɛts ˈθɔːtfəl hoʊsts əˈpɑːrt ɪz ˈnoʊtɪsɪŋ huː hæz bɪn tɔːkt ˈoʊvər ɪn ə ˈbɔɪstərəs ɡruːp/",
+    "linkedText": "What sets thoughtful hosts-apart is noticing who's been talked-over in-a boisterous group.",
+    "focusTags": ["consonant-clusters", "th-sound", "linking-sounds"],
+    "translations": {
+      "th": "สิ่งที่ทำให้เจ้าภาพที่ใส่ใจโดดเด่นคือการสังเกตเห็นว่าใครถูกพูดแทรกในวงสนทนาที่ครึกครื้น",
+      "en": "Caring hosts stand out by noticing when someone gets interrupted in a loud crowd."
+    },
+    "tips": {
+      "th": "ฝึกกลุ่มเสียง /sts/ ใน 'hosts' ให้ชัดก่อนเชื่อมกับ 'apart' และลด 'has' เป็น 's' หลัง 'who'",
+      "en": "Pronounce the full /-sts/ cluster in 'hosts' before linking to 'apart', and reduce 'who has' to 'who's'."
+    }
+  },
+  {
+    "id": "c1-026",
+    "level": "C1",
+    "category": "Social",
+    "text": "Establishing firm personal boundaries need not sound abrasive when delivered with warmth and clarity.",
+    "ipa": "/ɪˈstæblɪʃɪŋ fɜːrm ˈpɜːrsənəl ˈbaʊndəriz niːd nɑːt saʊnd əˈbreɪsɪv wɛn dɪˈlɪvərd wɪð wɔːrmθ ænd ˈklærəti/",
+    "linkedText": "Establishing firm personal boundaries need not sound-abrasive when delivered with warmth-and clarity.",
+    "focusTags": ["th-sound", "v-w-sound", "linking-sounds"],
+    "translations": {
+      "th": "การวางขอบเขตส่วนตัวที่ชัดเจนไม่จำเป็นต้องฟังดูกระด้าง หากสื่อสารด้วยความอบอุ่นและความชัดเจน",
+      "en": "Setting strong limits doesn't have to feel harsh if you state them warmly and clearly."
+    },
+    "tips": {
+      "th": "คุมควบกล้ำ /-rmθ/ ใน 'warmth' และแยกเสียง /w/ ใน 'with warmth' ออกจาก /v/ ใน 'abrasive' และ 'delivered'",
+      "en": "Articulate the /-mθ/ ending in 'warmth' and contrast /w/ in 'with warmth' with /v/ in 'abrasive' and 'delivered'."
+    }
+  },
+  {
+    "id": "c1-027",
+    "level": "C1",
+    "category": "Health",
+    "text": "Chronic sleep deprivation subtly erodes emotional resilience long before overt exhaustion sets in.",
+    "ipa": "/ˈkrɑːnɪk sliːp ˌdɛprɪˈveɪʃən ˈsʌtli ɪˈroʊdz ɪˈmoʊʃənəl rɪˈzɪliəns lɒŋ bɪˈfɔːr oʊˈvɜːrt ɪɡˈzɔːstʃən sɛts ɪn/",
+    "linkedText": "Chronic sleep deprivation subtly erodes-emotional resilience long before overt exhaustion sets-in.",
+    "focusTags": ["final-consonants", "r-l-sound", "linking-sounds"],
+    "translations": {
+      "th": "การอดนอนเรื้อรังกัดกร่อนความยืดหยุ่นทางอารมณ์อย่างแนบเนียนนานก่อนที่ความอ่อนล้าอย่างชัดเจนจะปรากฏ",
+      "en": "Ongoing lack of sleep quietly weakens emotional stability well before you feel openly exhausted."
+    },
+    "tips": {
+      "th": "คำว่า 'subtly' ไม่ออกเสียงตัว b (/ˈsʌtli/) และคำว่า 'exhaustion' มีตัว h ที่ไม่ออกเสียง (/ɪɡˈzɔːstʃən/)",
+      "en": "Drop the silent 'b' in 'subtly' and silent 'h' in 'exhaustion', while linking 'erodes-emotional' and 'sets-in'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "การอดนอนเรื้อรังส่งผลกระทบต่อสิ่งใดก่อนที่จะรู้สึกเหนื่อยล้าชัดเจน?", "en": "What does chronic sleep deprivation erode before overt exhaustion appears?" },
+      "options": [
+        { "id": "a", "text": { "th": "ความยืดหยุ่นทางอารมณ์", "en": "Emotional resilience" } },
+        { "id": "b", "text": { "th": "ความอยากอาหารมื้อเช้า", "en": "Morning appetite" } },
+        { "id": "c", "text": { "th": "ความเร็วในการวิ่ง", "en": "Running speed" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "c1-028",
+    "level": "C1",
+    "category": "Health",
+    "text": "Consistent strength training bolsters joint stability and mitigates age-related muscle loss far more reliably than sporadic cardio.",
+    "ipa": "/kənˈsɪstənt strɛŋθ ˈtreɪnɪŋ ˈboʊlstərz dʒɔɪnt stəˈbɪləti ænd ˈmɪtɪɡeɪts eɪdʒ rɪˈleɪtɪd ˈmʌsəl lɒs fɑːr mɔːr rɪˈlaɪəbli ðæn spəˈrædɪk ˈkɑːrdioʊ/",
+    "linkedText": "Consistent strength training bolsters joint stability and mitigates age-related muscle loss far more reliably than sporadic cardio.",
+    "focusTags": ["consonant-clusters", "th-sound", "r-l-sound"],
+    "translations": {
+      "th": "การฝึกความแข็งแรงอย่างสม่ำเสมอช่วยเสริมความมั่นคงของข้อต่อและชะลอการสูญเสียกล้ามเนื้อตามวัยได้แน่นอนกว่าคาร์ดิโอแบบนานๆ ที",
+      "en": "Regular resistance exercise protects joints and preserves muscle as you age better than occasional cardio."
+    },
+    "tips": {
+      "th": "คำว่า 'muscle' ไม่ออกเสียงตัว c (/ˈmʌsəl/) และฝึกกลุ่มเสียง /str-/ กับ /-ŋθ/ ใน 'strength'",
+      "en": "Keep 'c' silent in 'muscle' (/ˈmʌsəl/) and articulate both the /str-/ onset and /-ŋθ/ ending in 'strength'."
+    }
+  },
+  {
+    "id": "c1-029",
+    "level": "C1",
+    "category": "Health",
+    "text": "Should persistent headaches accompany blurred vision, seeking prompt clinical evaluation is non-negotiable.",
+    "ipa": "/ʃʊd pərˈsɪstənt ˈhɛdeɪks əˈkʌmpəni blɜːrd ˈvɪʒən ˈsiːkɪŋ prɑːmpt ˈklɪnɪkəl ɪˌvæljuˈeɪʃən ɪz nɑːn nɪˈɡoʊʃəbəl/",
+    "linkedText": "Should persistent headaches-accompany blurred vision, seeking prompt clinical-evaluation is non-negotiable.",
+    "focusTags": ["stress-intonation", "consonant-clusters", "v-w-sound"],
+    "translations": {
+      "th": "หากมีอาการปวดศีรษะต่อเนื่องร่วมกับสายตาพร่ามัว การเข้ารับการประเมินทางการแพทย์โดยด่วนเป็นสิ่งที่ละเลยไม่ได้",
+      "en": "If ongoing headaches occur with blurry sight, getting urgent medical assessment is essential."
+    },
+    "tips": {
+      "th": "สังเกตการละ 'If' เป็น inversion 'Should persistent...' และคุมกลุ่มพยัญชนะ /-mpt/ ใน 'prompt'",
+      "en": "Notice the formal conditional inversion 'Should persistent...' and release the /-mpt/ cluster in 'prompt'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดแนะนำให้ทำอย่างไรหากปวดศีรษะต่อเนื่องร่วมกับตาพร่ามัว?", "en": "What does the speaker say is non-negotiable if persistent headaches occur with blurred vision?" },
+      "options": [
+        { "id": "a", "text": { "th": "เข้ารับการประเมินทางการแพทย์โดยด่วน", "en": "Seeking prompt clinical evaluation" } },
+        { "id": "b", "text": { "th": "พักสายตาในห้องมืดหนึ่งวัน", "en": "Resting in a dark room for one day" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "c1-030",
+    "level": "C1",
+    "category": "Health",
+    "text": "Mindful breathing exercises can dampen acute stress responses by signaling safety to the nervous system.",
+    "ipa": "/ˈmaɪndfəl ˈbriːðɪŋ ˈɛksərsaɪzɪz kən ˈdæmpən əˈkjuːt strɛs rɪˈspɑːnsɪz baɪ ˈsɪɡnəlɪŋ ˈseɪfti tə ðə ˈnɜːrvəs ˈsɪstəm/",
+    "linkedText": "Mindful breathing exercises can dampen-acute stress responses by signaling safety to the nervous system.",
+    "focusTags": ["th-sound", "reductions", "final-consonants"],
+    "translations": {
+      "th": "การฝึกหายใจอย่างมีสติช่วยลดการตอบสนองต่อความเครียดเฉียบพลันได้ด้วยการส่งสัญญาณความปลอดภัยไปยังระบบประสาท",
+      "en": "Intentional breathwork calms sudden stress reactions by telling your nervous system you are safe."
+    },
+    "tips": {
+      "th": "แยกเสียง /ð/ ใน 'breathing' (/ˈbriːðɪŋ/) ออกจากคำนาม 'breath' (/brɛθ/) และลด 'can' กับ 'to' ในคำเชื่อม",
+      "en": "Use voiced /ð/ in 'breathing' and reduce function words 'can' (/kən/) and 'to' (/tə/) for natural rhythm."
+    }
+  },
+  {
+    "id": "c1-031",
+    "level": "C1",
+    "category": "Health",
+    "text": "Preventive healthcare often receives far less acclaim than dramatic interventions, yet it saves infinitely more lives.",
+    "ipa": "/prɪˈvɛntɪv ˈhɛlθkɛr ˈɒfən rɪˈsiːvz fɑːr lɛs əˈkleɪm ðæn drəˈmætɪk ˌɪntərˈvɛnʃənz jɛt ɪt seɪvz ˈɪnfɪnətli mɔːr laɪvz/",
+    "linkedText": "Preventive healthcare often receives far less-acclaim than dramatic interventions, yet-it saves-infinitely more lives.",
+    "focusTags": ["stress-intonation", "th-sound", "v-w-sound"],
+    "translations": {
+      "th": "การดูแลสุขภาพเชิงป้องกันมักได้รับคำชื่นชมน้อยกว่าการรักษาในภาวะวิกฤต ทั้งที่ช่วยชีวิตผู้คนได้มากกว่าอย่างเทียบไม่ติด",
+      "en": "Preventive medicine gets less praise than emergency treatment even though it protects far more people."
+    },
+    "tips": {
+      "th": "เน้นคำเปรียบเทียบ 'Preventive' กับ 'dramatic' และคุมเสียงท้าย /vz/ ใน 'receives', 'saves' และ 'lives'",
+      "en": "Contrast 'Preventive' against 'dramatic', and keep the voiced /-vz/ endings clear in 'receives', 'saves', and 'lives'."
+    }
+  },
+  {
+    "id": "c1-032",
+    "level": "C1",
+    "category": "Tech & Media",
+    "text": "Algorithmic feeds quietly amplify outrage because indignation keeps users scrolling longer than nuance ever could.",
+    "ipa": "/ˌælɡəˈrɪðmɪk fiːdz ˈkwaɪətli ˈæmplɪfaɪ ˈaʊtreɪdʒ bɪˈkɒz ˌɪndɪɡˈneɪʃən kiːps ˈjuːzərz ˈskroʊlɪŋ ˈlɒŋɡər ðæn ˈnuːɑːns ˈɛvər kʊd/",
+    "linkedText": "Algorithmic feeds quietly amplify-outrage because-indignation keeps users scrolling longer than nuance-ever could.",
+    "focusTags": ["th-sound", "r-l-sound", "consonant-clusters"],
+    "translations": {
+      "th": "ฟีดที่ขับเคลื่อนด้วยอัลกอริทึมมักขยายความโกรธเกรี้ยวอย่างเงียบๆ เพราะความขุ่นเคืองตรึงผู้ใช้งานให้อยู่บนหน้าจอได้นานกว่าความละเอียดอ่อน",
+      "en": "Recommendation feeds boost anger because outrage holds attention longer than balanced commentary."
+    },
+    "tips": {
+      "th": "ฝึกเสียง /ðm/ ใน 'Algorithmic' (/ˌælɡəˈrɪðmɪk/) และควบกล้ำ /skr-/ ใน 'scrolling' รวมถึงเน้นคำตรงข้าม 'outrage' กับ 'nuance'",
+      "en": "Articulate the /-ðm-/ cluster in 'Algorithmic' and contrast 'outrage' with 'nuance'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "เหตุใดอัลกอริทึมจึงมักขยายเนื้อหาที่กระตุ้นความโกรธ?", "en": "Why do algorithmic feeds amplify outrage?" },
+      "options": [
+        { "id": "a", "text": { "th": "เพราะทำให้ผู้ใช้เลื่อนหน้าจอนานกว่าเนื้อหาที่สมดุล", "en": "Because indignation keeps users scrolling longer than nuance" } },
+        { "id": "b", "text": { "th": "เพราะเนื้อหาเชิงลึกไม่สามารถโหลดภาพได้", "en": "Because nuanced posts fail to load images" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "c1-033",
+    "level": "C1",
+    "category": "Tech & Media",
+    "text": "Seamless voice synthesis blurs the boundary between authentic journalism and fabricated commentary.",
+    "ipa": "/ˈsiːmləs vɔɪs ˈsɪnθəsɪs blɜːrz ðə ˈbaʊndəri bɪˈtwiːn ɔːˈθɛntɪk ˈdʒɜːrnəlɪzəm ænd ˈfæbrɪkeɪtɪd ˈkɑːməntɛri/",
+    "linkedText": "Seamless voice synthesis blurs the boundary between-authentic journalism-and fabricated commentary.",
+    "focusTags": ["th-sound", "v-w-sound", "stress-intonation"],
+    "translations": {
+      "th": "การสังเคราะห์เสียงที่แนบเนียนทำให้เส้นแบ่งระหว่างงานสื่อสารมวลชนที่แท้จริงกับความเห็นที่กุขึ้นพร่าเลือน",
+      "en": "Lifelike AI voices make it harder to tell real reporting apart from fake commentary."
+    },
+    "tips": {
+      "th": "แยกเสียง /v/ ใน 'voice' กับ /θ/ ใน 'synthesis' และ 'authentic' พร้อมเน้นคู่ตรงข้าม 'authentic' กับ 'fabricated'",
+      "en": "Distinguish /v/ in 'voice' from /θ/ in 'synthesis' and 'authentic', and stress 'authentic' versus 'fabricated'."
+    }
+  },
+  {
+    "id": "c1-034",
+    "level": "C1",
+    "category": "Tech & Media",
+    "text": "Never before have independent creators wielded such sophisticated distribution tools without traditional gatekeepers.",
+    "ipa": "/ˈnɛvər bɪˈfɔːr hæv ˌɪndɪˈpɛndənt kriˈeɪtərz ˈwiːldɪd sʌtʃ səˈfɪstɪkeɪtɪd ˌdɪstrɪˈbjuːʃən tuːlz wɪˈðaʊt trəˈdɪʃənəl ˈɡeɪtkiːpərz/",
+    "linkedText": "Never before have-independent creators wielded such sophisticated distribution tools without traditional gatekeepers.",
+    "focusTags": ["stress-intonation", "v-w-sound", "th-sound"],
+    "translations": {
+      "th": "ไม่เคยมีครั้งใดมาก่อนที่ครีเอเตอร์อิสระจะได้ครอบครองเครื่องมือเผยแพร่ผลงานอันล้ำสมัยโดยไม่ต้องพึ่งตัวกลางแบบดั้งเดิม",
+      "en": "Independent creators now have unprecedented access to advanced publishing tools without legacy media approval."
+    },
+    "tips": {
+      "th": "เน้นจังหวะ inversion 'Never before have...' และระวังเสียง /w/ ใน 'wielded' กับ /ð/ ใน 'without'",
+      "en": "Highlight the inversion 'Never before have...', voice /w/ in 'wielded', and keep /ð/ voiced in 'without'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ครีเอเตอร์อิสระในปัจจุบันได้เปรียบเรื่องใด?", "en": "What advantage do independent creators have today?" },
+      "options": [
+        { "id": "a", "text": { "th": "เครื่องมือเผยแพร่ที่ทันสมัยโดยไม่ต้องผ่านตัวกลางเดิม", "en": "Sophisticated distribution tools without traditional gatekeepers" } },
+        { "id": "b", "text": { "th": "การรับประกันรายได้จากสตูดิโอใหญ่", "en": "Guaranteed paychecks from major studios" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "c1-035",
+    "level": "C1",
+    "category": "Tech & Media",
+    "text": "Encrypting sensitive archives locally remains prudent, even when cloud providers tout airtight security.",
+    "ipa": "/ɪnˈkrɪptɪŋ ˈsɛnsətɪv ˈɑːrkaɪvz ˈloʊkəli rɪˈmeɪnz ˈpruːdənt ˈiːvən wɛn klaʊd prəˈvaɪdərz taʊt ˈɛrtaɪt sɪˈkjʊrəti/",
+    "linkedText": "Encrypting sensitive-archives locally remains prudent, even when cloud providers tout-airtight security.",
+    "focusTags": ["final-consonants", "v-w-sound", "consonant-clusters"],
+    "translations": {
+      "th": "การเข้ารหัสคลังข้อมูลสำคัญไว้ในเครื่องยังคงเป็นเรื่องรอบคอบ แม้ผู้ให้บริการคลาวด์จะโฆษณาว่าปลอดภัยไร้ช่องโหว่ก็ตาม",
+      "en": "Keeping local encrypted backups is still wise even when cloud platforms promise complete protection."
+    },
+    "tips": {
+      "th": "ออกเสียง 'archives' เป็น /ˈɑːrkaɪvz/ (ch = /k/) และคุมเสียงท้าย /-vz/ ก่อนเชื่อม 'sensitive-archives'",
+      "en": "Pronounce 'archives' with /k/ (/ˈɑːrkaɪvz/), finish the /-vz/ cluster, and link 'sensitive-archives'."
+    }
+  },
+  {
+    "id": "c1-036",
+    "level": "C1",
+    "category": "Tech & Media",
+    "text": "Unless platform governance prioritizes transparency over engagement metrics, public skepticism will only deepen.",
+    "ipa": "/ənˈlɛs ˈplætfɔːrm ˈɡʌvərnəns praɪˈɔːrətaɪzɪz trænsˈpærənsi ˈoʊvər ɪnˈɡeɪdʒmənt ˈmɛtrɪks ˈpʌblɪk ˈskɛptɪsɪzəm wɪl ˈoʊnli ˈdiːpən/",
+    "linkedText": "Unless platform governance prioritizes transparency-over engagement metrics, public skepticism will-only deepen.",
+    "focusTags": ["stress-intonation", "consonant-clusters", "r-l-sound"],
+    "translations": {
+      "th": "หากการกำกับดูแลแพลตฟอร์มยังไม่ให้ความสำคัญกับความโปร่งใสเหนือกว่าตัวชี้วัดยอดการมีส่วนร่วม ความเคลือบแคลงของสาธารณชนก็จะยิ่งทวีคูณ",
+      "en": "Public distrust will continue to grow unless tech platforms put openness ahead of click metrics."
+    },
+    "tips": {
+      "th": "เน้นคู่คำตรงข้าม 'transparency' กับ 'engagement metrics' และออกเสียง 'skepticism' (/ˈskɛptɪsɪzəm/) ให้ครบพยางค์",
+      "en": "Contrast 'transparency' with 'engagement metrics' and keep every syllable of 'skepticism' clear."
+    }
+  },
+  {
+    "id": "c1-037",
+    "level": "C1",
+    "category": "Phonetics Focus",
+    "text": "Conscientious linguists scrutinize rhythm, vowel length, and consonant clusters in spontaneous speech.",
+    "ipa": "/ˌkɑːnʃiˈɛnʃəs ˈlɪŋɡwɪsts ˈskruːtənaɪz ˈrɪðəm ˈvaʊəl lɛŋθ ænd ˈkɑːnsənənt ˈklʌstərz ɪn spɑːnˈteɪniəs spiːtʃ/",
+    "linkedText": "Conscientious linguists scrutinize rhythm, vowel length, and consonant clusters-in spontaneous speech.",
+    "focusTags": ["consonant-clusters", "th-sound", "v-w-sound"],
+    "translations": {
+      "th": "นักภาษาศาสตร์ที่ละเอียดรอบคอบจะพินิจจังหวะ ความยาวสระ และกลุ่มพยัญชนะควบกล้ำในคำพูดที่เป็นธรรมชาติ",
+      "en": "Careful linguists closely examine timing, vowel duration, and consonant groups in natural speech."
+    },
+    "tips": {
+      "th": "ระวังกลุ่มเสียง /-sts/ ใน 'linguists', silent 'h' ใน 'rhythm' (/ˈrɪðəm/) และ /ŋθ/ ใน 'length'",
+      "en": "Hold the /-sts/ ending in 'linguists', keep 'h' silent in 'rhythm' (/ˈrɪðəm/), and release /-ŋθ/ in 'length'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "นักภาษาศาสตร์ตรวจสอบองค์ประกอบใดในคำพูดที่เป็นธรรมชาติ?", "en": "What do conscientious linguists scrutinize in spontaneous speech?" },
+      "options": [
+        { "id": "a", "text": { "th": "จังหวะ ความยาวสระ และพยัญชนะควบกล้ำ", "en": "Rhythm, vowel length, and consonant clusters" } },
+        { "id": "b", "text": { "th": "ความหมายของสำนวนโบราณเท่านั้น", "en": "Only the meaning of archaic idioms" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "c1-038",
+    "level": "C1",
+    "category": "Phonetics Focus",
+    "text": "A thorough rehearsal ironed out the awkward liaison between the sixth paragraph and the subtle coda.",
+    "ipa": "/ə ˈθɜːroʊ rɪˈhɜːrsəl ˈaɪərnd aʊt ði ˈɔːkwərd liˈeɪzɑːn bɪˈtwiːn ðə sɪksθ ˈpærəɡræf ænd ðə ˈsʌtəl ˈkoʊdə/",
+    "linkedText": "A thorough rehearsal ironed-out the-awkward liaison between the sixth paragraph-and the subtle coda.",
+    "focusTags": ["th-sound", "consonant-clusters", "linking-sounds"],
+    "translations": {
+      "th": "การซ้อมอย่างละเอียดช่วยปรับรอยต่อที่ขัดเขินระหว่างย่อหน้าที่หกกับท่อนปิดท้ายอันประณีตให้ลื่นไหล",
+      "en": "Careful practice smoothed out the clumsy transition between the sixth paragraph and the delicate ending."
+    },
+    "tips": {
+      "th": "ฝึกกลุ่มเสียงยาก /-ksθ/ ใน 'sixth' (/sɪksθ/), ไม่ออกเสียง b ใน 'subtle' และเชื่อม 'ironed-out' เป็น /ˈaɪərndaʊt/",
+      "en": "Practice the tricky /-ksθ/ cluster in 'sixth', keep 'b' silent in 'subtle', and link 'ironed-out'."
+    }
+  },
+  {
+    "id": "c1-039",
+    "level": "C1",
+    "category": "Phonetics Focus",
+    "text": "Whether the colonel's schedule accommodates twelve simultaneous workshops hinges on crisp vocal projection.",
+    "ipa": "/ˈwɛðər ðə ˈkɜːrnəlz ˈskɛdʒuːl əˈkɑːmədeɪts twɛlv ˌsaɪməlˈteɪniəs ˈwɜːrkʃɑːps ˈhɪndʒɪz ɒn krɪsp ˈvoʊkəl prəˈdʒɛkʃən/",
+    "linkedText": "Whether the colonel's schedule-accommodates twelve simultaneous workshops hinges-on crisp vocal projection.",
+    "focusTags": ["v-w-sound", "consonant-clusters", "r-l-sound"],
+    "translations": {
+      "th": "กำหนดการของพันเอกจะรองรับเวิร์กช็อปพร้อมกันสิบสองห้องได้หรือไม่ ขึ้นอยู่กับการเปล่งเสียงที่คมชัด",
+      "en": "Whether the colonel's timetable can fit twelve concurrent sessions depends on clear voice projection."
+    },
+    "tips": {
+      "th": "คำว่า 'colonel' ออกเสียงเหมือน 'kernel' (/ˈkɜːrnəl/) และแยกเสียง /w/ ใน 'Whether' ออกจาก /v/ ใน 'twelve' และ 'vocal'",
+      "en": "Pronounce 'colonel' as /ˈkɜːrnəl/, and contrast /w/ in 'Whether' against /v/ in 'twelve' and 'vocal'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "คำว่า 'colonel' ในประโยคนี้มีเสียงอ่านตรงกับข้อใด?", "en": "Which pronunciation matches the word 'colonel' in this sentence?" },
+      "options": [
+        { "id": "a", "text": { "th": "ออกเสียงว่า /ˈkɜːrnəl/ (คล้าย kernel)", "en": "Pronounced /ˈkɜːrnəl/ (like kernel)" } },
+        { "id": "b", "text": { "th": "ออกเสียงตัว o สองตัวเต็มๆ ว่า /koʊˈloʊnəl/", "en": "Pronounced literally as /koʊˈloʊnəl/" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "c1-040",
+    "level": "C1",
+    "category": "Phonetics Focus",
+    "text": "Fluency demands linking reduced function words effortlessly without swallowing crucial final consonants.",
+    "ipa": "/ˈfluːənsi dɪˈmændz ˈlɪŋkɪŋ rɪˈduːst ˈfʌŋkʃən wɜːrdz ˈɛfərtləsli wɪˈðaʊt ˈswɑːloʊɪŋ ˈkruːʃəl ˈfaɪnəl ˈkɑːnsənənts/",
+    "linkedText": "Fluency demands linking reduced function words-effortlessly without swallowing crucial final consonants.",
+    "focusTags": ["final-consonants", "reductions", "linking-sounds"],
+    "translations": {
+      "th": "ความคล่องแคล่วทางภาษาต้องการการเชื่อมคำหน้าที่ที่ลดเสียงอย่างเป็นธรรมชาติโดยไม่กลืนเสียงพยัญชนะท้ายคำสำคัญ",
+      "en": "Speaking smoothly means connecting weak words naturally while still pronouncing key word endings."
+    },
+    "tips": {
+      "th": "คุมเสียงท้ายคำ 'demands' (/dz/), 'reduced' (/st/) และ 'consonants' (/nts/) ให้ชัดแม้พูดเชื่อมคำอย่างรวดเร็ว",
+      "en": "Keep /-dz/ in 'demands', /-st/ in 'reduced', and /-nts/ in 'consonants' audible while linking 'words-effortlessly'."
+    }
+  },
+  {
+    "id": "c1-041",
+    "level": "C1",
+    "category": "Story & Opinion",
+    "text": "Looking back, what masqueraded as an unforgivable setback actually spared me from a stagnant career.",
+    "ipa": "/ˈlʊkɪŋ bæk wʌt ˌmæskəˈreɪdɪd æz ən ˌʌnfərˈɡɪvəbəl ˈsɛtbæk ˈæktʃuəli spɛrd miː frəm ə ˈstæɡnənt kəˈrɪr/",
+    "linkedText": "Looking back, what masqueraded-as-an unforgivable setback actually spared me from-a stagnant career.",
+    "focusTags": ["linking-sounds", "stress-intonation", "r-l-sound"],
+    "translations": {
+      "th": "เมื่อมองย้อนกลับไป สิ่งที่เคยดูเหมือนความพ่ายแพ้ที่ให้อภัยไม่ได้ แท้จริงแล้วกลับช่วยฉันให้พ้นจากเส้นทางอาชีพที่หยุดนิ่ง",
+      "en": "In hindsight, what looked like a terrible failure actually saved me from getting stuck in a dead-end job."
+    },
+    "tips": {
+      "th": "อ่าน 'masqueraded' เป็น /ˌmæskəˈreɪdɪd/ เชื่อม 'masqueraded-as-an' และเน้นคู่ตรงข้าม 'setback' กับ 'spared'",
+      "en": "Link 'masqueraded-as-an' smoothly and use contrastive stress between 'unforgivable setback' and 'spared'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "เมื่อมองย้อนกลับไป ผู้พูดมองความล้มเหลวในอดีตอย่างไร?", "en": "Looking back, how does the speaker view the past setback?" },
+      "options": [
+        { "id": "a", "text": { "th": "มันช่วยไม่ให้ต้องติดอยู่ในอาชีพที่หยุดนิ่ง", "en": "It saved them from a stagnant career" } },
+        { "id": "b", "text": { "th": "มันทำลายโอกาสทางอาชีพทั้งหมด", "en": "It ruined all future career options" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "c1-042",
+    "level": "C1",
+    "category": "Story & Opinion",
+    "text": "I have come to distrust sweeping certainties, for wisdom usually resides in the uncomfortable gray areas.",
+    "ipa": "/aɪ hæv kʌm tə dɪsˈtrʌst ˈswiːpɪŋ ˈsɜːrtəntiz fɔːr ˈwɪzdəm ˈjuːʒuəli rɪˈzaɪdz ɪn ði ʌnˈkʌmftərbəl ɡreɪ ˈɛriəz/",
+    "linkedText": "I've come to distrust sweeping certainties, for wisdom usually resides-in the-uncomfortable gray areas.",
+    "focusTags": ["reductions", "linking-sounds", "r-l-sound"],
+    "translations": {
+      "th": "ฉันเริ่มไม่ไว้ใจความมั่นใจแบบเหมารวม เพราะปัญญามักซ่อนอยู่ในพื้นที่สีเทาที่ชวนอึดอัดเสมอ",
+      "en": "I've learned to doubt absolute claims because real insight usually lives in complex middle ground."
+    },
+    "tips": {
+      "th": "ลดรูป 'I have' เป็น 'I've', ออกเสียง 'uncomfortable' แบบ 4 พยางค์ (/ʌnˈkʌmftərbəl/) และเปลี่ยน 'the' เป็น /ði/ หน้าเสียงสระ",
+      "en": "Reduce 'I have' to 'I've', use the natural 4-syllable 'uncomfortable', and link 'the-uncomfortable' with /ði/."
+    }
+  },
+  {
+    "id": "c1-043",
+    "level": "C1",
+    "category": "Story & Opinion",
+    "text": "Little did the skeptical critics realize that the modest pamphlet would ignite a decade-long debate.",
+    "ipa": "/ˈlɪtəl dɪd ðə ˈskɛptɪkəl ˈkrɪtɪks ˈriːəlaɪz ðæt ðə ˈmɑːdɪst ˈpæmflət wʊd ɪɡˈnaɪt ə ˈdɛkeɪd lɒŋ dɪˈbeɪt/",
+    "linkedText": "Little did the skeptical critics realize that the modest pamphlet would-ignite a decade-long debate.",
+    "focusTags": ["stress-intonation", "r-l-sound", "final-consonants"],
+    "translations": {
+      "th": "นักวิจารณ์ผู้ขี้สงสัยแทบไม่รู้เลยว่าจุลสารเล่มเล็กๆ นั้นจะจุดประกายการถกเถียงยาวนานนับทศวรรษ",
+      "en": "Doubting reviewers had no idea that the short booklet would spark ten years of discussion."
+    },
+    "tips": {
+      "th": "เน้นโครงสร้าง inversion 'Little did...' และคำว่า 'pamphlet' ออกเสียง ph เป็น /f/ (/ˈpæmflət/)",
+      "en": "Stress 'Little' for dramatic inversion, articulate 'ph' as /f/ in 'pamphlet', and link 'would-ignite'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "นักวิจารณ์ประเมินจุลสารเล่มนั้นพลาดเรื่องใด?", "en": "What did the skeptical critics fail to realize about the pamphlet?" },
+      "options": [
+        { "id": "a", "text": { "th": "มันจะจุดประเด็นถกเถียงยาวนานนับสิบปี", "en": "That it would ignite a decade-long debate" } },
+        { "id": "b", "text": { "th": "มันจะถูกสั่งห้ามตีพิมพ์ในวันรุ่งขึ้น", "en": "That it would be banned the next day" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "c1-044",
+    "level": "C1",
+    "category": "Story & Opinion",
+    "text": "True nostalgia rarely longs for the past as it actually was, but rather for a simplified memory.",
+    "ipa": "/truː nɑːˈstældʒə ˈrɛrli lɒŋz fɔːr ðə pæst æz ɪt ˈæktʃuəli wʌz bət ˈræðər fɔːr ə ˈsɪmplɪfaɪd ˈmɛməri/",
+    "linkedText": "True nostalgia rarely longs for the past-as-it actually was, but rather for-a simplified memory.",
+    "focusTags": ["th-sound", "r-l-sound", "stress-intonation"],
+    "translations": {
+      "th": "ความโหยหาอดีตที่แท้จริงแทบไม่ได้คิดถึงอดีตตามความเป็นจริง แต่โหยหาความทรงจำที่ถูกทำให้เรียบง่ายขึ้นต่างหาก",
+      "en": "Nostalgia seldom misses how the past truly felt; instead, it misses an edited version of it."
+    },
+    "tips": {
+      "th": "คุมเสียง /r/ และ /l/ ใน 'rarely longs' และเน้นคู่ตรงข้าม 'actually was' กับ 'simplified memory'",
+      "en": "Control the /r/-/l/ sequence in 'rarely longs', link 'past-as-it', and contrast 'actually was' with 'simplified memory'."
+    }
+  },
+  {
+    "id": "c1-045",
+    "level": "C1",
+    "category": "Story & Opinion",
+    "text": "Mistaking sheer busyness for meaningful progress is a seductive trap our culture rewards far too often.",
+    "ipa": "/mɪˈsteɪkɪŋ ʃɪr ˈbɪzinəs fɔːr ˈmiːnɪŋfəl ˈprɑːɡrɛs ɪz ə sɪˈdʌktɪv træp aʊər ˈkʌltʃər rɪˈwɔːrdz fɑːr tuː ˈɒfən/",
+    "linkedText": "Mistaking sheer busyness for meaningful progress-is a seductive trap our culture rewards far too often.",
+    "focusTags": ["stress-intonation", "linking-sounds", "r-l-sound"],
+    "translations": {
+      "th": "การเข้าใจผิดว่าความยุ่งตลอดเวลาคือความก้าวหน้าที่แท้จริง เป็นกับดักอันเย้ายวนที่วัฒนธรรมของเรามักให้รางวัลมากเกินไป",
+      "en": "Confusing constant activity with real achievement is an appealing mistake society praises too much."
+    },
+    "tips": {
+      "th": "คำว่า 'busyness' อ่านว่า /ˈbɪzinəs/ (3 พยางค์) และเน้นคำตรงข้าม 'busyness' กับ 'progress'",
+      "en": "Pronounce 'busyness' as three syllables /ˈbɪzinəs/ and place contrastive stress on 'busyness' vs. 'progress'."
+    }
+  },
+  {
+    "id": "c1-046",
+    "level": "C1",
+    "category": "Academic",
+    "text": "Empirical evidence corroborates the hypothesis that early bilingualism sharpens executive control.",
+    "ipa": "/ɪmˈpɪrɪkəl ˈɛvɪdəns kəˈrɑːbəreɪts ðə haɪˈpɑːθəsɪs ðæt ˈɜːrli baɪˈlɪŋɡwəlɪzəm ˈʃɑːrpənz ɪɡˈzɛkjətɪv kənˈtroʊl/",
+    "linkedText": "Empirical evidence corroborates the hypothesis that-early bilingualism sharpens-executive control.",
+    "focusTags": ["th-sound", "v-w-sound", "r-l-sound"],
+    "translations": {
+      "th": "หลักฐานเชิงประจักษ์สนับสนุนสมมติฐานที่ว่าการรู้สองภาษาตั้งแต่วัยเยาว์ช่วยลับคมความสามารถด้านการควบคุมเชิงบริหารของสมอง",
+      "en": "Real-world studies back up the idea that growing up bilingual strengthens mental focus and planning."
+    },
+    "tips": {
+      "th": "แยกเสียง /θ/ ใน 'hypothesis' กับ /ð/ ใน 'the' และ 'that' พร้อมเชื่อม 'sharpens-executive'",
+      "en": "Keep /θ/ voiceless in 'hypothesis' vs. voiced /ð/ in 'the/that', and link 'sharpens-executive'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "หลักฐานเชิงประจักษ์สนับสนุนข้อสรุปใด?", "en": "What does the empirical evidence support?" },
+      "options": [
+        { "id": "a", "text": { "th": "การรู้สองภาษาตั้งแต่เด็กช่วยพัฒนาการควบคุมเชิงบริหาร", "en": "Early bilingualism sharpens executive control" } },
+        { "id": "b", "text": { "th": "การเรียนภาษาที่สองทำให้พูดภาษาแม่ช้าลง", "en": "Learning two languages slows down native speech" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "c1-047",
+    "level": "C1",
+    "category": "Academic",
+    "text": "While correlation remains unmistakable, establishing strict causality requires longitudinal controlled trials.",
+    "ipa": "/waɪl ˌkɔːrəˈleɪʃən rɪˈmeɪnz ˌʌnmɪˈsteɪkəbəl ɪˈstæblɪʃɪŋ strɪkt kɔːˈzæləti rɪˈkwaɪərz ˌlɑːndʒɪˈtuːdənəl kənˈtroʊld traɪəlz/",
+    "linkedText": "While correlation remains-unmistakable, establishing strict causality requires longitudinal controlled trials.",
+    "focusTags": ["stress-intonation", "consonant-clusters", "r-l-sound"],
+    "translations": {
+      "th": "แม้ความสัมพันธ์เชิงสหสัมพันธ์จะชัดเจนอย่างปฏิเสธไม่ได้ แต่การพิสูจน์ความเป็นเหตุเป็นผลอย่างเคร่งครัดต้องอาศัยการทดลองระยะยาวที่มีกลุ่มควบคุม",
+      "en": "Even when two trends clearly move together, proving cause and effect demands long-term controlled studies."
+    },
+    "tips": {
+      "th": "เน้นคู่คำวิชาการ 'correlation' กับ 'causality' และคุมควบกล้ำ /str-/ กับ /-kt/ ใน 'strict' รวมถึง /-ld/ ใน 'controlled'",
+      "en": "Contrast 'correlation' with 'causality', articulate /-kt/ in 'strict', and link 'remains-unmistakable'."
+    }
+  },
+  {
+    "id": "c1-048",
+    "level": "C1",
+    "category": "Academic",
+    "text": "A nuanced critique ought to acknowledge methodological flaws without dismissing the study's broader insight.",
+    "ipa": "/ə ˈnuːɑːnst krɪˈtiːk ɔːt tu əkˈnɑːlɪdʒ ˌmɛθədəˈlɑːdʒɪkəl flɔːz wɪˈðaʊt dɪsˈmɪsɪŋ ðə ˈstʌdiz ˈbrɔːdər ˈɪnsaɪt/",
+    "linkedText": "A nuanced critique ought-to acknowledge methodological flaws without dismissing the study's broader insight.",
+    "focusTags": ["th-sound", "consonant-clusters", "final-consonants"],
+    "translations": {
+      "th": "บทวิจารณ์ที่รอบด้านควรยอมรับข้อบกพร่องเชิงระเบียบวิธีวิจัยโดยไม่ปัดตกข้อค้นพบภาพรวมของงานศึกษา",
+      "en": "A balanced review recognizes weaknesses in how research was done without rejecting its main takeaway."
+    },
+    "tips": {
+      "th": "คำว่า 'critique' ลงเสียงท้าย /k/, 'ought' ไม่ออกเสียง gh (/ɔːt/) และ 'acknowledge' ไม่ออกเสียง k ใน 'kn-' (/əkˈnɑːlɪdʒ/)",
+      "en": "Keep 'gh' silent in 'ought', 'k' silent in 'acknowledge', and finish 'nuanced' with /-nst/."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "บทวิจารณ์ที่ดีควรทำอย่างไรกับงานวิจัยที่มีข้อบกพร่องเชิงวิธีวิจัย?", "en": "How should a nuanced critique handle methodological flaws?" },
+      "options": [
+        { "id": "a", "text": { "th": "ยอมรับข้อบกพร่องโดยไม่ปัดตกข้อค้นพบภาพรวม", "en": "Acknowledge the flaws without dismissing the broader insight" } },
+        { "id": "b", "text": { "th": "ปฏิเสธผลการศึกษาทั้งหมดทันที", "en": "Reject the entire study outright" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "c1-049",
+    "level": "C1",
+    "category": "Academic",
+    "text": "The symposium underscored how interdisciplinary synthesis solves problems that isolated specialties overlook.",
+    "ipa": "/ðə sɪmˈpoʊziəm ˌʌndərˈskɔːrd haʊ ˌɪntərdɪˈsɪpləˌnɛri ˈsɪnθəsɪs sɑːlvz ˈprɑːbləmz ðæt ˈaɪsəleɪtɪd ˈspɛʃəltiz ˌoʊvərˈlʊk/",
+    "linkedText": "The symposium underscored how interdisciplinary synthesis solves problems that-isolated specialties-overlook.",
+    "focusTags": ["consonant-clusters", "th-sound", "v-w-sound"],
+    "translations": {
+      "th": "การประชุมวิชาการเน้นย้ำว่าการบูรณาการข้ามศาสตร์ช่วยแก้ปัญหาที่สาขาเฉพาะทางแบบแยกส่วนมักมองข้าม",
+      "en": "The academic conference showed how combining different fields fixes issues that narrow specialists miss."
+    },
+    "tips": {
+      "th": "คุมควบกล้ำ /-lvz/ ใน 'solves' และเสียง /θ/ ใน 'synthesis' รวมถึงเชื่อม 'that-isolated' และ 'specialties-overlook'",
+      "en": "Release the /-lvz/ ending in 'solves', keep /θ/ crisp in 'synthesis', and link 'that-isolated'."
+    }
+  },
+  {
+    "id": "c1-050",
+    "level": "C1",
+    "category": "Academic",
+    "text": "So rigorous was the peer review that even minor ambiguities in the abstract were promptly rectified.",
+    "ipa": "/soʊ ˈrɪɡərəs wʌz ðə pɪr rɪˈvjuː ðæt ˈiːvən ˈmaɪnər ˌæmbɪˈɡjuːətiz ɪn ði ˈæbstrækt wɜːr ˈprɑːmptli ˈrɛktɪfaɪd/",
+    "linkedText": "So rigorous was the peer review that-even minor ambiguities-in the-abstract were promptly rectified.",
+    "focusTags": ["stress-intonation", "linking-sounds", "r-l-sound"],
+    "translations": {
+      "th": "การตรวจสอบโดยผู้ทรงคุณวุฒิเข้มข้นมากเสียจนแม้แต่ความกำกวมเล็กน้อยในบทคัดย่อยังถูกแก้ไขอย่างทันท่วงที",
+      "en": "The expert review was so thorough that even tiny unclear points in the summary were fixed right away."
+    },
+    "tips": {
+      "th": "จับจังหวะ inversion 'So rigorous was...' ออกเสียง 'the' เป็น /ði/ หน้า 'abstract' และคุมควบกล้ำ /-mptl-/ ใน 'promptly'",
+      "en": "Emphasize 'So rigorous' for inversion, use /ði/ before 'abstract', and keep 'promptly' crisp."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ความเข้มข้นของการตรวจสอบโดยผู้ทรงคุณวุฒิส่งผลอย่างไรต่อบทคัดย่อ?", "en": "What was the result of the rigorous peer review on the abstract?" },
+      "options": [
+        { "id": "a", "text": { "th": "ความกำกวมเล็กน้อยถูกแก้ไขอย่างรวดเร็ว", "en": "Even minor ambiguities were promptly rectified" } },
+        { "id": "b", "text": { "th": "บทคัดย่อถูกตัดทิ้งทั้งหมด", "en": "The abstract was removed completely" } }
+      ],
+      "answerId": "a"
     }
   }
 ]

@@ -179,19 +179,19 @@ describe('PracticeRoom', () => {
     );
 
     const card = screen.getByText('Good morning, how are you?');
-    expect(screen.getByText('1 / 4')).toBeInTheDocument();
+    expect(screen.getByText('1 / 50')).toBeInTheDocument();
 
     // Swipe left -> next page
     fireEvent.touchStart(card, { touches: [{ clientX: 250, clientY: 120 }] });
     fireEvent.touchEnd(card, { changedTouches: [{ clientX: 120, clientY: 125 }] });
     expect(screen.getByText('Think about this tree.')).toBeInTheDocument();
-    expect(screen.getByText('2 / 4')).toBeInTheDocument();
+    expect(screen.getByText('2 / 50')).toBeInTheDocument();
 
     // Swipe right -> previous page
     const card2 = screen.getByText('Think about this tree.');
     fireEvent.touchStart(card2, { touches: [{ clientX: 100, clientY: 120 }] });
     fireEvent.touchEnd(card2, { changedTouches: [{ clientX: 220, clientY: 122 }] });
     expect(screen.getByText('Good morning, how are you?')).toBeInTheDocument();
-    expect(screen.getByText('1 / 4')).toBeInTheDocument();
+    expect(screen.getByText('1 / 50')).toBeInTheDocument();
   });
 });

@@ -108,5 +108,15 @@
   "hideLessons": "Hide lessons",
   "lessonsCount": "lessons",
   "noLessonsMatch": "No lessons match these filters.",
-  "swipeHint": "Swipe left/right to switch pages"
+  "swipeHint": "Swipe left/right to switch pages",
+  "orderSequential": "By ID",
+  "orderRandom": "Random",
+  "reshuffle": "Shuffle",
+  "searchLessonPlaceholder": "Search by ID or keyword...",
+  "comboStreak": "Combo",
+  "rankA1": "RANK E",
+  "rankA2": "RANK D",
+  "rankB1": "RANK C",
+  "rankB2": "RANK B",
+  "rankC1": "RANK S"
 }

@@ -1,6 +1,6 @@
 [
   {
-    "id": "a1-daily-001",
+    "id": "a1-001",
     "level": "A1",
     "category": "Daily Life",
     "text": "Good morning, how are you?",
@@ -25,7 +25,7 @@
     }
   },
   {
-    "id": "a1-phonics-002",
+    "id": "a1-002",
     "level": "A1",
     "category": "Phonetics Focus",
     "text": "Think about this tree.",
@@ -42,7 +42,7 @@
     }
   },
   {
-    "id": "a1-daily-003",
+    "id": "a1-003",
     "level": "A1",
     "category": "Daily Life",
     "text": "I like red apples very much.",
@@ -59,7 +59,7 @@
     }
   },
   {
-    "id": "a1-daily-004",
+    "id": "a1-004",
     "level": "A1",
     "category": "Daily Life",
     "text": "Please close the door softly.",
@@ -73,6 +73,967 @@
     "tips": {
       "th": "ระวังเสียงควบกล้ำ 'Please' (/pl/) และ 'close' (/kl/) ไม่ควรแทรกสระ 'อะ' ระหว่างพยัญชนะ และออกเสียง /z/ ท้ายคำ",
       "en": "Keep /pl/ in 'Please' and /kl/ in 'close' tight without inserting an extra vowel; voice the final /z/."
+    }
+  },
+  {
+    "id": "a1-005",
+    "level": "A1",
+    "category": "Daily Life",
+    "text": "I wake up at seven o'clock.",
+    "ipa": "/aɪ weɪk ʌp æt ˈsɛvən əˈklɒk/",
+    "linkedText": "I way-kup ət seven-ə-clock.",
+    "focusTags": ["linking-sounds", "v-w-sound", "reductions"],
+    "translations": {
+      "th": "ฉันตื่นนอนตอนเจ็ดโมงเช้า",
+      "en": "Saying what time you get out of bed in the morning."
+    },
+    "tips": {
+      "th": "เชื่อมเสียง /k/ ท้าย 'wake' เข้ากับ 'up' เป็น 'way-kup' และห่อริมฝีปากสำหรับ /w/ ใน 'wake'",
+      "en": "Link the /k/ in 'wake' to 'up' and round your lips for /w/ in 'wake'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดตื่นนอนกี่โมง?", "en": "What time does the speaker wake up?" },
+      "options": [
+        { "id": "a", "text": { "th": "6 โมงเช้า", "en": "6:00" } },
+        { "id": "b", "text": { "th": "7 โมงเช้า", "en": "7:00" } },
+        { "id": "c", "text": { "th": "8 โมงเช้า", "en": "8:00" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "a1-006",
+    "level": "A1",
+    "category": "Daily Life",
+    "text": "She brushes her teeth every night.",
+    "ipa": "/ʃiː ˈbrʌʃɪz hɜːr tiːθ ˈɛvri naɪt/",
+    "linkedText": "She brushes-er teeth ev-ry night.",
+    "focusTags": ["th-sound", "final-consonants"],
+    "translations": {
+      "th": "เธอแปรงฟันทุกคืน",
+      "en": "Describing a regular bedtime habit."
+    },
+    "tips": {
+      "th": "ออกเสียง /θ/ ท้ายคำ 'teeth' โดยแตะปลายลิ้นระหว่างฟัน และออกเสียง /t/ ท้าย 'night' ให้ชัด",
+      "en": "Finish 'teeth' with a gentle voiceless /θ/ and keep the final /t/ in 'night' crisp."
+    }
+  },
+  {
+    "id": "a1-007",
+    "level": "A1",
+    "category": "Food & Cafe",
+    "text": "Can I have a cup of hot coffee?",
+    "ipa": "/kæn aɪ hæv ə kʌp əv hɒt ˈkɒfi/",
+    "linkedText": "Kə-nai ha-və cu-pəv hot coffee?",
+    "focusTags": ["linking-sounds", "reductions"],
+    "translations": {
+      "th": "ขอกาแฟร้อนหนึ่งแก้วได้ไหมครับ/คะ",
+      "en": "A polite way to order hot coffee at a cafe."
+    },
+    "tips": {
+      "th": "คำว่า 'of' ลดรูปเสียงเป็น /əv/ และเชื่อม 'cup of' เป็น 'cu-pəv' เพื่อให้พูดได้เป็นธรรมชาติ",
+      "en": "Reduce 'of' to /əv/ and link 'cup of' smoothly as 'cu-pəv'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดสั่งเครื่องดื่มอะไร?", "en": "What drink does the speaker order?" },
+      "options": [
+        { "id": "a", "text": { "th": "กาแฟร้อน", "en": "Hot coffee" } },
+        { "id": "b", "text": { "th": "ชาเย็น", "en": "Iced tea" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "a1-008",
+    "level": "A1",
+    "category": "Food & Cafe",
+    "text": "This bread is warm and fresh.",
+    "ipa": "/ðɪs brɛd ɪz wɔːrm ænd frɛʃ/",
+    "linkedText": "This bre-diz war-mən fresh.",
+    "focusTags": ["consonant-clusters", "th-sound", "v-w-sound"],
+    "translations": {
+      "th": "ขนมปังนี้อุ่นและสดใหม่มาก",
+      "en": "Saying that the bread was recently baked and still warm."
+    },
+    "tips": {
+      "th": "ออกเสียงควบกล้ำ /br/ ใน 'bread' และ /fr/ ใน 'fresh' โดยไม่แทรกเสียงสระตรงกลาง",
+      "en": "Blend /br/ in 'bread' and /fr/ in 'fresh' smoothly without adding an extra vowel."
+    }
+  },
+  {
+    "id": "a1-009",
+    "level": "A1",
+    "category": "Food & Cafe",
+    "text": "I want two glasses of cold water.",
+    "ipa": "/aɪ wɒnt tuː ˈɡlɑːsɪz əv koʊld ˈwɔːtər/",
+    "linkedText": "I want two glasse-zəv cold water.",
+    "focusTags": ["r-l-sound", "v-w-sound", "reductions"],
+    "translations": {
+      "th": "ฉันขอน้ำเย็นสองแก้ว",
+      "en": "Asking for two glasses of chilled water."
+    },
+    "tips": {
+      "th": "เน้นเสียง /l/ ใน 'glasses' และ 'cold' ให้ลิ้นแตะเพดานปาก และห่อปากออกเสียง /w/ ใน 'water'",
+      "en": "Touch the tongue tip behind your top teeth for /l/ in 'glasses' and 'cold', and round your lips for /w/ in 'water'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดต้องการน้ำกี่แก้ว?", "en": "How many glasses of water does the speaker want?" },
+      "options": [
+        { "id": "a", "text": { "th": "หนึ่งแก้ว", "en": "One glass" } },
+        { "id": "b", "text": { "th": "สองแก้ว", "en": "Two glasses" } },
+        { "id": "c", "text": { "th": "สามแก้ว", "en": "Three glasses" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "a1-010",
+    "level": "A1",
+    "category": "Food & Cafe",
+    "text": "Do you take sugar in your tea?",
+    "ipa": "/duː juː teɪk ˈʃʊɡər ɪn jʊər tiː/",
+    "linkedText": "Də-you take shuga-rin your tea?",
+    "focusTags": ["stress-intonation", "linking-sounds"],
+    "translations": {
+      "th": "คุณใส่น้ำตาลในชาไหม",
+      "en": "Asking if someone wants sugar added to their tea."
+    },
+    "tips": {
+      "th": "คำถาม Yes/No มักขึ้นเสียงสูงท้ายประโยคที่คำว่า 'tea' และเชื่อม 'sugar in' เป็น 'shuga-rin'",
+      "en": "Use rising intonation on 'tea' for a yes/no question and link 'sugar in'."
+    }
+  },
+  {
+    "id": "a1-011",
+    "level": "A1",
+    "category": "Food & Cafe",
+    "text": "The soup tastes very salty today.",
+    "ipa": "/ðə suːp teɪsts ˈvɛri ˈsɔːlti təˈdeɪ/",
+    "linkedText": "The soup tastes very salty today.",
+    "focusTags": ["final-consonants", "v-w-sound"],
+    "translations": {
+      "th": "ซุปวันนี้รสชาติเค็มมากเลย",
+      "en": "Commenting that the soup has too much salt today."
+    },
+    "tips": {
+      "th": "ฝึกออกเสียงท้าย -sts ใน 'tastes' ให้ครบทั้ง /s/ /t/ /s/ และออกเสียง /v/ ใน 'very' ด้วยฟันบนแตะริมฝีปากล่าง",
+      "en": "Pronounce the final /-sts/ cluster in 'tastes' clearly and vibrate /v/ in 'very'."
+    }
+  },
+  {
+    "id": "a1-012",
+    "level": "A1",
+    "category": "Travel",
+    "text": "Where is the nearest train station?",
+    "ipa": "/wɛər ɪz ðə ˈnɪərɪst treɪn ˈsteɪʃən/",
+    "linkedText": "Whe-riz the nearest train station?",
+    "focusTags": ["linking-sounds", "consonant-clusters", "stress-intonation"],
+    "translations": {
+      "th": "สถานีรถไฟที่ใกล้ที่สุดอยู่ที่ไหน",
+      "en": "Asking for directions to the closest train station."
+    },
+    "tips": {
+      "th": "เชื่อม 'Where is' เป็น 'Whe-riz' และเน้นคำสำคัญที่ 'nearest' กับ 'train station' ส่วนประโยคคำถาม Wh- ลงเสียงต่ำท้ายประโยค",
+      "en": "Link 'Where is' smoothly and use falling intonation at the end of this Wh- question."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดกำลังมองหาสถานที่ใด?", "en": "What place is the speaker looking for?" },
+      "options": [
+        { "id": "a", "text": { "th": "สนามบิน", "en": "The airport" } },
+        { "id": "b", "text": { "th": "สถานีรถไฟที่ใกล้ที่สุด", "en": "The nearest train station" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "a1-013",
+    "level": "A1",
+    "category": "Travel",
+    "text": "Go straight past the small bank.",
+    "ipa": "/ɡoʊ streɪt pæst ðə smɔːl bæŋk/",
+    "linkedText": "Go straight past-thə small bank.",
+    "focusTags": ["consonant-clusters", "final-consonants", "th-sound"],
+    "translations": {
+      "th": "เดินตรงไปเลยธนาคารเล็กๆ นั้น",
+      "en": "Simple directions telling someone to continue walking past a small bank."
+    },
+    "tips": {
+      "th": "ออกเสียงควบกล้ำ /str/ ใน 'straight' และ /sm/ ใน 'small' โดยไม่แทรกสระ และปิดท้าย /k/ ใน 'bank' เบาๆ",
+      "en": "Keep /str/ in 'straight' and /sm/ in 'small' tight, and finish 'bank' with a clear /k/."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดบอกให้เดินผ่านสถานที่ใด?", "en": "What place should you walk past?" },
+      "options": [
+        { "id": "a", "text": { "th": "ธนาคารเล็กๆ", "en": "The small bank" } },
+        { "id": "b", "text": { "th": "โรงพยาบาลใหญ่", "en": "The big hospital" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "a1-014",
+    "level": "A1",
+    "category": "Travel",
+    "text": "My flight leaves at nine thirty.",
+    "ipa": "/maɪ flaɪt liːvz æt naɪn ˈθɜːrti/",
+    "linkedText": "My flight leav-zət nine thirty.",
+    "focusTags": ["consonant-clusters", "th-sound", "v-w-sound"],
+    "translations": {
+      "th": "เที่ยวบินของฉันออกเวลาเก้าโมงครึ่ง",
+      "en": "Stating the departure time of your airplane."
+    },
+    "tips": {
+      "th": "ออกเสียง /v/ และ /z/ ท้ายคำ 'leaves' ให้สั่นเสียง และแลบลิ้นเบาๆ สำหรับ /θ/ ใน 'thirty'",
+      "en": "Keep both /v/ and /z/ voiced at the end of 'leaves', and use voiceless /θ/ for 'thirty'."
+    }
+  },
+  {
+    "id": "a1-015",
+    "level": "A1",
+    "category": "Travel",
+    "text": "I have one small green bag.",
+    "ipa": "/aɪ hæv wʌn smɔːl ɡriːn bæɡ/",
+    "linkedText": "I ha-vone small green bag.",
+    "focusTags": ["v-w-sound", "consonant-clusters", "final-consonants"],
+    "translations": {
+      "th": "ฉันมีกระเป๋าใบเล็กสีเขียวหนึ่งใบ",
+      "en": "Describing your luggage by size and color."
+    },
+    "tips": {
+      "th": "ระวังความต่างระหว่าง /v/ ใน 'have' กับ /w/ ใน 'one' และออกเสียง /ɡ/ ท้าย 'bag' ไม่ให้หายไป",
+      "en": "Contrast /v/ in 'have' with /w/ in 'one', and release a light /ɡ/ at the end of 'bag'."
+    }
+  },
+  {
+    "id": "a1-016",
+    "level": "A1",
+    "category": "Travel",
+    "text": "The hotel room has a great view.",
+    "ipa": "/ðə hoʊˈtɛl ruːm hæz ə ɡreɪt vjuː/",
+    "linkedText": "The hotel room ha-zə great view.",
+    "focusTags": ["r-l-sound", "v-w-sound", "linking-sounds"],
+    "translations": {
+      "th": "ห้องพักโรงแรมนี้มีวิวที่สวยมาก",
+      "en": "Saying that you can see something nice from your hotel room."
+    },
+    "tips": {
+      "th": "ม้วนลิ้นเบาๆ สำหรับ /r/ ใน 'room' และ 'great' และใช้ฟันบนแตะริมฝีปากล่างในคำว่า 'view' (/vjuː/)",
+      "en": "Curve your tongue for /r/ in 'room' and 'great', and start 'view' with a clear /v/."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ห้องพักโรงแรมเป็นอย่างไร?", "en": "What is special about the hotel room?" },
+      "options": [
+        { "id": "a", "text": { "th": "มีวิวสวย", "en": "It has a great view" } },
+        { "id": "b", "text": { "th": "มีสระว่ายน้ำ", "en": "It has a swimming pool" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "a1-017",
+    "level": "A1",
+    "category": "Work",
+    "text": "I start work at nine every day.",
+    "ipa": "/aɪ stɑːrt wɜːrk æt naɪn ˈɛvri deɪ/",
+    "linkedText": "I start wor-kət nine ev-ry day.",
+    "focusTags": ["v-w-sound", "consonant-clusters", "linking-sounds"],
+    "translations": {
+      "th": "ฉันเริ่มทำงานตอนเก้าโมงเช้าทุกวัน",
+      "en": "Telling someone your daily work start time."
+    },
+    "tips": {
+      "th": "ออกเสียงควบกล้ำ /st/ ใน 'start' ให้ชัด และห่อปากสำหรับ /w/ ใน 'work' ก่อนเชื่อมกับ 'at'",
+      "en": "Keep the /st/ cluster in 'start' crisp, round your lips for /w/ in 'work', and link 'work at'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดเริ่มงานกี่โมง?", "en": "When does the speaker start work?" },
+      "options": [
+        { "id": "a", "text": { "th": "8 โมงเช้า", "en": "At eight" } },
+        { "id": "b", "text": { "th": "9 โมงเช้า", "en": "At nine" } },
+        { "id": "c", "text": { "th": "10 โมงเช้า", "en": "At ten" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "a1-018",
+    "level": "A1",
+    "category": "Work",
+    "text": "Please send me an email later.",
+    "ipa": "/pliːz sɛnd miː æn ˈiːmeɪl ˈleɪtər/",
+    "linkedText": "Please send me-ən email later.",
+    "focusTags": ["consonant-clusters", "final-consonants", "r-l-sound"],
+    "translations": {
+      "th": "กรุณาส่งอีเมลมาหาฉันทีหลังนะ",
+      "en": "Asking someone to write you an email at a later time."
+    },
+    "tips": {
+      "th": "คำว่า 'Please' ออกเสียง /pl/ และ /z/ ท้ายคำ ส่วน 'send' ต้องมีเสียง /d/ เบาๆ ท้ายคำ",
+      "en": "Voice the final /z/ in 'Please' and keep a gentle /d/ at the end of 'send'."
+    }
+  },
+  {
+    "id": "a1-019",
+    "level": "A1",
+    "category": "Work",
+    "text": "We have a short meeting in room three.",
+    "ipa": "/wiː hæv ə ʃɔːrt ˈmiːtɪŋ ɪn ruːm θriː/",
+    "linkedText": "We ha-və short meetiŋ-in room three.",
+    "focusTags": ["th-sound", "v-w-sound", "r-l-sound"],
+    "translations": {
+      "th": "เรามีประชุมสั้นๆ ที่ห้องสาม",
+      "en": "Informing coworkers about a brief meeting in room three."
+    },
+    "tips": {
+      "th": "ฝึกพ่นลมผ่านปลายลิ้นที่ฟันบนสำหรับ /θ/ แล้วม้วนลิ้นทันทีเป็น /r/ ในคำว่า 'three'",
+      "en": "Practice moving smoothly from voiceless /θ/ to /r/ in 'three'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "การประชุมจัดขึ้นที่ไหน?", "en": "Where is the meeting?" },
+      "options": [
+        { "id": "a", "text": { "th": "ห้องหนึ่ง", "en": "Room one" } },
+        { "id": "b", "text": { "th": "ห้องสาม", "en": "Room three" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "a1-020",
+    "level": "A1",
+    "category": "Work",
+    "text": "My desk is clean and bright.",
+    "ipa": "/maɪ dɛsk ɪz kliːn ænd braɪt/",
+    "linkedText": "My des-kiz clean-ən bright.",
+    "focusTags": ["consonant-clusters", "final-consonants", "r-l-sound"],
+    "translations": {
+      "th": "โต๊ะทำงานของฉันสะอาดและสว่างดี",
+      "en": "Describing a neat and well-lit workspace."
+    },
+    "tips": {
+      "th": "ออกเสียงท้าย -sk ใน 'desk' แล้วเชื่อม /k/ เข้ากับ 'is' เป็น 'des-kiz'",
+      "en": "Release the /sk/ cluster at the end of 'desk' and link it to 'is'."
+    }
+  },
+  {
+    "id": "a1-021",
+    "level": "A1",
+    "category": "Work",
+    "text": "I need help with this report.",
+    "ipa": "/aɪ niːd hɛlp wɪð ðɪs rɪˈpɔːrt/",
+    "linkedText": "I need help with this report.",
+    "focusTags": ["th-sound", "final-consonants", "r-l-sound"],
+    "translations": {
+      "th": "ฉันต้องการความช่วยเหลือเกี่ยวกับรายงานฉบับนี้",
+      "en": "Politely asking for assistance with a work report."
+    },
+    "tips": {
+      "th": "เน้นเสียง /p/ ท้ายคำ 'help' และลงน้ำหนักพยางค์หลังในคำว่า 're-PORT'",
+      "en": "Keep the final /p/ in 'help' audible and stress the second syllable in 'rePORT'."
+    }
+  },
+  {
+    "id": "a1-022",
+    "level": "A1",
+    "category": "Social",
+    "text": "Nice to meet you, my name is Tom.",
+    "ipa": "/naɪs tuː miːt juː maɪ neɪm ɪz tɒm/",
+    "linkedText": "Nice tə mee-tchou, my nay-miz Tom.",
+    "focusTags": ["linking-sounds", "reductions"],
+    "translations": {
+      "th": "ยินดีที่ได้รู้จักครับ ฉันชื่อทอม",
+      "en": "A polite introduction when meeting someone for the first time."
+    },
+    "tips": {
+      "th": "คำว่า 'to' ลดเสียงเป็น /tə/ และเวลาพูดเร็ว 'meet you' มักเชื่อมกันเป็นเสียงคล้าย 'mee-tchou'",
+      "en": "Reduce 'to' to /tə/ and blend 'meet you' naturally; link 'name is' as 'nay-miz'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดชื่ออะไร?", "en": "What is the speaker's name?" },
+      "options": [
+        { "id": "a", "text": { "th": "ทอม", "en": "Tom" } },
+        { "id": "b", "text": { "th": "ทิม", "en": "Tim" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "a1-023",
+    "level": "A1",
+    "category": "Social",
+    "text": "What do you do on weekends?",
+    "ipa": "/wɒt duː juː duː ɒn ˈwiːkɛndz/",
+    "linkedText": "Wha-də-you do on weekends?",
+    "focusTags": ["reductions", "stress-intonation", "v-w-sound"],
+    "translations": {
+      "th": "วันสุดสัปดาห์คุณทำอะไรบ้าง",
+      "en": "Asking someone about their usual Saturday and Sunday activities."
+    },
+    "tips": {
+      "th": "คำว่า 'do you' มักลดรูปเป็น /dəjə/ ในการพูดจริง ส่วน 'do' ตัวหลังออกเสียงเต็มและชัด",
+      "en": "Reduce the first 'do you' to /dəjə/, while keeping the main verb 'do' full and clear."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดถามถึงช่วงเวลาใด?", "en": "What time is the speaker asking about?" },
+      "options": [
+        { "id": "a", "text": { "th": "ตอนเช้าวันจันทร์", "en": "Monday mornings" } },
+        { "id": "b", "text": { "th": "วันสุดสัปดาห์", "en": "Weekends" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "a1-024",
+    "level": "A1",
+    "category": "Social",
+    "text": "Thank you for inviting me today.",
+    "ipa": "/θæŋk juː fɔːr ɪnˈvaɪtɪŋ miː təˈdeɪ/",
+    "linkedText": "Than-kyou fə-rin-viting me today.",
+    "focusTags": ["th-sound", "v-w-sound", "reductions"],
+    "translations": {
+      "th": "ขอบคุณที่ชวนฉันมาวันนี้นะ",
+      "en": "Expressing gratitude for an invitation."
+    },
+    "tips": {
+      "th": "ออกเสียง /θ/ ใน 'Thank' ให้ชัด อย่ากลายเป็น 'แทงค์' และคำว่า 'for' ลดเสียงเป็น /fər/ เชื่อมเข้ากับ 'inviting'",
+      "en": "Start 'Thank' with voiceless /θ/ and reduce 'for' to /fər/ before linking to 'inviting'."
+    }
+  },
+  {
+    "id": "a1-025",
+    "level": "A1",
+    "category": "Social",
+    "text": "My best friend lives near the park.",
+    "ipa": "/maɪ bɛst frɛnd lɪvz nɪər ðə pɑːrk/",
+    "linkedText": "My best friend livz near the park.",
+    "focusTags": ["r-l-sound", "v-w-sound", "final-consonants"],
+    "translations": {
+      "th": "เพื่อนสนิทของฉันอาศัยอยู่ใกล้สวนสาธารณะ",
+      "en": "Telling someone where your closest friend lives."
+    },
+    "tips": {
+      "th": "ออกเสียง /f/ และ /r/ ใน 'friend' ต่อกันให้ลื่นไหล และสั่นเสียง /vz/ ท้ายคำ 'lives'",
+      "en": "Blend /fr/ in 'friend' smoothly and voice the final /-vz/ in 'lives'."
+    }
+  },
+  {
+    "id": "a1-026",
+    "level": "A1",
+    "category": "Social",
+    "text": "Let's walk together after lunch.",
+    "ipa": "/lɛts wɔːk təˈɡɛðər ˈɑːftər lʌntʃ/",
+    "linkedText": "Let's walk təgethe-rafter lunch.",
+    "focusTags": ["v-w-sound", "th-sound", "final-consonants"],
+    "translations": {
+      "th": "ไปเดินเล่นด้วยกันหลังอาหารกลางวันกันเถอะ",
+      "en": "Suggesting a walk with someone after eating lunch."
+    },
+    "tips": {
+      "th": "ออกเสียง /ð/ กลางคำว่า 'together' โดยสั่นเส้นเสียง และออกเสียง /tʃ/ ท้าย 'lunch' ให้ชัด",
+      "en": "Use voiced /ð/ in the middle of 'together' and finish 'lunch' with a clear /tʃ/."
+    }
+  },
+  {
+    "id": "a1-027",
+    "level": "A1",
+    "category": "Shopping",
+    "text": "How much is this blue shirt?",
+    "ipa": "/haʊ mʌtʃ ɪz ðɪs bluː ʃɜːrt/",
+    "linkedText": "How mu-chiz this blue shirt?",
+    "focusTags": ["linking-sounds", "th-sound", "consonant-clusters"],
+    "translations": {
+      "th": "เสื้อเชิ้ตสีฟ้าตัวนี้ราคาเท่าไหร่ครับ/คะ",
+      "en": "Asking for the price of a blue shirt in a store."
+    },
+    "tips": {
+      "th": "เชื่อมเสียง /tʃ/ ท้าย 'much' กับ 'is' เป็น 'mu-chiz' และออกเสียงควบกล้ำ /bl/ ใน 'blue'",
+      "en": "Link 'much is' smoothly as 'mu-chiz' and keep the /bl/ cluster tight in 'blue'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดกำลังถามราคาของอะไร?", "en": "What item is the speaker asking about?" },
+      "options": [
+        { "id": "a", "text": { "th": "เสื้อเชิ้ตสีฟ้า", "en": "A blue shirt" } },
+        { "id": "b", "text": { "th": "รองเท้าสีดำ", "en": "Black shoes" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "a1-028",
+    "level": "A1",
+    "category": "Shopping",
+    "text": "Do you have a larger size?",
+    "ipa": "/duː juː hæv ə ˈlɑːrdʒər saɪz/",
+    "linkedText": "Də-you ha-və larger size?",
+    "focusTags": ["r-l-sound", "reductions", "final-consonants"],
+    "translations": {
+      "th": "มีไซส์ใหญ่กว่านี้ไหมครับ/คะ",
+      "en": "Asking a shop assistant for a bigger clothing size."
+    },
+    "tips": {
+      "th": "ออกเสียง /l/ ต้นคำ 'larger' และออกเสียง /z/ ท้ายคำ 'size' ให้สั่นเสียง ไม่ใช่ /s/",
+      "en": "Start 'larger' with a clear /l/ and end 'size' with a voiced /z/."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดต้องการเปลี่ยนเป็นไซส์แบบไหน?", "en": "What size does the speaker want?" },
+      "options": [
+        { "id": "a", "text": { "th": "ไซส์เล็กลง", "en": "A smaller size" } },
+        { "id": "b", "text": { "th": "ไซส์ใหญ่ขึ้น", "en": "A larger size" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "a1-029",
+    "level": "A1",
+    "category": "Shopping",
+    "text": "I would like to pay by card.",
+    "ipa": "/aɪ wʊd laɪk tuː peɪ baɪ kɑːrd/",
+    "linkedText": "I'd like tə pay by card.",
+    "focusTags": ["reductions", "r-l-sound", "final-consonants"],
+    "translations": {
+      "th": "ฉันขอจ่ายด้วยบัตรครับ/ค่ะ",
+      "en": "Telling a cashier you want to use a debit or credit card."
+    },
+    "tips": {
+      "th": "คำว่า 'to' ลดรูปเป็น /tə/ และออกเสียง /d/ ท้ายคำ 'card' เบาๆ หลังเสียง /r/",
+      "en": "Reduce 'to' to /tə/ and finish 'card' with a soft /d/ after the /r/."
+    }
+  },
+  {
+    "id": "a1-030",
+    "level": "A1",
+    "category": "Shopping",
+    "text": "That coat is too expensive for me.",
+    "ipa": "/ðæt koʊt ɪz tuː ɪkˈspɛnsɪv fɔːr miː/",
+    "linkedText": "That coa-tiz too expensive fər me.",
+    "focusTags": ["stress-intonation", "v-w-sound", "linking-sounds"],
+    "translations": {
+      "th": "เสื้อโค้ตตัวนั้นแพงเกินไปสำหรับฉัน",
+      "en": "Saying a coat costs more than you want to spend."
+    },
+    "tips": {
+      "th": "ลงน้ำหนักคำว่า 'ex-PEN-sive' ที่พยางค์กลาง และออกเสียง /v/ ท้ายคำให้ชัด",
+      "en": "Stress the second syllable in 'exPENsive' and finish with a voiced /v/."
+    }
+  },
+  {
+    "id": "a1-031",
+    "level": "A1",
+    "category": "Shopping",
+    "text": "Can I try these shoes on?",
+    "ipa": "/kæn aɪ traɪ ðiːz ʃuːz ɒn/",
+    "linkedText": "Kə-nai try these shoo-zon?",
+    "focusTags": ["th-sound", "linking-sounds", "consonant-clusters"],
+    "translations": {
+      "th": "ขอลองสวมรองเท้าคู่นี้ได้ไหมครับ/คะ",
+      "en": "Asking to test how a pair of shoes fits."
+    },
+    "tips": {
+      "th": "ออกเสียง /ð/ ใน 'these' ให้สั่นเสียง และเชื่อมเสียง /z/ ท้าย 'shoes' เข้ากับ 'on' เป็น 'shoo-zon'",
+      "en": "Voice /ð/ in 'these' and link the final /z/ of 'shoes' to 'on' as 'shoo-zon'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดขอลองอะไร?", "en": "What does the speaker want to try on?" },
+      "options": [
+        { "id": "a", "text": { "th": "หมวก", "en": "A hat" } },
+        { "id": "b", "text": { "th": "รองเท้า", "en": "Shoes" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "a1-032",
+    "level": "A1",
+    "category": "Health",
+    "text": "I have a bad headache today.",
+    "ipa": "/aɪ hæv ə bæd ˈhɛdeɪk təˈdeɪ/",
+    "linkedText": "I ha-və bad hea-deik today.",
+    "focusTags": ["v-w-sound", "linking-sounds", "final-consonants"],
+    "translations": {
+      "th": "วันนี้ฉันปวดหัวมากเลย",
+      "en": "Telling someone that your head hurts."
+    },
+    "tips": {
+      "th": "เชื่อม 'have a' เป็น 'ha-və' และออกเสียง /k/ ท้ายคำ 'headache' ให้ชัดเจน",
+      "en": "Link 'have a' as 'ha-və' and pronounce the final /k/ in 'headache' clearly."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดมีอาการอะไร?", "en": "What is wrong with the speaker?" },
+      "options": [
+        { "id": "a", "text": { "th": "ปวดหัว", "en": "A headache" } },
+        { "id": "b", "text": { "th": "ปวดฟัน", "en": "A toothache" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "a1-033",
+    "level": "A1",
+    "category": "Health",
+    "text": "Drink plenty of water and rest.",
+    "ipa": "/drɪŋk ˈplɛnti əv ˈwɔːtər ænd rɛst/",
+    "linkedText": "Drink plenty-əv wate-rən rest.",
+    "focusTags": ["consonant-clusters", "r-l-sound", "v-w-sound"],
+    "translations": {
+      "th": "ดื่มน้ำให้มากๆ แล้วก็พักผ่อนนะ",
+      "en": "Simple advice to stay hydrated and sleep or relax."
+    },
+    "tips": {
+      "th": "ฝึกควบกล้ำ /dr/ ใน 'Drink' และ /pl/ ใน 'plenty' ให้ลื่นไหล โดยไม่ออกสระแทรกกลาง",
+      "en": "Keep /dr/ in 'Drink' and /pl/ in 'plenty' smooth without adding an extra vowel."
+    }
+  },
+  {
+    "id": "a1-034",
+    "level": "A1",
+    "category": "Health",
+    "text": "She visits the doctor twice a year.",
+    "ipa": "/ʃiː ˈvɪzɪts ðə ˈdɒktər twaɪs ə jɪər/",
+    "linkedText": "She visits the doctor twi-sə year.",
+    "focusTags": ["v-w-sound", "final-consonants", "linking-sounds"],
+    "translations": {
+      "th": "เธอไปพบแพทย์ปีละสองครั้ง",
+      "en": "Saying how often someone goes for a medical checkup."
+    },
+    "tips": {
+      "th": "แยกเสียง /v/ ใน 'visits' กับ /w/ ใน 'twice' และเชื่อม 'twice a' เป็น 'twi-sə'",
+      "en": "Contrast /v/ in 'visits' with /w/ in 'twice', and link 'twice a' smoothly."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "เธอไปหาหมอบ่อยแค่ไหน?", "en": "How often does she visit the doctor?" },
+      "options": [
+        { "id": "a", "text": { "th": "ปีละ 2 ครั้ง", "en": "Twice a year" } },
+        { "id": "b", "text": { "th": "เดือนละ 2 ครั้ง", "en": "Twice a month" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "a1-035",
+    "level": "A1",
+    "category": "Health",
+    "text": "Take this medicine after your meal.",
+    "ipa": "/teɪk ðɪs ˈmɛdɪsɪn ˈɑːftər jʊər miːl/",
+    "linkedText": "Take this medicine afte-ryour meal.",
+    "focusTags": ["th-sound", "r-l-sound", "final-consonants"],
+    "translations": {
+      "th": "กินยานี้หลังอาหารนะ",
+      "en": "Instructions on when to take medicine."
+    },
+    "tips": {
+      "th": "คำว่า 'medicine' อ่าน 3 พยางค์ (MED-i-cine) และจบคำว่า 'meal' ด้วยการแตะลิ้นเพื่อเสียง /l/",
+      "en": "Pronounce 'medicine' with three syllables (MED-i-cine) and finish 'meal' with a clear /l/."
+    }
+  },
+  {
+    "id": "a1-036",
+    "level": "A1",
+    "category": "Health",
+    "text": "I feel much better this morning.",
+    "ipa": "/aɪ fiːl mʌtʃ ˈbɛtər ðɪs ˈmɔːrnɪŋ/",
+    "linkedText": "I feel much better this morning.",
+    "focusTags": ["r-l-sound", "th-sound", "stress-intonation"],
+    "translations": {
+      "th": "เช้านี้ฉันรู้สึกดีขึ้นมากแล้ว",
+      "en": "Telling someone your health or mood has improved."
+    },
+    "tips": {
+      "th": "แตะปลายลิ้นค้างไว้เบาๆ สำหรับเสียง /l/ ท้ายคำ 'feel' และเน้นคำว่า 'better' เพื่อบอกความเปลี่ยนแปลง",
+      "en": "Hold a light /l/ at the end of 'feel' and stress 'better' to highlight improvement."
+    }
+  },
+  {
+    "id": "a1-037",
+    "level": "A1",
+    "category": "Tech & Media",
+    "text": "Please turn on the wifi now.",
+    "ipa": "/pliːz tɜːrn ɒn ðə ˈwaɪfaɪ naʊ/",
+    "linkedText": "Please tur-non the wifi now.",
+    "focusTags": ["linking-sounds", "consonant-clusters", "v-w-sound"],
+    "translations": {
+      "th": "กรุณาเปิดไวไฟตอนนี้เลยครับ/ค่ะ",
+      "en": "Asking someone to switch on the wireless internet."
+    },
+    "tips": {
+      "th": "เชื่อมเสียง /n/ ท้าย 'turn' กับ 'on' เป็น 'tur-non' และห่อริมฝีปากสำหรับ /w/ ใน 'wifi'",
+      "en": "Link 'turn on' smoothly as 'tur-non' and round your lips for /w/ in 'wifi'."
+    }
+  },
+  {
+    "id": "a1-038",
+    "level": "A1",
+    "category": "Tech & Media",
+    "text": "My phone battery is very low.",
+    "ipa": "/maɪ foʊn ˈbætəri ɪz ˈvɛri loʊ/",
+    "linkedText": "My phone battery-iz very low.",
+    "focusTags": ["v-w-sound", "r-l-sound", "stress-intonation"],
+    "translations": {
+      "th": "แบตเตอรี่โทรศัพท์ของฉันเหลือน้อยมาก",
+      "en": "Saying your phone needs to be charged soon."
+    },
+    "tips": {
+      "th": "เน้นคำว่า 'very low' ท้ายประโยค และแยกเสียง /v/ ใน 'very' กับ /l/ ใน 'low' ให้ชัด",
+      "en": "Stress 'very low' and distinguish /v/ in 'very' from /l/ in 'low'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "โทรศัพท์ของผู้พูดมีปัญหาอะไร?", "en": "What is the problem with the speaker's phone?" },
+      "options": [
+        { "id": "a", "text": { "th": "หน้าจอแตก", "en": "The screen is broken" } },
+        { "id": "b", "text": { "th": "แบตเตอรี่เหลือน้อย", "en": "The battery is very low" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "a1-039",
+    "level": "A1",
+    "category": "Tech & Media",
+    "text": "I watch short videos on my tablet.",
+    "ipa": "/aɪ wɒtʃ ʃɔːrt ˈvɪdioʊz ɒn maɪ ˈtæblɪt/",
+    "linkedText": "I watch short video-zon my tablet.",
+    "focusTags": ["v-w-sound", "final-consonants", "linking-sounds"],
+    "translations": {
+      "th": "ฉันดูวิดีโอสั้นๆ บนแท็บเล็ตของฉัน",
+      "en": "Talking about watching clips on a tablet computer."
+    },
+    "tips": {
+      "th": "ฝึกสลับเสียง /w/ ใน 'watch' กับ /v/ ใน 'videos' และเชื่อมเสียง /z/ ท้าย 'videos' กับ 'on'",
+      "en": "Contrast /w/ in 'watch' with /v/ in 'videos', and link 'videos on' smoothly."
+    }
+  },
+  {
+    "id": "a1-040",
+    "level": "A1",
+    "category": "Tech & Media",
+    "text": "Click the blue link to read more.",
+    "ipa": "/klɪk ðə bluː lɪŋk tuː riːd mɔːr/",
+    "linkedText": "Click the blue link tə read more.",
+    "focusTags": ["consonant-clusters", "r-l-sound", "reductions"],
+    "translations": {
+      "th": "คลิกลิงก์สีน้ำเงินเพื่ออ่านเพิ่มเติม",
+      "en": "Telling someone which button or link opens the rest of the text."
+    },
+    "tips": {
+      "th": "ออกเสียง /l/ ใน 'link' กับ /r/ ใน 'read' ให้ต่างกัน และลดเสียง 'to' เป็น /tə/",
+      "en": "Contrast /l/ in 'link' with /r/ in 'read', and reduce 'to' to /tə/."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้ฟังต้องคลิกลิงก์สีอะไร?", "en": "What color is the link?" },
+      "options": [
+        { "id": "a", "text": { "th": "สีแดง", "en": "Red" } },
+        { "id": "b", "text": { "th": "สีน้ำเงิน", "en": "Blue" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "a1-041",
+    "level": "A1",
+    "category": "Tech & Media",
+    "text": "I listen to music with headphones.",
+    "ipa": "/aɪ ˈlɪsən tuː ˈmjuːzɪk wɪð ˈhɛdfoʊnz/",
+    "linkedText": "I lissen tə music with headphones.",
+    "focusTags": ["reductions", "th-sound", "final-consonants"],
+    "translations": {
+      "th": "ฉันฟังเพลงโดยใส่หูฟัง",
+      "en": "Describing how you listen to songs privately."
+    },
+    "tips": {
+      "th": "คำว่า 'listen' ไม่ออกเสียงตัว t (ออกเสียงเป็น /ˈlɪsən/) และออกเสียง /z/ ท้ายคำว่า 'headphones'",
+      "en": "Keep the 't' in 'listen' silent (/ˈlɪsən/) and voice the final /z/ in 'headphones'."
+    }
+  },
+  {
+    "id": "a1-042",
+    "level": "A1",
+    "category": "Phonetics Focus",
+    "text": "Three brothers threw thirty white balls.",
+    "ipa": "/θriː ˈbrʌðərz θruː ˈθɜːrti waɪt bɔːlz/",
+    "linkedText": "Three brotherz threw thirty white ballz.",
+    "focusTags": ["th-sound", "consonant-clusters", "r-l-sound"],
+    "translations": {
+      "th": "พี่น้องผู้ชายสามคนโยนลูกบอลสีขาวสามสิบลูก",
+      "en": "A fun practice sentence for 'th', 'r', and 'l' sounds."
+    },
+    "tips": {
+      "th": "แยกเสียง /θ/ ไม่สั่นเสียงใน 'Three, threw, thirty' กับเสียง /ð/ สั่นเสียงใน 'brothers'",
+      "en": "Use voiceless /θ/ in 'three', 'threw', and 'thirty', and voiced /ð/ in 'brothers'."
+    }
+  },
+  {
+    "id": "a1-043",
+    "level": "A1",
+    "category": "Phonetics Focus",
+    "text": "Vera wears a very warm vest.",
+    "ipa": "/ˈvɪərə wɛərz ə ˈvɛri wɔːrm vɛst/",
+    "linkedText": "Vera wear-zə very warm vest.",
+    "focusTags": ["v-w-sound", "final-consonants"],
+    "translations": {
+      "th": "วีราสวมเสื้อกั๊กที่อุ่นมาก",
+      "en": "A sentence to practice telling apart /v/ and /w/ sounds."
+    },
+    "tips": {
+      "th": "ใช้ฟันบนแตะริมฝีปากล่างสำหรับ /v/ (Vera, very, vest) และห่อปากกลมสำหรับ /w/ (wears, warm)",
+      "en": "Touch upper teeth to lower lip for /v/ in 'Vera', 'very', 'vest', and round lips for /w/ in 'wears', 'warm'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "วีราสวมใส่อะไร?", "en": "What is Vera wearing?" },
+      "options": [
+        { "id": "a", "text": { "th": "เสื้อกั๊กอุ่นๆ", "en": "A warm vest" } },
+        { "id": "b", "text": { "th": "เสื้อกันฝนสีเหลือง", "en": "A yellow raincoat" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "a1-044",
+    "level": "A1",
+    "category": "Phonetics Focus",
+    "text": "Larry really likes bright yellow lemons.",
+    "ipa": "/ˈlæri ˈrɪəli laɪks braɪt ˈjɛloʊ ˈlɛmənz/",
+    "linkedText": "Larry really likes bright yellow lemonz.",
+    "focusTags": ["r-l-sound", "consonant-clusters", "final-consonants"],
+    "translations": {
+      "th": "แลร์รีชอบเลมอนสีเหลืองสดมากจริงๆ",
+      "en": "A practice sentence contrasting /r/ and /l/ sounds."
+    },
+    "tips": {
+      "th": "สังเกตการสลับตำแหน่งลิ้นระหว่าง /l/ (แตะปุ่มเหงือก) กับ /r/ (ม้วนลิ้นไม่แตะเพดาน) ใน 'Larry' และ 'really'",
+      "en": "Alternate cleanly between tongue-tip /l/ and curled /r/ in 'Larry' and 'really'."
+    }
+  },
+  {
+    "id": "a1-045",
+    "level": "A1",
+    "category": "Phonetics Focus",
+    "text": "Bob baked big brown bread loaves.",
+    "ipa": "/bɒb beɪkt bɪɡ braʊn brɛd loʊvz/",
+    "linkedText": "Bob baked big brown bread loavz.",
+    "focusTags": ["final-consonants", "consonant-clusters", "v-w-sound"],
+    "translations": {
+      "th": "บ็อบอบขนมปังโฮลวีตสีน้ำตาลก้อนใหญ่",
+      "en": "Practice final /b/, /t/, /ɡ/, /d/, and /vz/ sounds."
+    },
+    "tips": {
+      "th": "คำว่า 'baked' ลงท้ายด้วยเสียง /t/ (/beɪkt/) ไม่ใช่ /d/ และ 'loaves' ปิดท้ายด้วย /vz/",
+      "en": "End 'baked' with a voiceless /t/ (/beɪkt/) and finish 'loaves' with voiced /-vz/."
+    }
+  },
+  {
+    "id": "a1-046",
+    "level": "A1",
+    "category": "Phonetics Focus",
+    "text": "Did you get an extra blanket?",
+    "ipa": "/dɪd juː ɡɛt æn ˈɛkstrə ˈblæŋkɪt/",
+    "linkedText": "Didjə ge-tən extra blanket?",
+    "focusTags": ["linking-sounds", "reductions", "stress-intonation"],
+    "translations": {
+      "th": "คุณได้ผ้าห่มเพิ่มมาไหม",
+      "en": "Asking if someone received an extra blanket."
+    },
+    "tips": {
+      "th": "พูด 'Did you' เร็วๆ มักกลืนเสียงเป็น 'Didjə' และเชื่อม 'get an' เป็น 'ge-tən' พร้อมขึ้นเสียงสูงท้ายประโยค",
+      "en": "Blend 'Did you' as 'Didjə', link 'get an' as 'ge-tən', and rise in pitch on 'blanket'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดถามถึงสิ่งของใด?", "en": "What item is the speaker asking about?" },
+      "options": [
+        { "id": "a", "text": { "th": "หมอนใบใหม่", "en": "A new pillow" } },
+        { "id": "b", "text": { "th": "ผ้าห่มเพิ่ม", "en": "An extra blanket" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "a1-047",
+    "level": "A1",
+    "category": "Story & Opinion",
+    "text": "I think this story is very funny.",
+    "ipa": "/aɪ θɪŋk ðɪs ˈstɔːri ɪz ˈvɛri ˈfʌni/",
+    "linkedText": "I think this story-iz very funny.",
+    "focusTags": ["th-sound", "v-w-sound", "stress-intonation"],
+    "translations": {
+      "th": "ฉันคิดว่าเรื่องนี้ตลกดีนะ",
+      "en": "Sharing your opinion that a story makes you laugh."
+    },
+    "tips": {
+      "th": "แยกเสียง /θ/ ใน 'think' กับ /ð/ ใน 'this' และลงน้ำหนักคำว่า 'very funny' เพื่อแสดงความรู้สึก",
+      "en": "Contrast /θ/ in 'think' with /ð/ in 'this', and emphasize 'very funny' to express your feeling."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดรู้สึกอย่างไรกับเรื่องนี้?", "en": "What does the speaker think of the story?" },
+      "options": [
+        { "id": "a", "text": { "th": "น่าเบื่อ", "en": "It is boring" } },
+        { "id": "b", "text": { "th": "ตลกมาก", "en": "It is very funny" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "a1-048",
+    "level": "A1",
+    "category": "Story & Opinion",
+    "text": "Last Sunday we visited a quiet beach.",
+    "ipa": "/lɑːst ˈsʌndeɪ wiː ˈvɪzɪtɪd ə ˈkwaɪət biːtʃ/",
+    "linkedText": "Last Sunday we visite-də quiet beach.",
+    "focusTags": ["v-w-sound", "linking-sounds", "final-consonants"],
+    "translations": {
+      "th": "วันอาทิตย์ที่แล้วพวกเราไปเที่ยวชายหาดที่เงียบสงบ",
+      "en": "Telling a short story about a calm trip to the beach."
+    },
+    "tips": {
+      "th": "ออกเสียง -ed ท้าย 'visited' เป็นพยางค์เพิ่ม (/ɪd/) แล้วเชื่อมกับ 'a' เป็น 'visite-də'",
+      "en": "Pronounce '-ed' in 'visited' as /ɪd/ and link it smoothly to 'a'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "พวกเขาล่าสุดไปเที่ยวที่ไหนเมื่อวันอาทิตย์ที่แล้ว?", "en": "Where did they go last Sunday?" },
+      "options": [
+        { "id": "a", "text": { "th": "ชายหาดที่เงียบสงบ", "en": "A quiet beach" } },
+        { "id": "b", "text": { "th": "ภูเขาสูง", "en": "A tall mountain" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "a1-049",
+    "level": "A1",
+    "category": "Story & Opinion",
+    "text": "In my opinion, spring is the best season.",
+    "ipa": "/ɪn maɪ əˈpɪnjən sprɪŋ ɪz ðə bɛst ˈsiːzən/",
+    "linkedText": "In my-ə-pinion, sprin-giz the best season.",
+    "focusTags": ["consonant-clusters", "stress-intonation", "linking-sounds"],
+    "translations": {
+      "th": "ในความคิดของฉัน ฤดูใบไม้ผลิเป็นฤดูที่ดีที่สุด",
+      "en": "Sharing which time of the year you like the most."
+    },
+    "tips": {
+      "th": "ฝึกออกเสียงควบกล้ำ 3 ตัว /spr/ ใน 'spring' ให้ลื่นไหล และเน้นคำว่า 'best' ให้เด่นชัด",
+      "en": "Blend the three-consonant cluster /spr/ in 'spring' and give extra stress to 'best'."
+    }
+  },
+  {
+    "id": "a1-050",
+    "level": "A1",
+    "category": "Story & Opinion",
+    "text": "A little dog followed us all the way home.",
+    "ipa": "/ə ˈlɪtəl dɒɡ ˈfɒloʊd ʌs ɔːl ðə weɪ hoʊm/",
+    "linkedText": "A little dog follow-dus all the way home.",
+    "focusTags": ["linking-sounds", "r-l-sound", "final-consonants"],
+    "translations": {
+      "th": "มีลูกสุนัขตัวหนึ่งเดินตามพวกเรากลับมาจนถึงบ้าน",
+      "en": "Telling a cute short story about a puppy walking behind you."
+    },
+    "tips": {
+      "th": "เชื่อมเสียง /d/ ท้ายคำว่า 'followed' เข้ากับ 'us' เป็น 'follow-dus' และปิดปากเพื่อออกเสียง /m/ ท้าย 'home'",
+      "en": "Link the /d/ in 'followed' directly to 'us', and close your lips cleanly on /m/ in 'home'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "สัตว์อะไรที่เดินตามพวกเขากลับบ้าน?", "en": "Which animal followed them home?" },
+      "options": [
+        { "id": "a", "text": { "th": "แมวสีส้ม", "en": "An orange cat" } },
+        { "id": "b", "text": { "th": "ลูกสุนัขตัวเล็ก", "en": "A little dog" } }
+      ],
+      "answerId": "b"
     }
   }
 ]

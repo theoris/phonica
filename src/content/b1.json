@@ -1,6 +1,6 @@
 [
   {
-    "id": "b1-work-001",
+    "id": "b1-001",
     "level": "B1",
     "category": "Work",
     "text": "I'm going to send you the updated report this afternoon.",
@@ -25,7 +25,7 @@
     }
   },
   {
-    "id": "b1-travel-002",
+    "id": "b1-002",
     "level": "B1",
     "category": "Travel",
     "text": "We should have left earlier to avoid the traffic jam.",
@@ -42,7 +42,7 @@
     }
   },
   {
-    "id": "b1-daily-003",
+    "id": "b1-003",
     "level": "B1",
     "category": "Daily Life",
     "text": "Do you want to grab a cup of coffee after work?",
@@ -59,7 +59,7 @@
     }
   },
   {
-    "id": "b1-phonics-004",
+    "id": "b1-004",
     "level": "B1",
     "category": "Phonetics Focus",
     "text": "Her brother really loves collecting vintage watches.",
@@ -73,6 +73,984 @@
     "tips": {
       "th": "ประโยคนี้ฝึกครบ 3 เสียงยาก: 'brother' (/ð/), 'really loves' (/r/→/l/), และ 'vintage watches' (/v/→/w/)",
       "en": "A triple contrast drill: voiced /ð/ in 'brother', /r/ vs /l/ in 'really loves', and /v/ vs /w/ in 'vintage watches'."
+    }
+  },
+  {
+    "id": "b1-005",
+    "level": "B1",
+    "category": "Daily Life",
+    "text": "I forgot to lock the back door before I went to bed.",
+    "ipa": "/aɪ fərˈɡɒt tə lɒk ðə bæk dɔːr bɪˈfɔːr aɪ wɛnt tə bɛd/",
+    "linkedText": "I fər-got tə lock the back door bə-fo-rI wen-tə bed.",
+    "focusTags": ["final-consonants", "linking-sounds", "reductions"],
+    "translations": {
+      "th": "ฉันลืมล็อกประตูหลังบ้านก่อนเข้านอน",
+      "en": "Realizing you neglected to secure the rear door at bedtime."
+    },
+    "tips": {
+      "th": "คำว่า 'to' ลดเสียงเป็น /tə/ ส่วน 'before I' เชื่อมเสียง /r/ กับ 'I' เป็น 'before-I'",
+      "en": "Notice how 'to' reduces to /tə/, and the /r/ in 'before' links smoothly into 'I'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดลืมทำอะไรก่อนนอน?", "en": "What did the speaker forget to do before bed?" },
+      "options": [
+        { "id": "a", "text": { "th": "ปิดไฟห้องครัว", "en": "Turn off the kitchen light" } },
+        { "id": "b", "text": { "th": "ล็อกประตูหลังบ้าน", "en": "Lock the back door" } },
+        { "id": "c", "text": { "th": "ตั้งนาฬิกาปลุก", "en": "Set the alarm clock" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "b1-006",
+    "level": "B1",
+    "category": "Food & Cafe",
+    "text": "Could we get the check whenever you have a moment?",
+    "ipa": "/kʊd wiː ɡɛt ðə tʃɛk wɛnˈɛvər juː hæv ə ˈmoʊmənt/",
+    "linkedText": "Could we get the check whe-never ya ha-və moment?",
+    "focusTags": ["linking-sounds", "v-w-sound", "final-consonants"],
+    "translations": {
+      "th": "ขอเช็กบิลตอนที่คุณสะดวกหน่อยได้ไหมครับ/คะ",
+      "en": "Politely asking a server for the restaurant bill when they are free."
+    },
+    "tips": {
+      "th": "คำว่า 'whenever' ออกเสียง /w/ ชัดเจน และ 'have a' เชื่อมเสียง /v/ เป็น 'ha-və'",
+      "en": "Keep the /w/ in 'whenever' rounded and link 'have a' cleanly as 'ha-və'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดกำลังขออะไรจากพนักงาน?", "en": "What is the speaker asking the server for?" },
+      "options": [
+        { "id": "a", "text": { "th": "เมนูของหวาน", "en": "The dessert menu" } },
+        { "id": "b", "text": { "th": "ใบเสร็จคิดเงิน", "en": "The bill" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "b1-007",
+    "level": "B1",
+    "category": "Travel",
+    "text": "Our flight was delayed for two hours because of thick fog.",
+    "ipa": "/ˈaʊər flaɪt wəz dɪˈleɪd fɔːr tuː ˈaʊərz bɪˈkɒz əv θɪk fɒɡ/",
+    "linkedText": "Our fligh-twəs delayed fər two-hours bə-co-zəv thick fog.",
+    "focusTags": ["th-sound", "consonant-clusters", "linking-sounds"],
+    "translations": {
+      "th": "เที่ยวบินของเราดีเลย์ไปสองชั่วโมงเพราะหมอกลงจัด",
+      "en": "Explaining that heavy fog caused a two-hour departure delay."
+    },
+    "tips": {
+      "th": "ระวังเสียงควบกล้ำ 'fl-' ใน 'flight' และเสียง /θ/ แบบไม่สั่นสายเสียงใน 'thick'",
+      "en": "Pronounce the 'fl' cluster in 'flight' cleanly and use voiceless /θ/ in 'thick'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ทำไมเที่ยวบินถึงดีเลย์?", "en": "Why was the flight delayed?" },
+      "options": [
+        { "id": "a", "text": { "th": "เครื่องบินมีปัญหาเทคนิค", "en": "A technical issue" } },
+        { "id": "b", "text": { "th": "หมอกลงหนา", "en": "Thick fog" } },
+        { "id": "c", "text": { "th": "ฝนตกหนัก", "en": "Heavy rain" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "b1-008",
+    "level": "B1",
+    "category": "Work",
+    "text": "Let's reschedule Tuesday's meeting since half the team is away.",
+    "ipa": "/lɛts ˌriːˈskɛdʒuːl ˈtuːzdeɪz ˈmiːtɪŋ sɪns hæf ðə tiːm ɪz əˈweɪ/",
+    "linkedText": "Let's reschedule Tuesday's meeting since half the tee-mi-zə-way.",
+    "focusTags": ["consonant-clusters", "linking-sounds", "stress-intonation"],
+    "translations": {
+      "th": "เลื่อนประชุมวันอังคารออกไปก่อนดีกว่า เพราะทีมไม่อยู่กันตั้งครึ่งหนึ่ง",
+      "en": "Suggesting moving a meeting to another time because many colleagues are absent."
+    },
+    "tips": {
+      "th": "คำว่า 'team is away' เชื่อมเสียงต่อเนื่องเป็น 'tee-mi-zə-way' และลงน้ำหนักคำว่า 'reschedule' ที่พยางค์ที่สอง",
+      "en": "Link 'team is away' smoothly across word boundaries and stress the second syllable of 'reschedule'."
+    }
+  },
+  {
+    "id": "b1-009",
+    "level": "B1",
+    "category": "Social",
+    "text": "It was really nice catching up with you after so long.",
+    "ipa": "/ɪt wəz ˈriːəli naɪs ˈkætʃɪŋ ʌp wɪð juː ˈæftər soʊ lɒŋ/",
+    "linkedText": "I-twəs really nice catchin-gup wi-thyoo after so long.",
+    "focusTags": ["linking-sounds", "r-l-sound", "th-sound"],
+    "translations": {
+      "th": "ดีใจมากเลยที่ได้มาคุยอัปเดตชีวิตกันหลังจากไม่ได้เจอกันนาน",
+      "en": "Warmly telling a friend you enjoyed reconnecting after a long time apart."
+    },
+    "tips": {
+      "th": "คำว่า 'catching up' เชื่อมเป็น 'catchin-gup' และ 'with you' เชื่อมเป็น /wɪðjuː/ หรือ /wɪθjuː/",
+      "en": "Blend 'catching up' into one flow and watch the /r/ and /l/ contrast in 'really' and 'long'."
+    }
+  },
+  {
+    "id": "b1-010",
+    "level": "B1",
+    "category": "Shopping",
+    "text": "Do you have this jacket in a slightly larger size?",
+    "ipa": "/duː juː hæv ðɪs ˈdʒækɪt ɪn ə ˈslaɪtli ˈlɑːrdʒər saɪz/",
+    "linkedText": "D'ya have this jacke-ti-nə slightly larger size?",
+    "focusTags": ["linking-sounds", "r-l-sound", "th-sound"],
+    "translations": {
+      "th": "เสื้อแจ็กเก็ตตัวนี้มีไซส์ใหญ่กว่านี้อีกนิดไหมครับ/คะ",
+      "en": "Asking a store clerk if an item is available one size up."
+    },
+    "tips": {
+      "th": "คำว่า 'jacket in a' เชื่อมเป็น 'jacke-ti-nə' และฝึกเสียงควบกล้ำ 'sl-' ใน 'slightly' กับ /l/ ใน 'larger'",
+      "en": "Link 'jacket in a' smoothly and keep the /l/ sounds crisp in 'slightly' and 'larger'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ลูกค้ากำลังมองหาอะไร?", "en": "What is the customer looking for?" },
+      "options": [
+        { "id": "a", "text": { "th": "แจ็กเก็ตที่ไซส์ใหญ่ขึ้นอีกนิด", "en": "A slightly larger jacket" } },
+        { "id": "b", "text": { "th": "แจ็กเก็ตสีอื่น", "en": "A different color jacket" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b1-011",
+    "level": "B1",
+    "category": "Health",
+    "text": "The doctor advised me to cut down on sugary drinks.",
+    "ipa": "/ðə ˈdɒktər ədˈvaɪzd miː tə kʌt daʊn ɒn ˈʃʊɡəri drɪŋks/",
+    "linkedText": "The docto-rədvised me tə cut dow-nɒn sugary drinks.",
+    "focusTags": ["final-consonants", "consonant-clusters", "v-w-sound"],
+    "translations": {
+      "th": "หมอแนะนำให้ฉันลดการดื่มเครื่องดื่มที่มีน้ำตาลลง",
+      "en": "Sharing medical advice to consume fewer sweet beverages."
+    },
+    "tips": {
+      "th": "ระวังเสียงท้ายคำ 'advised' (/zd/) และเสียงควบกล้ำท้ายคำ 'drinks' (/ŋks/) อย่าตัดเสียง /s/ ทิ้ง",
+      "en": "Articulate the /zd/ ending on 'advised' and the final /ŋks/ cluster on 'drinks'."
+    }
+  },
+  {
+    "id": "b1-012",
+    "level": "B1",
+    "category": "Tech & Media",
+    "text": "Have you tried restarting your router before calling support?",
+    "ipa": "/hæv juː traɪd ˌriːˈstɑːrtɪŋ jɔːr ˈraʊtər bɪˈfɔːr ˈkɔːlɪŋ səˈpɔːrt/",
+    "linkedText": "Ha-vyoo tried restarting yər router before calling support?",
+    "focusTags": ["consonant-clusters", "final-consonants", "stress-intonation"],
+    "translations": {
+      "th": "คุณลองรีสตาร์ตเราเตอร์ดูก่อนโทรหาฝ่ายซัพพอร์ตหรือยัง",
+      "en": "Suggesting a basic troubleshooting step prior to contacting customer service."
+    },
+    "tips": {
+      "th": "เสียงท้าย 'tried' เป็น /d/ ชัดเจน และคำถาม Yes/No แบบนี้มักขึ้นเสียงสูงเล็กน้อยตอนท้ายคำว่า 'support'",
+      "en": "Hold the /d/ at the end of 'tried' and use rising intonation on 'support?' for a yes/no question."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดแนะนำให้ทำอะไรก่อนโทรหาซัพพอร์ต?", "en": "What does the speaker suggest doing before calling support?" },
+      "options": [
+        { "id": "a", "text": { "th": "เปลี่ยนสายอินเทอร์เน็ต", "en": "Replace the cable" } },
+        { "id": "b", "text": { "th": "ลองรีสตาร์ตเราเตอร์", "en": "Restart the router" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "b1-013",
+    "level": "B1",
+    "category": "Phonetics Focus",
+    "text": "Thirty-three volunteers planted rows of red roses.",
+    "ipa": "/ˈθɜːrti θriː ˌvɒlənˈtɪrz ˈplæntɪd roʊz əv rɛd ˈroʊzɪz/",
+    "linkedText": "Thirty-three volunteers planted ro-zəv red roses.",
+    "focusTags": ["th-sound", "r-l-sound", "v-w-sound"],
+    "translations": {
+      "th": "อาสาสมัครสามสิบสามคนช่วยกันปลูกกุหลาบแดงเป็นแถว",
+      "en": "A sentence highlighting crisp pronunciation of 'th', 'r/l', and 'v' sounds."
+    },
+    "tips": {
+      "th": "ฝึกออกเสียง /θ/ ใน 'thirty-three' ตามด้วย /v/ กัดริมฝีปากล่างใน 'volunteers' และ /r/ กับ /l/ ใน 'planted rows'",
+      "en": "Drill voiceless /θ/ in 'thirty-three', labiodental /v/ in 'volunteers', and /l/ vs /r/ in 'planted rows'."
+    }
+  },
+  {
+    "id": "b1-014",
+    "level": "B1",
+    "category": "Story & Opinion",
+    "text": "In my opinion, working from home saves a lot of commuting time.",
+    "ipa": "/ɪn maɪ əˈpɪnjən ˈwɜːrkɪŋ frəm hoʊm seɪvz ə lɒt əv kəˈmjuːtɪŋ taɪm/",
+    "linkedText": "In my-əpinion, working frəm home save-zə lo-təv commuting time.",
+    "focusTags": ["linking-sounds", "reductions", "v-w-sound"],
+    "translations": {
+      "th": "ในความเห็นของฉัน การทำงานจากที่บ้านช่วยประหยัดเวลาเดินทางได้เยอะเลย",
+      "en": "Sharing a personal view on a major advantage of remote work."
+    },
+    "tips": {
+      "th": "คำว่า 'saves a lot of' เชื่อมไหลลื่นเป็น 'save-zə lo-təv' โดยลด 'of' เป็นเสียงสั้น /əv/",
+      "en": "Flow smoothly through 'saves a lot of' as 'save-zə lo-təv' with a weak 'of'."
+    }
+  },
+  {
+    "id": "b1-015",
+    "level": "B1",
+    "category": "Daily Life",
+    "text": "Could you remind me to water the plants while I'm making dinner?",
+    "ipa": "/kʊd juː rɪˈmaɪnd miː tə ˈwɔːtər ðə plænts waɪl aɪm ˈmeɪkɪŋ ˈdɪnər/",
+    "linkedText": "Could-joo remind me tə water the plants whi-lI'm making dinner?",
+    "focusTags": ["linking-sounds", "consonant-clusters", "v-w-sound"],
+    "translations": {
+      "th": "ช่วยเตือนฉันรดน้ำต้นไม้ระหว่างที่ฉันกำลังทำกับข้าวเย็นหน่อยนะ",
+      "en": "Asking someone for a reminder to handle a chore while cooking."
+    },
+    "tips": {
+      "th": "คำว่า 'Could you' มักเชื่อมเป็น 'Could-joo' (/kʊdʒuː/) และออกเสียงควบกล้ำท้ายคำ 'plants' (/nts/) ให้ครบ",
+      "en": "Blend 'Could you' into /kʊdʒuː/ and keep the final /nts/ cluster clear in 'plants'."
+    }
+  },
+  {
+    "id": "b1-016",
+    "level": "B1",
+    "category": "Food & Cafe",
+    "text": "I'm allergic to peanuts, so does this sauce contain any?",
+    "ipa": "/aɪm əˈlɜːrdʒɪk tə ˈpiːnʌts soʊ dʌz ðɪs sɔːs kənˈteɪn ˈɛni/",
+    "linkedText": "I'm allergi-ktə peanuts, so does this sauce contai-neny?",
+    "focusTags": ["r-l-sound", "final-consonants", "linking-sounds"],
+    "translations": {
+      "th": "ฉันแพ้ถั่วลิสงค่ะ ซอสนี้มีส่วนผสมของถั่วลิสงไหมคะ",
+      "en": "Checking with staff about food allergens before ordering a dish."
+    },
+    "tips": {
+      "th": "ฝึกออกเสียง /l/ ใน 'allergic' ให้ชัด และเชื่อม 'contain any' เป็น 'contai-neny'",
+      "en": "Pronounce the /l/ clearly in 'allergic' and link the final /n/ of 'contain' into 'any'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดกังวลเรื่องอะไรเกี่ยวกับซอสนี้?", "en": "What is the speaker checking about the sauce?" },
+      "options": [
+        { "id": "a", "text": { "th": "ว่ามีส่วนผสมของถั่วลิสงหรือไม่", "en": "Whether it contains peanuts" } },
+        { "id": "b", "text": { "th": "ว่าซอสเผ็ดเกินไปหรือไม่", "en": "Whether it is too spicy" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b1-017",
+    "level": "B1",
+    "category": "Travel",
+    "text": "Make sure you keep your boarding pass until you exit the airport.",
+    "ipa": "/meɪk ʃʊr juː kiːp jɔːr ˈbɔːrdɪŋ pæs ʌnˈtɪl juː ˈɛɡzɪt ði ˈɛrpɔːrt/",
+    "linkedText": "Make sure ya keep yər boarding pa-suntil you-egzit the-airport.",
+    "focusTags": ["final-consonants", "linking-sounds", "reductions"],
+    "translations": {
+      "th": "อย่าลืมเก็บบอร์ดดิ้งพาสไว้จนกว่าจะเดินออกจากสนามบินนะ",
+      "en": "Reminding a traveler to hold onto their flight ticket until leaving the terminal."
+    },
+    "tips": {
+      "th": "คำว่า 'pass until' เชื่อมเป็น 'pa-suntil' และ 'the airport' อ่าน 'the' เป็น /ði/ เพราะคำถัดไปขึ้นต้นด้วยสระ",
+      "en": "Notice 'the' shifts to /ði/ before the vowel sound in 'airport', and link 'pass until'."
+    }
+  },
+  {
+    "id": "b1-018",
+    "level": "B1",
+    "category": "Work",
+    "text": "She's been leading the design project since the beginning of March.",
+    "ipa": "/ʃiːz bɪn ˈliːdɪŋ ðə dɪˈzaɪn ˈprɒdʒɛkt sɪns ðə bɪˈɡɪnɪŋ əv mɑːrtʃ/",
+    "linkedText": "She's bin leading the design project since the beginnin-gəv March.",
+    "focusTags": ["r-l-sound", "final-consonants", "reductions"],
+    "translations": {
+      "th": "เธอเป็นหัวหน้าดูแลโปรเจกต์ออกแบบนี้มาตั้งแต่ต้นเดือนมีนาคมแล้ว",
+      "en": "Describing how long a colleague has been managing an ongoing project."
+    },
+    "tips": {
+      "th": "คำว่า 'been' ในประโยคบอกเล่ามักลดเสียงเป็น /bɪn/ และระวังเสียงท้าย 'project' (/kt/) กับ 'March' (/tʃ/)",
+      "en": "Unstressed 'been' weakens to /bɪn/, while 'project' (/kt/) and 'March' (/tʃ/) need crisp endings."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "เธอเริ่มนำโปรเจกต์ออกแบบนี้ตั้งแต่เมื่อไหร่?", "en": "When did she start leading the design project?" },
+      "options": [
+        { "id": "a", "text": { "th": "ต้นเดือนมีนาคม", "en": "The beginning of March" } },
+        { "id": "b", "text": { "th": "ปลายเดือนพฤษภาคม", "en": "The end of May" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b1-019",
+    "level": "B1",
+    "category": "Social",
+    "text": "Thanks for inviting me over, but I already have plans tonight.",
+    "ipa": "/θæŋks fɔːr ɪnˈvaɪtɪŋ miː ˈoʊvər bʌt aɪ ɔːlˈrɛdi hæv plænz təˈnaɪt/",
+    "linkedText": "Thanks fər inviting me-over, bu-tI-already have plans tonight.",
+    "focusTags": ["th-sound", "v-w-sound", "consonant-clusters"],
+    "translations": {
+      "th": "ขอบคุณที่ชวนมาที่บ้านนะ แต่คืนนี้ฉันมีนัดอยู่แล้ว",
+      "en": "Politely turning down an invitation because of a prior engagement."
+    },
+    "tips": {
+      "th": "ฝึกเสียง /θ/ และควบกล้ำท้ายคำใน 'Thanks' (/ŋks/) กับเสียง /v/ ใน 'inviting' และ 'over'",
+      "en": "Pronounce the /θ/ and final /ŋks/ in 'Thanks', plus clear /v/ sounds in 'inviting' and 'over'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ทำไมผู้พูดถึงปฏิเสธคำชวน?", "en": "Why does the speaker turn down the invitation?" },
+      "options": [
+        { "id": "a", "text": { "th": "รู้สึกไม่สบาย", "en": "They feel unwell" } },
+        { "id": "b", "text": { "th": "มีนัดอยู่แล้วคืนนี้", "en": "They already have plans tonight" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "b1-020",
+    "level": "B1",
+    "category": "Shopping",
+    "text": "Can I return these headphones if they don't fit comfortably?",
+    "ipa": "/kæn aɪ rɪˈtɜːrn ðiːz ˈhɛdfoʊnz ɪf ðeɪ doʊnt fɪt ˈkʌmftərbli/",
+    "linkedText": "Ca-nI return these headphone-zif they don't fit comftər-bly?",
+    "focusTags": ["linking-sounds", "th-sound", "reductions"],
+    "translations": {
+      "th": "ถ้าใส่แล้วไม่สบายหู ฉันสามารถนำหูฟังคู่นี้มาคืนได้ไหมคะ",
+      "en": "Checking a store's return policy before buying a pair of headphones."
+    },
+    "tips": {
+      "th": "สังเกตคำว่า 'comfortably' ในภาษาพูดเจ้าของภาษามักลดเหลือ 3 พยางค์เป็น /ˈkʌmftərbli/",
+      "en": "In natural speech, 'comfortably' compresses to three syllables (/ˈkʌmftərbli/), not four."
+    }
+  },
+  {
+    "id": "b1-021",
+    "level": "B1",
+    "category": "Health",
+    "text": "Getting at least seven hours of sleep makes a huge difference.",
+    "ipa": "/ˈɡɛtɪŋ æt liːst ˈsɛvən ˈaʊərz əv sliːp meɪks ə hjuːdʒ ˈdɪfərəns/",
+    "linkedText": "Gettin-gət least seve-nou-rzəv sleep make-sə huge difference.",
+    "focusTags": ["linking-sounds", "v-w-sound", "consonant-clusters"],
+    "translations": {
+      "th": "การนอนให้ได้อย่างน้อยเจ็ดชั่วโมงช่วยให้รู้สึกต่างไปมากเลย",
+      "en": "Noting how much better you feel when you get enough rest."
+    },
+    "tips": {
+      "th": "ฝึกเชื่อม 'seven hours of' เป็น 'seve-nou-rzəv' และระวังเสียง /dʒ/ ท้ายคำ 'huge'",
+      "en": "Link 'seven hours of' smoothly and pronounce the voiced /dʒ/ clearly at the end of 'huge'."
+    }
+  },
+  {
+    "id": "b1-022",
+    "level": "B1",
+    "category": "Tech & Media",
+    "text": "Don't forget to back up your photos before updating your phone.",
+    "ipa": "/doʊnt fərˈɡɛt tə bæk ʌp jɔːr ˈfoʊtoʊz bɪˈfɔːr ʌpˈdeɪtɪŋ jɔːr foʊn/",
+    "linkedText": "Don't fərget tə ba-kup yər photos bə-fo-rupdatin' yər phone.",
+    "focusTags": ["linking-sounds", "reductions", "final-consonants"],
+    "translations": {
+      "th": "อย่าลืมสำรองข้อมูลรูปถ่ายก่อนอัปเดตโทรศัพท์นะ",
+      "en": "Advising someone to save a copy of their pictures prior to a software update."
+    },
+    "tips": {
+      "th": "คำว่า 'back up' เชื่อมเป็น 'ba-kup' และ 'your' เมื่อไม่เน้นมักลดเสียงเป็น /jər/",
+      "en": "Link 'back up' into 'ba-kup' and let unstressed 'your' relax to /jər/."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดเตือนให้ทำอะไรก่อนอัปเดตมือถือ?", "en": "What does the speaker remind you to do before updating your phone?" },
+      "options": [
+        { "id": "a", "text": { "th": "ชาร์จแบตให้เต็ม", "en": "Charge the battery fully" } },
+        { "id": "b", "text": { "th": "สำรองข้อมูลรูปถ่าย", "en": "Back up your photos" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "b1-023",
+    "level": "B1",
+    "category": "Phonetics Focus",
+    "text": "Several travelers lost their leather luggage at the railway station.",
+    "ipa": "/ˈsɛvrəl ˈtrævələrz lɒst ðɛr ˈlɛðər ˈlʌɡɪdʒ æt ðə ˈreɪlweɪ ˈsteɪʃən/",
+    "linkedText": "Sevrəl travelers los-their leather luggage at the railway station.",
+    "focusTags": ["r-l-sound", "v-w-sound", "th-sound"],
+    "translations": {
+      "th": "นักเดินทางหลายคนทำกระเป๋าหนังหายที่สถานีรถไฟ",
+      "en": "A pronunciation workout combining 'r/l', 'v/w', and voiced 'th' sounds."
+    },
+    "tips": {
+      "th": "ประโยคฝึกหนัก: 'several travelers' (/v/, /r/, /l/), 'leather luggage' (/ð/, /l/), และ 'railway' (/r/, /l/, /w/)",
+      "en": "Focus on clean tongue placement for /r/ vs /l/ across 'travelers', 'lost', 'luggage', and 'railway'."
+    }
+  },
+  {
+    "id": "b1-024",
+    "level": "B1",
+    "category": "Story & Opinion",
+    "text": "Even though the movie got mixed reviews, I actually enjoyed it.",
+    "ipa": "/ˈiːvən ðoʊ ðə ˈmuːvi ɡɒt mɪkst rɪˈvjuːz aɪ ˈæktʃuəli ɪnˈdʒɔɪd ɪt/",
+    "linkedText": "Even though the movie got mikst reviews, I-actually enjoy-dit.",
+    "focusTags": ["th-sound", "consonant-clusters", "linking-sounds"],
+    "translations": {
+      "th": "ถึงแม้หนังเรื่องนี้จะได้คำวิจารณ์หลากหลาย แต่ฉันกลับชอบนะ",
+      "en": "Giving a positive personal review despite lukewarm ratings from others."
+    },
+    "tips": {
+      "th": "ออกเสียงท้าย 'mixed' เป็น /kst/ และเชื่อม 'enjoyed it' เป็น 'enjoy-dit'",
+      "en": "Hit the /kst/ cluster in 'mixed' and link the /d/ of 'enjoyed' directly into 'it'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดรู้สึกอย่างไรกับหนังเรื่องนี้?", "en": "How did the speaker feel about the movie?" },
+      "options": [
+        { "id": "a", "text": { "th": "รู้สึกผิดหวังมาก", "en": "They were disappointed" } },
+        { "id": "b", "text": { "th": "รู้สึกสนุกและชอบหนังเรื่องนี้", "en": "They enjoyed it" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "b1-025",
+    "level": "B1",
+    "category": "Daily Life",
+    "text": "While I was walking home, it suddenly started pouring rain.",
+    "ipa": "/waɪl aɪ wəz ˈwɔːkɪŋ hoʊm ɪt ˈsʌdənli ˈstɑːrtɪd ˈpɔːrɪŋ reɪn/",
+    "linkedText": "Whi-lI wəz walking home, it suddenly started pouring rain.",
+    "focusTags": ["v-w-sound", "r-l-sound", "stress-intonation"],
+    "translations": {
+      "th": "ระหว่างที่ฉันกำลังเดินกลับบ้าน จู่ๆ ฝนก็ตกลงมาอย่างหนัก",
+      "en": "Describing an unexpected downpour that interrupted a walk home."
+    },
+    "tips": {
+      "th": "ห่อปากกลมทุกครั้งที่ขึ้นต้นด้วย /w/ ใน 'while', 'was', 'walking' และคุมเสียง /r/ ใน 'pouring rain'",
+      "en": "Round your lips for the /w/ sounds in 'while', 'was', and 'walking', and glide cleanly through 'pouring rain'."
+    }
+  },
+  {
+    "id": "b1-026",
+    "level": "B1",
+    "category": "Food & Cafe",
+    "text": "Would you mind swapping the side salad for roasted vegetables?",
+    "ipa": "/wʊd juː maɪnd ˈswɒpɪŋ ðə saɪd ˈsæləd fɔːr ˈroʊstɪd ˈvɛdʒtəbəlz/",
+    "linkedText": "Would-joo mind swapping the side salad fər roasted vejtə-bəlz?",
+    "focusTags": ["reductions", "v-w-sound", "consonant-clusters"],
+    "translations": {
+      "th": "ขอเปลี่ยนเครื่องเคียงจากสลัดเป็นผักอบแทนได้ไหมคะ",
+      "en": "Politely requesting a substitution for a side dish at a restaurant."
+    },
+    "tips": {
+      "th": "คำว่า 'vegetables' ในภาษาพูดจริงออกเสียงแค่ 3 พยางค์คือ /ˈvɛdʒtəbəlz/ ไม่ใช่ 4 พยางค์",
+      "en": "Pronounce 'vegetables' as three syllables (/ˈvɛdʒtəbəlz/), and link 'Would you' as 'Would-joo'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ลูกค้าต้องการเปลี่ยนเป็นอะไร?", "en": "What does the customer want instead of the side salad?" },
+      "options": [
+        { "id": "a", "text": { "th": "มันฝรั่งทอด", "en": "French fries" } },
+        { "id": "b", "text": { "th": "ผักอบ", "en": "Roasted vegetables" } },
+        { "id": "c", "text": { "th": "ซุปประจำวัน", "en": "Soup of the day" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "b1-027",
+    "level": "B1",
+    "category": "Travel",
+    "text": "If we catch the express train, we'll get downtown by noon.",
+    "ipa": "/ɪf wiː kætʃ ði ɪkˈsprɛs treɪn wiːl ɡɛt ˌdaʊnˈtaʊn baɪ nuːn/",
+    "linkedText": "If we catch the-express train, we'll get downtown by noon.",
+    "focusTags": ["consonant-clusters", "final-consonants", "stress-intonation"],
+    "translations": {
+      "th": "ถ้าเราขึ้นรถไฟด่วนได้ทัน เราจะไปถึงตัวเมืองก่อนเที่ยง",
+      "en": "Explaining how taking the fast train ensures arriving by midday."
+    },
+    "tips": {
+      "th": "ฝึกเสียงควบกล้ำ 'spr-' ใน 'express' (/kspr/) และ 'tr-' ใน 'train' ให้คมชัด",
+      "en": "Articulate the three-consonant cluster in 'express' (/kspr/) without adding extra vowel sounds."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ถ้าขึ้นรถไฟด่วน พวกเขาจะถึงตัวเมืองเมื่อไหร่?", "en": "When will they arrive downtown if they catch the express train?" },
+      "options": [
+        { "id": "a", "text": { "th": "ภายในเที่ยงวัน", "en": "By noon" } },
+        { "id": "b", "text": { "th": "ช่วงหัวค่ำ", "en": "In the evening" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b1-028",
+    "level": "B1",
+    "category": "Work",
+    "text": "Could you look over my presentation slides before the client call?",
+    "ipa": "/kʊd juː lʊk ˈoʊvər maɪ ˌprɛzənˈteɪʃən slaɪdz bɪˈfɔːr ðə ˈklaɪənt kɔːl/",
+    "linkedText": "Could-joo loo-kover my presentation slides before the client call?",
+    "focusTags": ["linking-sounds", "r-l-sound", "v-w-sound"],
+    "translations": {
+      "th": "ช่วยตรวจสไลด์พรีเซนเทชันให้ฉันหน่อยได้ไหมก่อนจะคุยสายกับลูกค้า",
+      "en": "Asking a teammate to review slides prior to an important meeting."
+    },
+    "tips": {
+      "th": "เชื่อม 'look over' เป็น 'loo-kover' และระวังเสียงควบกล้ำ 'sl-' กับ 'kl-' ใน 'slides' และ 'client'",
+      "en": "Link 'look over' smoothly and keep the /l/ clear in 'look', 'slides', and 'client'."
+    }
+  },
+  {
+    "id": "b1-029",
+    "level": "B1",
+    "category": "Social",
+    "text": "Tell me when you're free next week so we can grab lunch.",
+    "ipa": "/tɛl miː wɛn jʊr friː nɛkst wiːk soʊ wiː kən ɡræb lʌntʃ/",
+    "linkedText": "Tell me when yər free neks-tweek so we cən grab lunch.",
+    "focusTags": ["consonant-clusters", "reductions", "final-consonants"],
+    "translations": {
+      "th": "สัปดาห์หน้าว่างวันไหนบอกฉันนะ จะได้นัดกินข้าวกลางวันกัน",
+      "en": "Inviting a friend or colleague to coordinate a lunch meetup next week."
+    },
+    "tips": {
+      "th": "คำว่า 'next week' มักลด /t/ เบาๆ ระหว่างคำ ส่วน 'can' ลดเป็น /kən/ และออกเสียงท้าย 'lunch' (/ntʃ/) ให้ชัด",
+      "en": "Reduce 'can' to /kən/, soften the /t/ transition in 'next week', and finish 'lunch' with a crisp /ntʃ/."
+    }
+  },
+  {
+    "id": "b1-030",
+    "level": "B1",
+    "category": "Shopping",
+    "text": "This backpack costs a bit more, but the material feels much stronger.",
+    "ipa": "/ðɪs ˈbækpæk kɒsts ə bɪt mɔːr bʌt ðə məˈtɪriəl fiːlz mʌtʃ ˈstrɒŋɡər/",
+    "linkedText": "This backpack cos-tsə bit more, but the material feels much stronger.",
+    "focusTags": ["consonant-clusters", "th-sound", "r-l-sound"],
+    "translations": {
+      "th": "เป้ใบนี้แพงกว่าหน่อย แต่วัสดุทนทานกว่ากันเยอะเลย",
+      "en": "Comparing two backpacks and justifying a higher price for better durability."
+    },
+    "tips": {
+      "th": "ระวังเสียงควบกล้ำท้ายคำ 'costs' (/sts/) และเสียง 'str-' ใน 'stronger'",
+      "en": "Keep the /sts/ ending intact in 'costs' and pronounce the 'str-' cluster cleanly in 'stronger'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ทำไมกระเป๋าเป้ใบนี้ถึงคุ้มค่าแม้จะแพงกว่า?", "en": "Why might this backpack be worth the higher price?" },
+      "options": [
+        { "id": "a", "text": { "th": "มีช่องใส่ของเยอะกว่า", "en": "It has more pockets" } },
+        { "id": "b", "text": { "th": "วัสดุแข็งแรงกว่ามาก", "en": "The material feels much stronger" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "b1-031",
+    "level": "B1",
+    "category": "Health",
+    "text": "My shoulders have been stiff from sitting at my desk all day.",
+    "ipa": "/maɪ ˈʃoʊldərz hæv bɪn stɪf frəm ˈsɪtɪŋ æt maɪ dɛsk ɔːl deɪ/",
+    "linkedText": "My shoulders-əv bin stiff frəm sittin-gət my des-kɒl day.",
+    "focusTags": ["reductions", "linking-sounds", "final-consonants"],
+    "translations": {
+      "th": "ไหล่ฉันตึงไปหมดแล้วเพราะนั่งทำงานหน้าโต๊ะทั้งวัน",
+      "en": "Complaining about muscle stiffness caused by long hours at a desk."
+    },
+    "tips": {
+      "th": "คำว่า 'shoulders have been' ลด 'have' เป็น /əv/ และ 'desk all' เชื่อมเสียง /k/ เป็น 'des-kɒl'",
+      "en": "Compress 'have been' into /əv bɪn/ and link the final /k/ of 'desk' into 'all'."
+    }
+  },
+  {
+    "id": "b1-032",
+    "level": "B1",
+    "category": "Tech & Media",
+    "text": "I usually turn on subtitles when I watch documentaries in English.",
+    "ipa": "/aɪ ˈjuːʒuəli tɜːrn ɒn ˈsʌbtaɪtəlz wɛn aɪ wɒtʃ ˌdɒkjəˈmɛntəriz ɪn ˈɪŋɡlɪʃ/",
+    "linkedText": "I usually tur-nɒn subtitles whe-nI watch documentarie-zɪn English.",
+    "focusTags": ["linking-sounds", "stress-intonation", "v-w-sound"],
+    "translations": {
+      "th": "ปกติฉันจะเปิดซับไตเติลเวลาดูสารคดีภาษาอังกฤษ",
+      "en": "Explaining a helpful habit for understanding English-language documentaries."
+    },
+    "tips": {
+      "th": "เชื่อม 'turn on' เป็น 'tur-nɒn' และลงน้ำหนักคำว่า 'documentaries' ที่พยางค์ที่สาม (-MEN-)",
+      "en": "Link 'turn on' cleanly and place primary stress on the third syllable of 'docu-MEN-taries'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดทำอะไรเวลาดูสารคดีภาษาอังกฤษ?", "en": "What does the speaker usually do when watching English documentaries?" },
+      "options": [
+        { "id": "a", "text": { "th": "เปิดซับไตเติล", "en": "Turn on subtitles" } },
+        { "id": "b", "text": { "th": "ลดความเร็ววิดีโอ", "en": "Slow down the playback speed" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b1-033",
+    "level": "B1",
+    "category": "Phonetics Focus",
+    "text": "Both brothers drove north through heavy winter weather.",
+    "ipa": "/boʊθ ˈbrʌðərz droʊv nɔːrθ θruː ˈhɛvi ˈwɪntər ˈwɛðər/",
+    "linkedText": "Both brothers drove nor-threw heavy winter weather.",
+    "focusTags": ["th-sound", "v-w-sound", "r-l-sound"],
+    "translations": {
+      "th": "พี่น้องสองคนขับรถขึ้นเหนือฝ่าสภาพอากาศฤดูหนาวที่แปรปรวน",
+      "en": "Practicing voiced and voiceless 'th' sounds alongside 'v' and 'w'."
+    },
+    "tips": {
+      "th": "สังเกตความต่างของ 'th': /θ/ ไม่สั่นใน 'both', 'north', 'through' ส่วน /ð/ สั่นใน 'brothers', 'weather'",
+      "en": "Contrast voiceless /θ/ ('both', 'north', 'through') with voiced /ð/ ('brothers', 'weather') and /v/ vs /w/."
+    }
+  },
+  {
+    "id": "b1-034",
+    "level": "B1",
+    "category": "Story & Opinion",
+    "text": "Learning to cook simple meals turned out to be easier than I expected.",
+    "ipa": "/ˈlɜːrnɪŋ tə kʊk ˈsɪmpəl miːlz tɜːrnd aʊt tə biː ˈiːziər ðæn aɪ ɪkˈspɛktɪd/",
+    "linkedText": "Learning tə cook simple meals turn-dou-tə be easier thə-nI-expected.",
+    "focusTags": ["linking-sounds", "reductions", "r-l-sound"],
+    "translations": {
+      "th": "การหัดทำอาหารง่ายๆ กลับกลายเป็นเรื่องที่ง่ายกว่าที่ฉันคิดไว้เยอะเลย",
+      "en": "Reflecting on a skill that proved less difficult than anticipated."
+    },
+    "tips": {
+      "th": "คำว่า 'turned out to' เชื่อมเป็น 'turn-dou-tə' และ 'than' ในประโยคเปรียบเทียบลดเป็น /ðən/",
+      "en": "Blend 'turned out to' smoothly into 'turn-dou-tə' and weaken 'than' to /ðən/."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดพบว่าการหัดทำอาหารง่ายๆ เป็นอย่างไร?", "en": "How did learning to cook simple meals turn out for the speaker?" },
+      "options": [
+        { "id": "a", "text": { "th": "ยากกว่าที่คิดไว้มาก", "en": "Much harder than expected" } },
+        { "id": "b", "text": { "th": "ง่ายกว่าที่คาดไว้", "en": "Easier than expected" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "b1-035",
+    "level": "B1",
+    "category": "Daily Life",
+    "text": "I'm thinking of painting the living room a lighter shade of gray.",
+    "ipa": "/aɪm ˈθɪŋkɪŋ əv ˈpeɪntɪŋ ðə ˈlɪvɪŋ ruːm ə ˈlaɪtər ʃeɪd əv ɡreɪ/",
+    "linkedText": "I'm thinkin-gəv painting the living roo-mə lighter sha-dəv gray.",
+    "focusTags": ["th-sound", "r-l-sound", "linking-sounds"],
+    "translations": {
+      "th": "ฉันกำลังคิดจะทาสีห้องนั่งเล่นใหม่เป็นสีเทาโทนสว่างขึ้น",
+      "en": "Considering redecorating a room with a brighter wall color."
+    },
+    "tips": {
+      "th": "ฝึกเสียง /θ/ ใน 'thinking' และแยกเสียง /l/ กับ /r/ ใน 'living room' และ 'lighter'",
+      "en": "Start 'thinking' with voiceless /θ/ and keep /l/ and /r/ distinct in 'living room' and 'lighter'."
+    }
+  },
+  {
+    "id": "b1-036",
+    "level": "B1",
+    "category": "Food & Cafe",
+    "text": "Their iced matcha latte isn't as sweet as the one across the street.",
+    "ipa": "/ðɛr aɪst ˈmɑːtʃə ˈlɑːteɪ ˈɪzənt æz swiːt æz ðə wʌn əˈkrɒs ðə striːt/",
+    "linkedText": "Their iced matcha latte i-zən-təz swee-təz the wa-nəcross the street.",
+    "focusTags": ["linking-sounds", "reductions", "consonant-clusters"],
+    "translations": {
+      "th": "มัทฉะลาเต้เย็นของร้านนี้ไม่หวานเท่าร้านฝั่งตรงข้าม",
+      "en": "Comparing the sweetness of a drink between two neighborhood cafes."
+    },
+    "tips": {
+      "th": "คำว่า 'as ... as' ในภาษาพูดลดเสียงเป็น /əz/ และ 'isn't as sweet as' เชื่อมไหลลื่นต่อเนื่องกัน",
+      "en": "Unstressed 'as' weakens to /əz/, linking smoothly across 'isn't as sweet as'."
+    }
+  },
+  {
+    "id": "b1-037",
+    "level": "B1",
+    "category": "Travel",
+    "text": "We'd better check into the hotel before the reception desk closes.",
+    "ipa": "/wiːd ˈbɛtər tʃɛk ˈɪntuː ðə hoʊˈtɛl bɪˈfɔːr ðə rɪˈsɛpʃən dɛsk ˈkloʊzɪz/",
+    "linkedText": "We'd better che-kintə the hotel before the reception desk closes.",
+    "focusTags": ["linking-sounds", "final-consonants", "stress-intonation"],
+    "translations": {
+      "th": "เรารีบไปเช็กอินที่โรงแรมก่อนที่เคาน์เตอร์ต้อนรับจะปิดดีกว่า",
+      "en": "Urging travel companions to arrive at the hotel before front-desk hours end."
+    },
+    "tips": {
+      "th": "คำว่า 'hotel' เน้นเสียงหนักที่พยางค์หลัง (ho-TEL) และ 'check into' เชื่อมเสียง /k/ เป็น 'che-kintə'",
+      "en": "Stress the second syllable of 'ho-TEL' and link 'check into' smoothly as 'che-kintə'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ทำไมพวกเขาต้องรีบเช็กอินที่โรงแรม?", "en": "Why should they check into the hotel soon?" },
+      "options": [
+        { "id": "a", "text": { "th": "ก่อนเคาน์เตอร์ต้อนรับปิด", "en": "Before the reception desk closes" } },
+        { "id": "b", "text": { "th": "ก่อนอาหารเย็นหมด", "en": "Before dinner service ends" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b1-038",
+    "level": "B1",
+    "category": "Work",
+    "text": "Unless someone objects, I'll upload the final version by five.",
+    "ipa": "/ʌnˈlɛs ˈsʌmwʌn əbˈdʒɛkts aɪl ʌpˈloʊd ðə ˈfaɪnəl ˈvɜːrʒən baɪ faɪv/",
+    "linkedText": "Unless someo-nəbjects, I'll upload the final version by five.",
+    "focusTags": ["consonant-clusters", "v-w-sound", "final-consonants"],
+    "translations": {
+      "th": "ถ้าไม่มีใครคัดค้าน ฉันจะอัปโหลดเวอร์ชันสุดท้ายภายในห้าโมงเย็นนะ",
+      "en": "Giving teammates a final chance to speak up before publishing a file."
+    },
+    "tips": {
+      "th": "คำกริยา 'objects' (คัดค้าน) เน้นพยางค์หลัง (/əbˈdʒɛkts/) ต่างจากคำนาม 'objects' และออกเสียง /v/ ใน 'version', 'five'",
+      "en": "Stress the second syllable of the verb 'ob-JECTS' with a crisp /kts/ ending, and hold the /v/ in 'five'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดจะอัปโหลดไฟล์เวอร์ชันสุดท้ายเมื่อไหร่?", "en": "When will the speaker upload the final version?" },
+      "options": [
+        { "id": "a", "text": { "th": "ภายในบ่ายสามโมง", "en": "By three o'clock" } },
+        { "id": "b", "text": { "th": "ภายในห้าโมงเย็น", "en": "By five o'clock" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "b1-039",
+    "level": "B1",
+    "category": "Social",
+    "text": "I didn't mean to interrupt you while you were explaining the rules.",
+    "ipa": "/aɪ ˈdɪdənt miːn tuː ˌɪntəˈrʌpt juː waɪl juː wɜːr ɪkˈspleɪnɪŋ ðə ruːlz/",
+    "linkedText": "I didn't mean to-interrup-tyoo while you wər explaining the rules.",
+    "focusTags": ["reductions", "consonant-clusters", "r-l-sound"],
+    "translations": {
+      "th": "ขอโทษนะ ฉันไม่ได้ตั้งใจจะพูดแทรกตอนที่เธอกำลังอธิบายกติกา",
+      "en": "Apologizing for cutting someone off mid-explanation."
+    },
+    "tips": {
+      "th": "คำว่า 'were' ลดเสียงเป็น /wər/ และระวังเสียงควบกล้ำ 'spl-' ใน 'explaining' กับ /r/ และ /l/ ใน 'rules'",
+      "en": "Weaken 'were' to /wər/ and transition smoothly from /r/ to /l/ in 'rules'."
+    }
+  },
+  {
+    "id": "b1-040",
+    "level": "B1",
+    "category": "Shopping",
+    "text": "The cashier offered me a ten percent discount for signing up.",
+    "ipa": "/ðə kæˈʃɪr ˈɔːfərd miː ə tɛn pərˈsɛnt ˈdɪskaʊnt fɔːr ˈsaɪnɪŋ ʌp/",
+    "linkedText": "The cashie-rofferd me-ə ten percent discoun-tfər signin-gup.",
+    "focusTags": ["linking-sounds", "stress-intonation", "final-consonants"],
+    "translations": {
+      "th": "พนักงานแคชเชียร์เสนอส่วนลดสิบเปอร์เซ็นต์ให้ฉันถ้าสมัครสมาชิก",
+      "en": "Mentioning a store promotion received for joining a loyalty program."
+    },
+    "tips": {
+      "th": "คำว่า 'discount' เมื่อเป็นคำนามเน้นพยางค์แรก (DIS-count) และเชื่อม 'signing up' เป็น 'signin-gup'",
+      "en": "Stress the first syllable of the noun 'DIS-count' and link 'signing up' smoothly."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ลูกค้าได้รับข้อเสนออะไรหากสมัครสมาชิก?", "en": "What did the cashier offer for signing up?" },
+      "options": [
+        { "id": "a", "text": { "th": "ส่งฟรีถึงบ้าน", "en": "Free home delivery" } },
+        { "id": "b", "text": { "th": "ส่วนลดสิบเปอร์เซ็นต์", "en": "A ten percent discount" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "b1-041",
+    "level": "B1",
+    "category": "Health",
+    "text": "Taking a short walk after lunch helps me stay focused.",
+    "ipa": "/ˈteɪkɪŋ ə ʃɔːrt wɔːk ˈæftər lʌntʃ hɛlps miː steɪ ˈfoʊkəst/",
+    "linkedText": "Takin-gə short wa-kæfter lunch helps me stay focused.",
+    "focusTags": ["consonant-clusters", "final-consonants", "linking-sounds"],
+    "translations": {
+      "th": "การออกไปเดินเล่นสั้นๆ หลังมื้อกลางวันช่วยให้ฉันมีสมาธิมากขึ้น",
+      "en": "Describing a midday habit that boosts afternoon concentration."
+    },
+    "tips": {
+      "th": "ฝึกออกเสียงควบกล้ำท้ายคำ 'helps' (/lps/) และ 'focused' (/kst/) ให้ชัดโดยไม่เพิ่มพยางค์",
+      "en": "Keep the final clusters crisp in 'helps' (/lps/) and 'focused' (/kst/) without adding an extra syllable."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "การเดินเล่นหลังมื้อกลางวันช่วยผู้พูดเรื่องอะไร?", "en": "How does a short walk after lunch help the speaker?" },
+      "options": [
+        { "id": "a", "text": { "th": "ช่วยให้มีสมาธิมากขึ้น", "en": "It helps them stay focused" } },
+        { "id": "b", "text": { "th": "ช่วยให้หลับเร็วขึ้น", "en": "It helps them fall asleep faster" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b1-042",
+    "level": "B1",
+    "category": "Tech & Media",
+    "text": "That podcast episode explained artificial intelligence in very plain language.",
+    "ipa": "/ðæt ˈpɒdkæst ˈɛpɪsoʊd ɪkˈspleɪnd ˌɑːrtɪˈfɪʃəl ɪnˈtɛlɪdʒəns ɪn ˈvɛri pleɪn ˈlæŋɡwɪdʒ/",
+    "linkedText": "That podcas-tepisode explain-dartificial intelligence in very plain language.",
+    "focusTags": ["consonant-clusters", "r-l-sound", "v-w-sound"],
+    "translations": {
+      "th": "พอดแคสต์ตอนนั้นอธิบายเรื่องปัญญาประดิษฐ์ด้วยภาษาที่เข้าใจง่ายมาก",
+      "en": "Praising a podcast for making a technical subject easy to understand."
+    },
+    "tips": {
+      "th": "ฝึกออกเสียง /v/ ใน 'very' และ /l/ ใน 'plain language' รวมถึงเชื่อม 'explained artificial' ต่อเนื่องกัน",
+      "en": "Bite gently on your lower lip for /v/ in 'very' and keep the /l/ clear in 'plain language'."
+    }
+  },
+  {
+    "id": "b1-043",
+    "level": "B1",
+    "category": "Phonetics Focus",
+    "text": "Twelve volunteers carefully reviewed every single word on the list.",
+    "ipa": "/twɛlv ˌvɒlənˈtɪrz ˈkɛrfəli rɪˈvjuːd ˈɛvri ˈsɪŋɡəl wɜːrd ɒn ðə lɪst/",
+    "linkedText": "Twelve volunteers carefully review-devry single wor-dɒn the list.",
+    "focusTags": ["v-w-sound", "r-l-sound", "final-consonants"],
+    "translations": {
+      "th": "อาสาสมัครสิบสองคนช่วยกันตรวจทานทุกคำในรายการอย่างละเอียด",
+      "en": "A focused drill contrasting /v/, /w/, /r/, and /l/ across every clause."
+    },
+    "tips": {
+      "th": "สลับเสียง /w/ กับ /v/ ต่อเนื่องใน 'twelve volunteers' และ 'reviewed every' ตามด้วย /w/ ใน 'word'",
+      "en": "Switch cleanly between /w/ and /v/ in 'twelve volunteers' and 'reviewed every', then round /w/ for 'word'."
+    }
+  },
+  {
+    "id": "b1-044",
+    "level": "B1",
+    "category": "Story & Opinion",
+    "text": "Looking back, moving to a smaller city was the best decision I made.",
+    "ipa": "/ˈlʊkɪŋ bæk ˈmuːvɪŋ tuː ə ˈsmɔːlər ˈsɪti wəz ðə bɛst dɪˈsɪʒən aɪ meɪd/",
+    "linkedText": "Looking back, moving to-ə smaller city wəz the bes-decision I made.",
+    "focusTags": ["r-l-sound", "stress-intonation", "th-sound"],
+    "translations": {
+      "th": "พอมองย้อนกลับไป การย้ายมาอยู่เมืองที่เล็กลงเป็นการตัดสินใจที่ดีที่สุดของฉันเลย",
+      "en": "Looking back positively on a major lifestyle change."
+    },
+    "tips": {
+      "th": "คำว่า 'decision' เน้นพยางค์กลางและมีเสียง /ʒ/ (/dɪˈsɪʒən/) ส่วน 'best decision' มักลด /t/ ก่อน /d/",
+      "en": "Pronounce the voiced /ʒ/ in 'decision' and let the /t/ in 'best' merge naturally into 'decision'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ผู้พูดคิดอย่างไรกับการย้ายไปอยู่เมืองที่เล็กลง?", "en": "How does the speaker view moving to a smaller city?" },
+      "options": [
+        { "id": "a", "text": { "th": "เป็นการตัดสินใจที่ดีที่สุด", "en": "As the best decision they made" } },
+        { "id": "b", "text": { "th": "เป็นเรื่องที่เสียดายทีหลัง", "en": "As something they regret" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b1-045",
+    "level": "B1",
+    "category": "Daily Life",
+    "text": "Someone left their umbrella by the front entrance this morning.",
+    "ipa": "/ˈsʌmwʌn lɛft ðɛr ʌmˈbrɛlə baɪ ðə frʌnt ˈɛntrəns ðɪs ˈmɔːrnɪŋ/",
+    "linkedText": "Someone lef-their umbrellə by the fron-tentrance this morning.",
+    "focusTags": ["th-sound", "consonant-clusters", "r-l-sound"],
+    "translations": {
+      "th": "มีคนลืมร่มทิ้งไว้ตรงทางเข้าด้านหน้าเมื่อเช้านี้",
+      "en": "Pointing out a forgotten umbrella near the doorway."
+    },
+    "tips": {
+      "th": "ออกเสียง /l/ และ /r/ ใน 'umbrella' ให้ครบ และเชื่อม 'front entrance' เป็น 'fron-tentrance'",
+      "en": "Articulate both /r/ and /l/ in 'umbrella' and link 'front entrance' cleanly across the /t/."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "มีคนลืมอะไรไว้ตรงทางเข้า?", "en": "What did someone leave by the front entrance?" },
+      "options": [
+        { "id": "a", "text": { "th": "กุญแจรถ", "en": "Car keys" } },
+        { "id": "b", "text": { "th": "ร่ม", "en": "An umbrella" } },
+        { "id": "c", "text": { "th": "กระเป๋าสตางค์", "en": "A wallet" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "b1-046",
+    "level": "B1",
+    "category": "Food & Cafe",
+    "text": "If you're in a hurry, you can order ahead on the app.",
+    "ipa": "/ɪf jʊr ɪn ə ˈhɜːri juː kən ˈɔːrdər əˈhɛd ɒn ði æp/",
+    "linkedText": "If yə-ri-nə hurry, you cə-norde-rəhead on the-app.",
+    "focusTags": ["linking-sounds", "reductions", "stress-intonation"],
+    "translations": {
+      "th": "ถ้ารีบอยู่ คุณสามารถสั่งล่วงหน้าผ่านแอปได้เลยนะ",
+      "en": "Letting a customer know they can skip the line using mobile ordering."
+    },
+    "tips": {
+      "th": "คำว่า 'you're in a' เชื่อมเป็น 'yə-ri-nə' และ 'order ahead' เชื่อมเสียง /r/ เป็น 'orde-rəhead'",
+      "en": "Link 'you're in a' and 'order ahead' smoothly, and shift 'the' to /ði/ before 'app'."
+    }
+  },
+  {
+    "id": "b1-047",
+    "level": "B1",
+    "category": "Social",
+    "text": "Nobody expected so many people to show up despite the storm.",
+    "ipa": "/ˈnoʊbədi ɪkˈspɛktɪd soʊ ˈmɛni ˈpiːpəl tə ʃoʊ ʌp dɪˈspaɪt ðə stɔːrm/",
+    "linkedText": "Nobody-expected so many people tə show-up despite the storm.",
+    "focusTags": ["consonant-clusters", "linking-sounds", "stress-intonation"],
+    "translations": {
+      "th": "ไม่มีใครคาดคิดเลยว่าคนจะมากันเยอะขนาดนี้ทั้งที่พายุเข้า",
+      "en": "Expressing surprise at a large turnout during bad weather."
+    },
+    "tips": {
+      "th": "เน้นเสียงหนักคำว่า 'so many' เพื่อสื่ออารมณ์ประหลาดใจ และเชื่อม 'show up' เป็น 'show-up'",
+      "en": "Emphasize 'so many' to convey surprise, and keep the 'st-' cluster clean in 'despite' and 'storm'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "ทำไมผู้คนถึงประหลาดใจกับจำนวนผู้มาร่วมงาน?", "en": "Why was the turnout surprising?" },
+      "options": [
+        { "id": "a", "text": { "th": "เพราะสภาพอากาศมีพายุ", "en": "Because there was a storm" } },
+        { "id": "b", "text": { "th": "เพราะงานจัดตอนเช้าตรู่", "en": "Because the event was early in the morning" } }
+      ],
+      "answerId": "a"
+    }
+  },
+  {
+    "id": "b1-048",
+    "level": "B1",
+    "category": "Shopping",
+    "text": "They promised to deliver the new sofa by Friday afternoon.",
+    "ipa": "/ðeɪ ˈprɒmɪst tə dɪˈlɪvər ðə njuː ˈsoʊfə baɪ ˈfraɪdeɪ ˌæftərˈnuːn/",
+    "linkedText": "They promis-tə deliver the new sofa by Friday afternoon.",
+    "focusTags": ["final-consonants", "v-w-sound", "r-l-sound"],
+    "translations": {
+      "th": "ทางร้านรับปากว่าจะมาส่งโซฟาตัวใหม่ให้ภายในบ่ายวันศุกร์",
+      "en": "Confirming an expected furniture delivery window."
+    },
+    "tips": {
+      "th": "คำว่า 'promised' ลงท้ายด้วยเสียง /t/ (/ˈprɒmɪst/) และเชื่อมกับ 'to' เป็นเสียงเดียว ส่วน 'deliver' เน้น /v/ ชัดเจน",
+      "en": "Notice '-ed' in 'promised' sounds like /t/ and merges smoothly into 'to'; keep the /v/ clear in 'deliver'."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "โซฟาตัวใหม่มีกำหนดส่งเมื่อไหร่?", "en": "When is the new sofa supposed to arrive?" },
+      "options": [
+        { "id": "a", "text": { "th": "เช้าวันพฤหัสบดี", "en": "Thursday morning" } },
+        { "id": "b", "text": { "th": "บ่ายวันศุกร์", "en": "Friday afternoon" } }
+      ],
+      "answerId": "b"
+    }
+  },
+  {
+    "id": "b1-049",
+    "level": "B1",
+    "category": "Health",
+    "text": "Try stretching your wrists every hour if you type all morning.",
+    "ipa": "/traɪ ˈstrɛtʃɪŋ jɔːr rɪsts ˈɛvri ˈaʊər ɪf juː taɪp ɔːl ˈmɔːrnɪŋ/",
+    "linkedText": "Try stretching yər rists evry hour if ya type all morning.",
+    "focusTags": ["consonant-clusters", "r-l-sound", "final-consonants"],
+    "translations": {
+      "th": "ลองยืดข้อมือทุกชั่วโมงดูนะถ้าต้องพิมพ์งานทั้งเช้า",
+      "en": "Recommending a simple ergonomic break for heavy computer users."
+    },
+    "tips": {
+      "th": "ระวังคำว่า 'wrists' ที่ไม่ออกเสียงตัว w และจบด้วยควบกล้ำ /sts/ (/rɪsts/)",
+      "en": "The 'w' in 'wrists' is silent—start straight with /r/ and finish with a clean /sts/ cluster."
+    }
+  },
+  {
+    "id": "b1-050",
+    "level": "B1",
+    "category": "Tech & Media",
+    "text": "The app automatically saves your draft even if you lose signal.",
+    "ipa": "/ði æp ˌɔːtəˈmætɪkli seɪvz jɔːr dræft ˈiːvən ɪf juː luːz ˈsɪɡnəl/",
+    "linkedText": "The-app automatically saves yər draf-teve-nif ya lose signal.",
+    "focusTags": ["linking-sounds", "final-consonants", "v-w-sound"],
+    "translations": {
+      "th": "แอปนี้จะบันทึกร่างข้อความให้อัตโนมัติแม้สัญญาณอินเทอร์เน็ตจะหลุด",
+      "en": "Reassuring a user that offline progress won't be lost."
+    },
+    "tips": {
+      "th": "คำว่า 'draft even if' เชื่อมเป็น 'draf-teve-nif' และระวังความต่างระหว่าง 'lose' (/luːz/) กับ 'loose' (/luːs/)",
+      "en": "Link 'draft even if' smoothly and voice the final /z/ in 'lose' (/luːz/)."
+    },
+    "listeningQuestion": {
+      "prompt": { "th": "จะเกิดอะไรขึ้นถ้าสัญญาณหลุดระหว่างใช้แอป?", "en": "What happens if you lose signal while using the app?" },
+      "options": [
+        { "id": "a", "text": { "th": "แอปยังคงบันทึกร่างไว้ให้อัตโนมัติ", "en": "It still saves your draft automatically" } },
+        { "id": "b", "text": { "th": "ข้อมูลที่พิมพ์ไว้จะหายทั้งหมด", "en": "Your draft is deleted immediately" } }
+      ],
+      "answerId": "a"
     }
   }
 ]

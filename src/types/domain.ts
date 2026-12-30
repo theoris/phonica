@@ -16,6 +16,8 @@ export type PlaybackSpeed = 0.7 | 0.85 | 0.95 | 1 | 1.05 | 1.15;
 
 export type PracticeMode = 'combined' | 'listening' | 'pronunciation';
 
+export type PracticeOrder = 'sequential' | 'random';
+
 export type ListeningSubMode = 'dictation' | 'fill-blank' | 'comprehension' | 'passive-loop';
 
 export type PronunciationSubMode = 'drill' | 'shadowing';
@@ -152,6 +154,7 @@ export interface UserSettings {
   uiLocale: UILocale;
   activeLevel: CEFRLevel;
   defaultMode: PracticeMode;
+  practiceOrder: PracticeOrder;
   ttsProvider: TTSProviderId;
   sttProvider: STTProviderId;
   sessionOnlyKeys: boolean;

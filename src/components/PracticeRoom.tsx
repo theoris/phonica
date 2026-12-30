@@ -4,6 +4,7 @@ import {
   AlertTriangle,
   ChevronLeft,
   ChevronRight,
+  Flame,
   Mic,
   Play,
   Square,
@@ -11,6 +12,7 @@ import {
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { getBuiltInLessonsByLevel, resolveLocalizedText } from '../content';
+import { orderLessons } from '../engine/lessonOrder';
 import { db, recordAttempt } from '../db/database';
 import { AudioRecorderService } from '../providers/audioRecorder';
 import { isSpeechRecognitionSupported } from '../providers/browserNativeStt';
@@ -23,6 +25,7 @@ import type {
   PracticeMode,
   PronunciationSubMode
 } from '../types/domain';
+import { AnimeMascot, type MascotMood } from './AnimeMascot';
 import { ControlBar } from './ControlBar';
 import { ListeningPanel } from './ListeningPanel';
 import { PronunciationFeedback } from './PronunciationFeedback';
@@ -40,6 +43,7 @@ export function PracticeRoom() {
     sessionMode,
     sessionIndex,
     setSessionIndex,
+    startSession,
     bumpDbRevision
   } = useApp();
 
@@ -52,6 +56,7 @@ export function PracticeRoom() {
   const [isPlaying, setIsPlaying] = useState(false);
   const [isRecording, setIsRecording] = useState(false);
   const [isLooping, setIsLooping] = useState(false);
+  const [comboStreak, setComboStreak] = useState(0);
   const [userAudioUrl, setUserAudioUrl] = useState<string | null>(null);
   const [userPeaks, setUserPeaks] = useState<number[]>([]);
   const [assessment, setAssessment] = useState<AssessmentResult | null>(null);
@@ -253,6 +258,7 @@ export function PracticeRoom() {
           });
           if (activeItemIdRef.current !== itemId) return;
           setAssessment(result);
+          setComboStreak((prev) => (result.overallScore >= 80 ? prev + 1 : 0));
           try {
             await recordAttempt({
               itemId: targetItem.id,
@@ -299,6 +305,7 @@ export function PracticeRoom() {
           .then(async (result) => {
             if (activeItemIdRef.current !== itemId) return;
             setAssessment(result);
+            setComboStreak((prev) => (result.overallScore >= 80 ? prev + 1 : 0));
             try {
               await recordAttempt({
                 itemId: targetItem.id,
@@ -360,6 +367,7 @@ export function PracticeRoom() {
         score,
         timestamp: Date.now()
       });
+      setComboStreak((prev) => (score >= 80 ? prev + 1 : 0));
       bumpDbRevision();
       if (sessionIndex < items.length - 1) setSessionIndex(sessionIndex + 1);
     } catch (dbErr) {
@@ -414,6 +422,19 @@ export function PracticeRoom() {
   const tipText = resolveLocalizedText(current.tips, settings.uiLocale);
   const progressPct = Math.round(((sessionIndex + 1) / Math.max(1, items.length)) * 100);
   const showWaveforms = mode !== 'listening' && (pronSubMode === 'shadowing' || userPeaks.length > 0);
+  const mascotMood: MascotMood = isRecording
+    ? 'recording'
+    : isPlaying
+      ? 'playing'
+      : assessment
+        ? assessment.overallScore >= 80
+          ? 'happy'
+          : 'retry'
+        : 'idle';
+
+  const handleShuffle = () => {
+    startSession(orderLessons(items, 'random'), mode, 0);
+  };
 
   const handleTouchStart = (e: React.TouchEvent<HTMLDivElement>) => {
     const touch = e.touches[0];
@@ -441,23 +462,39 @@ export function PracticeRoom() {
     <div className="min-h-[calc(100dvh-8.5rem)] md:min-h-[calc(100dvh-4rem)] flex flex-col justify-between gap-3">
       <div className="space-y-2.5">
         <div className="space-y-1.5">
-          <div className="flex items-center justify-between text-xs text-slate-500 px-0.5">
-            <span className="font-semibold text-sky-700">
-              {current.level} · {current.category}
-            </span>
-            <span className="font-medium tabular-nums">
-              {sessionIndex + 1} / {items.length}
-            </span>
+          <div className="flex items-center justify-between gap-2 text-xs px-0.5">
+            <div className="flex items-center gap-1.5 flex-wrap">
+              <span className="font-black px-2 py-0.5 rounded-full bg-indigo-600 text-white border-2 border-slate-900">
+                {current.level}
+              </span>
+              <span className="font-mono font-bold px-2 py-0.5 rounded-md bg-white border-2 border-slate-900 text-slate-900">
+                {current.id}
+              </span>
+              <span className="hidden sm:inline font-bold text-slate-600">
+                {current.category}
+              </span>
+            </div>
+            <div className="flex items-center gap-2 shrink-0">
+              {comboStreak >= 2 && (
+                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-300 border-2 border-slate-900 font-black text-slate-950 animate-anime-pop">
+                  <Flame className="w-3.5 h-3.5 text-rose-600 fill-rose-500" />
+                  {comboStreak}x
+                </span>
+              )}
+              <span className="font-black tabular-nums text-slate-800">
+                {sessionIndex + 1} / {items.length}
+              </span>
+            </div>
           </div>
-          <div className="h-1.5 bg-slate-200 rounded-full overflow-hidden">
+          <div className="h-2.5 bg-white border-2 border-slate-900 rounded-full overflow-hidden">
             <div
-              className="h-full bg-sky-500 transition-all duration-300"
+              className="h-full bg-gradient-to-r from-sky-400 via-indigo-500 to-pink-400 transition-all duration-300"
               style={{ width: `${progressPct}%` }}
             />
           </div>
         </div>
 
-        <ControlBar mode={mode} onModeChange={setMode} />
+        <ControlBar mode={mode} onModeChange={setMode} onShuffle={handleShuffle} />
 
         {(useSelfAssessment || sttRuntimeFallback) && mode !== 'listening' && (
           <div className="rounded-xl border border-amber-200 bg-amber-50 px-3.5 py-2.5 text-xs text-amber-900 flex flex-wrap items-center justify-between gap-2">
@@ -501,10 +538,15 @@ export function PracticeRoom() {
       </div>
 
       <div
+        key={current.id}
         onTouchStart={handleTouchStart}
         onTouchEnd={handleTouchEnd}
-        className="flex-1 flex flex-col justify-center bg-white rounded-3xl border border-slate-200 px-5 py-7 md:p-10 space-y-5 shadow-sm"
+        className="flex-1 flex flex-col justify-center bg-white rounded-3xl anime-card px-5 py-6 md:p-9 space-y-4 animate-anime-pop"
       >
+        <div className="flex justify-center">
+          <AnimeMascot mood={mascotMood} size={56} />
+        </div>
+
         {mode === 'pronunciation' && (
           <div className="flex justify-center gap-1.5">
             {(['drill', 'shadowing'] as PronunciationSubMode[]).map((sm) => (
@@ -606,12 +648,12 @@ export function PracticeRoom() {
       </div>
 
       <div className="space-y-1.5 sticky bottom-16 md:bottom-4 z-10">
-        <div className="bg-white/95 backdrop-blur rounded-2xl border border-slate-200 p-2.5 shadow-sm flex items-center justify-between gap-2">
+        <div className="bg-white/95 backdrop-blur rounded-2xl anime-card-soft p-2.5 flex items-center justify-between gap-2">
           <button
             type="button"
             onClick={() => setSessionIndex(Math.max(0, sessionIndex - 1))}
             disabled={sessionIndex === 0}
-            className="p-2.5 rounded-xl border border-slate-200 text-slate-600 disabled:opacity-35"
+            className="p-2.5 rounded-xl bg-slate-50 anime-btn text-slate-800 disabled:opacity-35"
             aria-label={t('prevItem')}
           >
             <ChevronLeft className="w-5 h-5" />
@@ -621,7 +663,7 @@ export function PracticeRoom() {
             <button
               type="button"
               onClick={handleTogglePlay}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-sky-100 text-sky-800 text-sm font-semibold hover:bg-sky-200"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-sky-300 text-slate-950 text-sm font-black anime-btn"
             >
               {isPlaying ? <Square className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
               <span className="hidden sm:inline">{isPlaying ? t('stopAudio') : t('playOriginal')}</span>
@@ -632,8 +674,8 @@ export function PracticeRoom() {
                 type="button"
                 onClick={() => void handleToggleRecord()}
                 aria-label={isRecording ? t('stopRecord') : t('record')}
-                className={`w-14 h-14 rounded-full flex items-center justify-center text-white shadow-md transition ${
-                  isRecording ? 'bg-rose-600 animate-pulse' : 'bg-slate-900 hover:bg-slate-800'
+                className={`w-14 h-14 rounded-full flex items-center justify-center text-white anime-btn transition ${
+                  isRecording ? 'bg-rose-500 animate-pulse' : 'bg-indigo-600 hover:bg-indigo-500'
                 }`}
               >
                 {isRecording ? <Square className="w-5 h-5" /> : <Mic className="w-6 h-6" />}
@@ -645,7 +687,7 @@ export function PracticeRoom() {
                 type="button"
                 onClick={handlePlayMyVoice}
                 disabled={!userAudioUrl}
-                className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-emerald-100 text-emerald-800 text-sm font-semibold disabled:opacity-35"
+                className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-emerald-300 text-slate-950 text-sm font-black anime-btn disabled:opacity-35"
               >
                 <Play className="w-4 h-4" />
                 <span className="hidden sm:inline">{t('playMyVoice')}</span>
@@ -657,7 +699,7 @@ export function PracticeRoom() {
             type="button"
             onClick={() => setSessionIndex(Math.min(items.length - 1, sessionIndex + 1))}
             disabled={sessionIndex >= items.length - 1}
-            className="p-2.5 rounded-xl border border-slate-200 text-slate-600 disabled:opacity-35"
+            className="p-2.5 rounded-xl bg-slate-50 anime-btn text-slate-800 disabled:opacity-35"
             aria-label={t('nextItem')}
           >
             <ChevronRight className="w-5 h-5" />

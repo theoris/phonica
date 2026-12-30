@@ -8,6 +8,7 @@ export const DEFAULT_SETTINGS: UserSettings = {
   uiLocale: 'th',
   activeLevel: 'A1',
   defaultMode: 'combined',
+  practiceOrder: 'sequential',
   ttsProvider: 'browser-native',
   sttProvider: 'browser-native',
   sessionOnlyKeys: false,

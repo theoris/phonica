@@ -3,6 +3,8 @@ import { normalizeText, splitSentences, tokenizeWords } from './normalize';
 import { computeWordDiff } from './wordDiff';
 import { buildFillBlankPrompt, checkDictation, getNextHintWord } from './dictation';
 import { parseSrt } from './srtParser';
+import { orderLessons } from './lessonOrder';
+import type { LessonItem } from '../types/domain';
 
 describe('normalize and sentence splitting', () => {
   it('strips punctuation, lowercases, and expands common contractions', () => {
@@ -99,5 +101,25 @@ I'm doing great!`;
       { index: 1, startTimeSec: 1, endTimeSec: 2, text: 'First line' },
       { index: 2, startTimeSec: 2.5, endTimeSec: 3.5, text: 'Second line' }
     ]);
+  });
+});
+
+describe('orderLessons', () => {
+  const makeItem = (id: string) => ({ id } as LessonItem);
+
+  it('sorts naturally by ID in sequential mode without mutating input', () => {
+    const input = [makeItem('a1-10'), makeItem('a1-2'), makeItem('a1-1')];
+    const result = orderLessons(input, 'sequential');
+    expect(result.map((i) => i.id)).toEqual(['a1-1', 'a1-2', 'a1-10']);
+    expect(input.map((i) => i.id)).toEqual(['a1-10', 'a1-2', 'a1-1']);
+  });
+
+  it('shuffles deterministically with Fisher-Yates in random mode', () => {
+    const input = [makeItem('a1-1'), makeItem('a1-2'), makeItem('a1-3'), makeItem('a1-4')];
+    const seq = [0.9, 0.1, 0.5];
+    let idx = 0;
+    const result = orderLessons(input, 'random', () => seq[idx++ % seq.length]);
+    expect(result.map((i) => i.id)).toEqual(['a1-3', 'a1-2', 'a1-1', 'a1-4']);
+    expect(input.map((i) => i.id)).toEqual(['a1-1', 'a1-2', 'a1-3', 'a1-4']);
   });
 });
